@@ -453,10 +453,10 @@
         <div class="scope-copy">
           <span class="section-eyebrow">ORGANISATION</span>
           <h1>Kampfgericht</h1>
-          <p id="kampfgericht-subtitle">Die offenen Einsätze werden geladen.</p>
+          <p id="kampfgericht-subtitle">Der Besetzungsplan wird geladen.</p>
         </div>
         <div class="kampfgericht-kpis" aria-label="Kampfgericht-Zusammenfassung">
-          <div><span>Offene Spiele</span><strong id="kampfgericht-open-count">–</strong></div>
+          <div><span>Einsätze im Plan</span><strong id="kampfgericht-plan-count">–</strong></div>
           <div><span>Nächster Einsatz</span><strong id="kampfgericht-next">–</strong></div>
         </div>
       </section>
@@ -467,7 +467,12 @@
             <span class="section-eyebrow">HEIMSPIELE</span>
             <h2>Besetzungsplan</h2>
           </div>
-          <span class="panel-note">Vergangene Anwurfzeiten werden automatisch ausgeblendet</span>
+          <label class="team-select-wrap">
+            <span>Kampfgericht-Team</span>
+            <select id="kampfgericht-crew-select" disabled>
+              <option value="">Alle Kampfgericht-Teams</option>
+            </select>
+          </label>
         </div>
         <div id="kampfgericht-content"></div>
       </article>
@@ -484,7 +489,7 @@
     <span>Interne Auswertung · Datenquelle handball.net</span>
   </footer>
 
-  <script type="module" src="./app.js?v=8.0"></script>
+  <script type="module" src="./app.js?v=8.1"></script>
   <script type="module" src="./pwa.js"></script>
 </body>
 </html>

@@ -29,7 +29,7 @@ Bei fachlichen Datenfragen zusätzlich die Generatoren und AGENTS.md in sghnms_h
 
 Die Pflichtdateien sind overview.json, teams.json, matches.json, coverage.json, quality.json, team-analytics.json, players.json und match-analytics/index.json. upcoming-matches.json, standings.json und player-scoring-history.json werden mit einem leeren Fallback geladen und müssen bei Fehlen zu einer funktionsfähigen leeren Darstellung führen.
 
-Die Kampfgericht-CSV behält die Spalten Datum, Uhrzeit, Wettbewerb, Heimmannschaft, Gastmannschaft, Halle, Kampfgericht und Begründung. Das Frontend verwendet Datum, Uhrzeit, Mannschaften, Halle und Kampfgericht. Bestehende historische Zeilen dürfen erhalten bleiben; die UI filtert vergangene Anwurfzeiten dynamisch.
+Die Kampfgericht-CSV behält die Spalten Datum, Uhrzeit, Wettbewerb, Heimmannschaft, Gastmannschaft, Halle, Kampfgericht und Begründung. Das Frontend verwendet Datum, Uhrzeit, Mannschaften, Halle und Kampfgericht. Die UI blendet vergangene Kalendertage aus. Heutige Anwurfzeiten bleiben vollständig sichtbar. Der Teamfilter und die Kennzahlen verwenden das eingeteilte Kampfgericht aus der gleichnamigen CSV-Spalte.
 
 Normalisiere die Werte aus der Spalte Kampfgericht nur für die Anzeige auf die bestehenden Dashboard-Namen. Ändere die Arbeitsdatei nicht allein zur Umbenennung von Damen/Frauen oder Jugendkürzeln.
 
@@ -119,7 +119,7 @@ Danach prüfen:
 6. Spieler-, Disziplin- und Einzelspielansichten funktionieren.
 7. Lade-, Leer- und Fehlerzustände sind benutzbar.
 8. Smartphone- und Desktop-Layout bleiben stabil.
-9. Kampfgericht-CSV lädt, leere Trennzeilen werden ignoriert und vergangene Anwurfzeiten sind ausgeblendet.
+9. Kampfgericht-CSV lädt, leere Trennzeilen und frühere Kalendertage werden ignoriert, heutige Einsätze bleiben nach Anwurf sichtbar und der Teamfilter verwendet das eingeteilte Kampfgericht.
 
 Wenn data/ in der Änderung enthalten ist, JSON-Syntax, generatedAt, coverage und quality prüfen. Backend-generierte Massendiffs nicht manuell glätten.
 

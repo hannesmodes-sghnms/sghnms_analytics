@@ -2205,16 +2205,26 @@ function renderKampfgericht() {
   const root = $("#kampfgericht-content");
   if (!root) return;
 
-  const entries = state.kampfgerichtEntries.filter(entry => entry.startKey >= berlinNowKey());
+  const nowKey = berlinNowKey();
+  const today = nowKey.slice(0, 10);
+  const availableEntries = state.kampfgerichtEntries.filter(entry => entry.date >= today);
+  const crews = [...new Set(availableEntries.map(entry => entry.crew))]
+    .sort((a, b) => a.localeCompare(b, "de"));
+  const crewFilter = $("#kampfgericht-crew-select");
+  const selectedCrew = crews.includes(crewFilter.value) ? crewFilter.value : "";
+  crewFilter.replaceChildren(new Option("Alle Kampfgericht-Teams", ""), ...crews.map(crew => new Option(crew, crew)));
+  crewFilter.value = selectedCrew;
+  crewFilter.disabled = !crews.length;
+
+  const entries = selectedCrew ? availableEntries.filter(entry => entry.crew === selectedCrew) : availableEntries;
   const count = entries.length;
-  const lastDate = state.kampfgerichtEntries.at(-1)?.date;
-  $("#kampfgericht-open-count").textContent = deNumber(count);
-  $("#kampfgericht-next").textContent = entries.length
-    ? `${dateShort(entries[0].date)} · ${entries[0].time}`
+  const nextEntry = entries.find(entry => entry.startKey >= nowKey);
+  const lastDate = availableEntries.at(-1)?.date;
+  $("#kampfgericht-plan-count").textContent = deNumber(count);
+  $("#kampfgericht-next").textContent = nextEntry
+    ? `${dateShort(nextEntry.date)} · ${nextEntry.time} Uhr`
     : "Keine";
-  $("#kampfgericht-subtitle").textContent = count
-    ? `${count} noch auszutragende Heimspiele${lastDate ? ` · Arbeitsstand bis ${dateLong(lastDate)}` : ""}.`
-    : "Keine noch auszutragenden Spiele in der hinterlegten Arbeitsdatei.";
+  $("#kampfgericht-subtitle").textContent = lastDate ? `Planungsstand bis ${dateLong(lastDate)}` : "";
 
   if (!entries.length) {
     root.innerHTML = `<div class="chart-empty kampfgericht-empty">Aktuell sind keine weiteren Kampfgericht-Einsätze hinterlegt.</div>`;
@@ -2230,7 +2240,7 @@ function renderKampfgericht() {
   root.innerHTML = [...groups.entries()].map(([date, games]) => `
     <section class="kampfgericht-day">
       <div class="kampfgericht-day-head">
-        <h2>${dateLong(date)}</h2>
+        <h2>${date === today ? "Heute · " : ""}${dateLong(date)}</h2>
         <span>${games.length} ${games.length === 1 ? "Spiel" : "Spiele"}</span>
       </div>
       <div class="kampfgericht-list">
@@ -2287,6 +2297,7 @@ function setCompetitionMode(mode) {
 
 function bindEvents() {
   $$(".product-tab").forEach(button => button.addEventListener("click", () => setProduct(button.dataset.product)));
+  $("#kampfgericht-crew-select").addEventListener("change", renderKampfgericht);
 
   $$(".competition-buttons .segment").forEach(button => button.addEventListener("click", () => {
     setCompetitionMode(button.dataset.competitionMode);

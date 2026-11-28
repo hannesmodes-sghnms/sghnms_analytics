@@ -77,7 +77,9 @@ Der eigenständige Hauptbereich zeigt den Besetzungsplan der SG-Heimspiele mit:
 - eindeutige SG-Mannschaftskennung wie WJB 2, MJC 1, Frauen 3 oder Herren 2
 - eingeteiltem Kampfgericht
 
-Die Anwendung liest operations/kampfgericht.csv direkt ein. Leere Trennzeilen werden ignoriert; Spiele mit einer bereits vergangenen Anwurfzeit werden anhand der Europe/Berlin-Zeit automatisch ausgeblendet. Die Arbeitsdatei kann historische Zeilen behalten und muss nicht vor jeder Aktualisierung bereinigt werden.
+Die Anwendung liest operations/kampfgericht.csv direkt ein und zeigt alle Einsätze ab dem heutigen Kalendertag in Europe/Berlin. Heutige Einsätze bleiben auch nach dem Anwurf im Plan. Die Kennzahl „Nächster Einsatz“ richtet sich nach der Anwurfzeit. Leere Trennzeilen und frühere Kalendertage werden ausgeblendet.
+
+Der Filter „Kampfgericht-Team“ verwendet die Spalte Kampfgericht. Die Auswahl gilt für den Besetzungsplan und seine Kennzahlen.
 
 Die in der Arbeitsdatei verwendeten Kurzbezeichnungen werden für die Anzeige auf die Dashboard-Namen abgebildet, zum Beispiel Damen auf Frauen 1, wB auf WJB 1 und mB auf MJB. Die CSV selbst bleibt dabei unverändert.
 
