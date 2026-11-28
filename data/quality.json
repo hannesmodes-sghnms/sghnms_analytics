@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:37:08.589Z",
+  "generatedAt": "2026-11-28T23:40:44.882Z",
   "matches": [
     {
       "id": 504541,
@@ -7697,6 +7697,52 @@
           "goalEvents": 62,
           "goalEventsWithPlayer": 62,
           "matchedGoalEvents": 62,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      }
+    },
+    {
+      "id": 514300,
+      "date": "2026-11-28",
+      "ownTeamId": "94482",
+      "ownTeam": {
+        "label": "FRAUEN 4",
+        "name": "4. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 15,
+          "away": 22
+        },
+        "eventFinalScore": {
+          "home": 15,
+          "away": 22
+        },
+        "lineupGoalTotals": {
+          "home": 15,
+          "away": 22
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 37,
+          "goalEventsWithPlayer": 37,
+          "matchedGoalEvents": 37,
           "percentage": 100
         },
         "halftimeAvailable": true,

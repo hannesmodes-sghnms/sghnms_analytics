@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:37:08.929Z",
+  "generatedAt": "2026-11-28T23:40:45.214Z",
   "teams": [
     {
       "teamId": "86801",
@@ -2302,18 +2302,18 @@
           "statsRelevant": true,
           "firstDate": "2026-09-06",
           "lastDate": "2027-03-21",
-          "currentRound": 18,
+          "currentRound": 9,
           "teamCount": 10,
           "current": {
-            "round": 18,
+            "round": 9,
             "position": 9,
-            "played": 6,
+            "played": 7,
             "won": 2,
             "drawn": 0,
-            "lost": 4,
-            "goalsFor": 109,
-            "goalsAgainst": 120,
-            "goalDifference": -11,
+            "lost": 5,
+            "goalsFor": 124,
+            "goalsAgainst": 142,
+            "goalDifference": -18,
             "points": 4,
             "qualifies": true
           },
@@ -2434,19 +2434,6 @@
               "goalDifference": -18,
               "points": 4,
               "qualifies": true
-            },
-            {
-              "round": 18,
-              "position": 9,
-              "played": 6,
-              "won": 2,
-              "drawn": 0,
-              "lost": 4,
-              "goalsFor": 109,
-              "goalsAgainst": 120,
-              "goalDifference": -11,
-              "points": 4,
-              "qualifies": true
             }
           ],
           "table": [
@@ -2512,20 +2499,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
-              "won": 5,
+              "played": 8,
+              "won": 6,
               "drawn": 1,
               "lost": 1,
-              "goalsFor": 217,
-              "goalsAgainst": 158,
-              "goalDifference": 59,
-              "points": 11,
+              "goalsFor": 248,
+              "goalsAgainst": 177,
+              "goalDifference": 71,
+              "points": 13,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514275,
-                  "result": "W"
-                },
                 {
                   "matchId": 514280,
                   "result": "W"
@@ -2541,11 +2524,62 @@
                 {
                   "matchId": 514291,
                   "result": "W"
+                },
+                {
+                  "matchId": 514297,
+                  "result": "W"
                 }
               ]
             },
             {
               "position": 3,
+              "team": {
+                "id": 81896,
+                "name": "LEEZENER SC",
+                "club": {
+                  "id": "1rff314",
+                  "name": "Leezener SC",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5788/square_36636369656469706366.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 6,
+              "won": 3,
+              "drawn": 2,
+              "lost": 1,
+              "goalsFor": 177,
+              "goalsAgainst": 150,
+              "goalDifference": 27,
+              "points": 8,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 514269,
+                  "result": "D"
+                },
+                {
+                  "matchId": 514274,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514282,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514288,
+                  "result": "D"
+                },
+                {
+                  "matchId": 514300,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 4,
               "team": {
                 "id": 81944,
                 "name": "HEIKENDORFER SV",
@@ -2588,53 +2622,6 @@
                 {
                   "matchId": 514293,
                   "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 4,
-              "team": {
-                "id": 81896,
-                "name": "LEEZENER SC",
-                "club": {
-                  "id": "1rff314",
-                  "name": "Leezener SC",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5788/square_36636369656469706366.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 5,
-              "won": 2,
-              "drawn": 2,
-              "lost": 1,
-              "goalsFor": 155,
-              "goalsAgainst": 135,
-              "goalDifference": 20,
-              "points": 6,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 514265,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514269,
-                  "result": "D"
-                },
-                {
-                  "matchId": 514274,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514282,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514288,
-                  "result": "D"
                 }
               ]
             },
@@ -2747,20 +2734,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
+              "played": 8,
               "won": 3,
               "drawn": 0,
-              "lost": 4,
-              "goalsFor": 152,
-              "goalsAgainst": 155,
-              "goalDifference": -3,
+              "lost": 5,
+              "goalsFor": 171,
+              "goalsAgainst": 186,
+              "goalDifference": -15,
               "points": 6,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514272,
-                  "result": "L"
-                },
                 {
                   "matchId": 514277,
                   "result": "L"
@@ -2776,6 +2759,10 @@
                 {
                   "matchId": 514292,
                   "result": "W"
+                },
+                {
+                  "matchId": 514297,
+                  "result": "L"
                 }
               ]
             },
@@ -2841,20 +2828,16 @@
                   "name": "Female"
                 }
               },
-              "played": 6,
+              "played": 7,
               "won": 2,
               "drawn": 0,
-              "lost": 4,
-              "goalsFor": 109,
-              "goalsAgainst": 120,
-              "goalDifference": -11,
+              "lost": 5,
+              "goalsFor": 124,
+              "goalsAgainst": 142,
+              "goalDifference": -18,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514267,
-                  "result": "W"
-                },
                 {
                   "matchId": 514273,
                   "result": "L"
@@ -2869,6 +2852,10 @@
                 },
                 {
                   "matchId": 514295,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514300,
                   "result": "L"
                 }
               ]

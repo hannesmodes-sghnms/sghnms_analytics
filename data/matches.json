@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:37:08.590Z",
+  "generatedAt": "2026-11-28T23:40:44.883Z",
   "matches": [
     {
       "id": 504541,
@@ -13088,6 +13088,85 @@
       },
       "analyticsAvailable": true,
       "analyticsPath": "match-analytics/505425.json"
+    },
+    {
+      "id": 514300,
+      "date": "2026-11-28",
+      "time": "17:00",
+      "home": {
+        "id": 94482,
+        "name": "SG Handball Neumünster IV",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 81896,
+        "name": "LEEZENER SC",
+        "clubId": "1rff314"
+      },
+      "result": {
+        "home": 15,
+        "away": 22
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7950,
+      "competition": "Kreisklasse Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12993,
+        "name": "Kreisklasse Frauen Mitte"
+      },
+      "venue": {
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "ownTeamId": "94482",
+      "ownTeam": {
+        "label": "FRAUEN 4",
+        "name": "4. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 15,
+          "away": 22
+        },
+        "eventFinalScore": {
+          "home": 15,
+          "away": 22
+        },
+        "lineupGoalTotals": {
+          "home": 15,
+          "away": 22
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 37,
+          "goalEventsWithPlayer": 37,
+          "matchedGoalEvents": 37,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/514300.json"
     },
     {
       "id": 553540,
