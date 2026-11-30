@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:14:01.317Z",
+  "generatedAt": "2026-11-30T03:56:15.411Z",
   "matches": [
     {
       "id": 677908,
@@ -446,19 +446,33 @@
         "phaseName": "wE-KL-West",
         "competition": "Kreisoberliga wE Neumünster",
         "season": {
-          "games": 6,
-          "wins": 3,
+          "games": 7,
+          "wins": 4,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 139,
-          "goalsAgainst": 108,
-          "goalDifference": 31,
-          "winRate": 50,
-          "goalsForAvg": 23.17,
-          "goalsAgainstAvg": 18,
-          "goalDifferenceAvg": 5.17
+          "goalsFor": 169,
+          "goalsAgainst": 119,
+          "goalDifference": 50,
+          "winRate": 57.1,
+          "goalsForAvg": 24.14,
+          "goalsAgainstAvg": 17,
+          "goalDifferenceAvg": 7.14
         },
         "recent": [
+          {
+            "id": 510004,
+            "date": "2026-11-29",
+            "time": "12:45",
+            "isHome": false,
+            "opponent": {
+              "id": 87098,
+              "name": "SG BORDESHOLM/BRÜGGE",
+              "clubId": "0mjcjfn"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 11,
+            "result": "W"
+          },
           {
             "id": 509974,
             "date": "2026-11-22",
@@ -514,20 +528,6 @@
             "goalsFor": 21,
             "goalsAgainst": 15,
             "result": "W"
-          },
-          {
-            "id": 509984,
-            "date": "2026-10-04",
-            "time": "12:00",
-            "isHome": false,
-            "opponent": {
-              "id": 82496,
-              "name": "TUS HARTENHOLM",
-              "clubId": "11bbz3c"
-            },
-            "goalsFor": 22,
-            "goalsAgainst": 21,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -535,22 +535,22 @@
             "playerId": "1g2074w",
             "name": "Merle Sophie Zastrow",
             "number": 1,
-            "games": 6,
-            "goals": 58,
+            "games": 7,
+            "goals": 78,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 2,
-            "goalsPerGame": 9.67,
+            "goalsPerGame": 11.14,
             "sevenMeterPercentage": 50
           },
           {
             "playerId": "0j5jipx",
             "name": "Elisabeth Antonia Rackow",
             "number": 16,
-            "games": 6,
-            "goals": 54,
+            "games": 7,
+            "goals": 62,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 4,
-            "goalsPerGame": 9,
+            "goalsPerGame": 8.86,
             "sevenMeterPercentage": 25
           },
           {
@@ -576,20 +576,20 @@
             "sevenMeterPercentage": 0
           },
           {
-            "playerId": "167y935",
-            "name": "Eleonore Dhalia Hake",
-            "number": 7,
-            "games": 1,
-            "goals": 0,
+            "playerId": "0qqzy6w",
+            "name": "Leonie Förster",
+            "number": 13,
+            "games": 5,
+            "goals": 1,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0,
+            "goalsPerGame": 0.2,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -842,19 +842,33 @@
         "phaseName": "Kreisklasse Frauen Mitte",
         "competition": "Kreisklasse Frauen",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
-          "goalsFor": 121,
-          "goalsAgainst": 130,
-          "goalDifference": -9,
-          "winRate": 33.3,
-          "goalsForAvg": 20.17,
-          "goalsAgainstAvg": 21.67,
-          "goalDifferenceAvg": -1.5
+          "losses": 5,
+          "goalsFor": 151,
+          "goalsAgainst": 164,
+          "goalDifference": -13,
+          "winRate": 28.6,
+          "goalsForAvg": 21.57,
+          "goalsAgainstAvg": 23.43,
+          "goalDifferenceAvg": -1.86
         },
         "recent": [
+          {
+            "id": 514296,
+            "date": "2026-11-29",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81898,
+              "name": "HSG KALKBERG 06 III",
+              "clubId": "03erpv1"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
           {
             "id": 514291,
             "date": "2026-11-14",
@@ -910,20 +924,6 @@
             "goalsFor": 20,
             "goalsAgainst": 29,
             "result": "L"
-          },
-          {
-            "id": 514271,
-            "date": "2026-09-20",
-            "time": "16:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81936,
-              "name": "HSG 24109 II",
-              "clubId": "083hx46"
-            },
-            "goalsFor": 17,
-            "goalsAgainst": 21,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -931,23 +931,45 @@
             "playerId": "1u6whag",
             "name": "Marieke Bruckmann",
             "number": 23,
-            "games": 6,
-            "goals": 28,
+            "games": 7,
+            "goals": 34,
             "sevenMeterGoals": 4,
             "sevenMeterAttempts": 5,
-            "goalsPerGame": 4.67,
+            "goalsPerGame": 4.86,
             "sevenMeterPercentage": 80
           },
           {
             "playerId": "0ibzg0u",
             "name": "Svea Lorentsen",
             "number": 7,
-            "games": 5,
-            "goals": 22,
+            "games": 6,
+            "goals": 31,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.4,
+            "goalsPerGame": 5.17,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1qsffhl",
+            "name": "* *",
+            "number": 20,
+            "games": 6,
+            "goals": 16,
+            "sevenMeterGoals": 5,
+            "sevenMeterAttempts": 7,
+            "goalsPerGame": 2.67,
+            "sevenMeterPercentage": 71.4
+          },
+          {
+            "playerId": "1evjj3x",
+            "name": "Svenja Christine Bahr",
+            "number": 24,
+            "games": 6,
+            "goals": 15,
+            "sevenMeterGoals": 5,
+            "sevenMeterAttempts": 8,
+            "goalsPerGame": 2.5,
+            "sevenMeterPercentage": 62.5
           },
           {
             "playerId": "0pzods5",
@@ -959,33 +981,11 @@
             "sevenMeterAttempts": 0,
             "goalsPerGame": 2.6,
             "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "1evjj3x",
-            "name": "Svenja Christine Bahr",
-            "number": 24,
-            "games": 5,
-            "goals": 13,
-            "sevenMeterGoals": 5,
-            "sevenMeterAttempts": 8,
-            "goalsPerGame": 2.6,
-            "sevenMeterPercentage": 62.5
-          },
-          {
-            "playerId": "11omu0z",
-            "name": "Rike Luise Vogel",
-            "number": 18,
-            "games": 6,
-            "goals": 13,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.17,
-            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -1041,19 +1041,33 @@
         "phaseName": "mE-KL-West",
         "competition": "Kreisoberliga mE Neumünster",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
-          "goalsFor": 70,
-          "goalsAgainst": 112,
-          "goalDifference": -42,
+          "losses": 7,
+          "goalsFor": 86,
+          "goalsAgainst": 133,
+          "goalDifference": -47,
           "winRate": 0,
-          "goalsForAvg": 11.67,
-          "goalsAgainstAvg": 18.67,
-          "goalDifferenceAvg": -7
+          "goalsForAvg": 12.29,
+          "goalsAgainstAvg": 19,
+          "goalDifferenceAvg": -6.71
         },
         "recent": [
+          {
+            "id": 518623,
+            "date": "2026-11-29",
+            "time": "11:00",
+            "isHome": true,
+            "opponent": {
+              "id": 87096,
+              "name": "SG BORDESHOLM/BRÜGGE",
+              "clubId": "0mjcjfn"
+            },
+            "goalsFor": 16,
+            "goalsAgainst": 21,
+            "result": "L"
+          },
           {
             "id": 518618,
             "date": "2026-11-14",
@@ -1109,44 +1123,41 @@
             "goalsFor": 12,
             "goalsAgainst": 19,
             "result": "L"
-          },
-          {
-            "id": 518600,
-            "date": "2026-09-12",
-            "time": "10:00",
-            "isHome": false,
-            "opponent": {
-              "id": 94063,
-              "name": "TSV Ellerau",
-              "clubId": "1u01tx2"
-            },
-            "goalsFor": 3,
-            "goalsAgainst": 14,
-            "result": "L"
           }
         ],
         "topScorers": [
           {
-            "playerId": "0by4j38",
-            "name": "Benjamin Thaddäus Thiemann",
-            "number": 4,
-            "games": 6,
-            "goals": 22,
-            "sevenMeterGoals": 2,
-            "sevenMeterAttempts": 3,
-            "goalsPerGame": 3.67,
-            "sevenMeterPercentage": 66.7
-          },
-          {
             "playerId": "0wswqe0",
             "name": "Felix Münch",
             "number": 6,
-            "games": 3,
-            "goals": 13,
+            "games": 4,
+            "goals": 25,
             "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.33,
-            "sevenMeterPercentage": null
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 6.25,
+            "sevenMeterPercentage": 0
+          },
+          {
+            "playerId": "0by4j38",
+            "name": "Benjamin Thaddäus Thiemann",
+            "number": 4,
+            "games": 7,
+            "goals": 22,
+            "sevenMeterGoals": 2,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 3.14,
+            "sevenMeterPercentage": 66.7
+          },
+          {
+            "playerId": "08agujj",
+            "name": "Quentin Ehrck",
+            "number": 12,
+            "games": 5,
+            "goals": 9,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 1.8,
+            "sevenMeterPercentage": 100
           },
           {
             "playerId": "15ttln9",
@@ -1169,22 +1180,11 @@
             "sevenMeterAttempts": 1,
             "goalsPerGame": 2.67,
             "sevenMeterPercentage": 0
-          },
-          {
-            "playerId": "08agujj",
-            "name": "Quentin Ehrck",
-            "number": 12,
-            "games": 4,
-            "goals": 8,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 1,
-            "goalsPerGame": 2,
-            "sevenMeterPercentage": 100
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -1238,19 +1238,33 @@
         "phaseName": "wJB-RL-2",
         "competition": "Regionsliga WEIBLICH",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 4,
           "draws": 0,
-          "losses": 2,
-          "goalsFor": 148,
-          "goalsAgainst": 119,
-          "goalDifference": 29,
-          "winRate": 66.7,
-          "goalsForAvg": 24.67,
-          "goalsAgainstAvg": 19.83,
-          "goalDifferenceAvg": 4.83
+          "losses": 3,
+          "goalsFor": 167,
+          "goalsAgainst": 141,
+          "goalDifference": 26,
+          "winRate": 57.1,
+          "goalsForAvg": 23.86,
+          "goalsAgainstAvg": 20.14,
+          "goalDifferenceAvg": 3.71
         },
         "recent": [
+          {
+            "id": 419778,
+            "date": "2026-11-29",
+            "time": "16:15",
+            "isHome": true,
+            "opponent": {
+              "id": 82032,
+              "name": "HSG OHLAU",
+              "clubId": "0vigdzt"
+            },
+            "goalsFor": 19,
+            "goalsAgainst": 22,
+            "result": "L"
+          },
           {
             "id": 419774,
             "date": "2026-11-15",
@@ -1306,23 +1320,20 @@
             "goalsFor": 27,
             "goalsAgainst": 21,
             "result": "W"
-          },
-          {
-            "id": 419758,
-            "date": "2026-09-13",
-            "time": "16:30",
-            "isHome": false,
-            "opponent": {
-              "id": 82024,
-              "name": "HSG GETTORF/OSDORF",
-              "clubId": "1wy6z5h"
-            },
-            "goalsFor": 17,
-            "goalsAgainst": 18,
-            "result": "L"
           }
         ],
         "topScorers": [
+          {
+            "playerId": "13cvoht",
+            "name": "* *",
+            "number": 32,
+            "games": 7,
+            "goals": 42,
+            "sevenMeterGoals": 8,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 6,
+            "sevenMeterPercentage": 88.9
+          },
           {
             "playerId": "0hmjae4",
             "name": "* *",
@@ -1335,53 +1346,42 @@
             "sevenMeterPercentage": 68.8
           },
           {
-            "playerId": "13cvoht",
-            "name": "* *",
-            "number": 32,
-            "games": 6,
-            "goals": 33,
-            "sevenMeterGoals": 6,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 5.5,
-            "sevenMeterPercentage": 85.7
-          },
-          {
             "playerId": "0k2onv5",
             "name": "* *",
             "number": 17,
-            "games": 6,
-            "goals": 27,
+            "games": 7,
+            "goals": 28,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.5,
+            "goalsPerGame": 4,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "147ndh0",
             "name": "* *",
             "number": 7,
-            "games": 6,
-            "goals": 22,
+            "games": 7,
+            "goals": 26,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.67,
+            "goalsPerGame": 3.71,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "03cxec9",
             "name": "* *",
             "number": 67,
-            "games": 6,
-            "goals": 17,
+            "games": 7,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.83,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -1435,19 +1435,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 150,
-          "goalsAgainst": 153,
-          "goalDifference": -3,
-          "winRate": 83.3,
-          "goalsForAvg": 25,
-          "goalsAgainstAvg": 25.5,
-          "goalDifferenceAvg": -0.5
+          "goalsFor": 184,
+          "goalsAgainst": 179,
+          "goalDifference": 5,
+          "winRate": 85.7,
+          "goalsForAvg": 26.29,
+          "goalsAgainstAvg": 25.57,
+          "goalDifferenceAvg": 0.71
         },
         "recent": [
+          {
+            "id": 506439,
+            "date": "2026-11-29",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81932,
+              "name": "SC KIELER FÖRDE II",
+              "clubId": "00xfnlm"
+            },
+            "goalsFor": 34,
+            "goalsAgainst": 26,
+            "result": "W"
+          },
           {
             "id": 506434,
             "date": "2026-11-15",
@@ -1503,23 +1517,20 @@
             "goalsFor": 25,
             "goalsAgainst": 24,
             "result": "W"
-          },
-          {
-            "id": 506414,
-            "date": "2026-09-19",
-            "time": "18:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81926,
-              "name": "MTV Dänischenhagen III",
-              "clubId": "1e2ucwp"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 23,
-            "result": "W"
           }
         ],
         "topScorers": [
+          {
+            "playerId": "1k7h0f8",
+            "name": "Julia Köpke",
+            "number": 31,
+            "games": 7,
+            "goals": 43,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 15,
+            "goalsPerGame": 6.14,
+            "sevenMeterPercentage": 66.7
+          },
           {
             "playerId": "138wyu7",
             "name": "Lisa-Celine Freese",
@@ -1532,26 +1543,26 @@
             "sevenMeterPercentage": 46.7
           },
           {
-            "playerId": "1k7h0f8",
-            "name": "Julia Köpke",
-            "number": 31,
-            "games": 6,
-            "goals": 30,
-            "sevenMeterGoals": 8,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 5,
-            "sevenMeterPercentage": 61.5
-          },
-          {
             "playerId": "0hn1uhk",
             "name": "Ida Finck",
             "number": 22,
-            "games": 5,
-            "goals": 24,
+            "games": 6,
+            "goals": 28,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 3,
-            "goalsPerGame": 4.8,
+            "goalsPerGame": 4.67,
             "sevenMeterPercentage": 33.3
+          },
+          {
+            "playerId": "0jwewzi",
+            "name": "Wiebke Stölting",
+            "number": 15,
+            "games": 7,
+            "goals": 13,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 2,
+            "goalsPerGame": 1.86,
+            "sevenMeterPercentage": 50
           },
           {
             "playerId": "0w0pvmm",
@@ -1563,22 +1574,11 @@
             "sevenMeterAttempts": 4,
             "goalsPerGame": 3.67,
             "sevenMeterPercentage": 75
-          },
-          {
-            "playerId": "0fn9lgg",
-            "name": "Silja Björnsen",
-            "number": 2,
-            "games": 3,
-            "goals": 10,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 1,
-            "goalsPerGame": 3.33,
-            "sevenMeterPercentage": 0
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -2818,19 +2818,33 @@
         "phaseName": "Vorrunde A",
         "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
         "season": {
-          "games": 8,
+          "games": 9,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 5,
-          "goalsFor": 158,
-          "goalsAgainst": 162,
+          "goalsFor": 185,
+          "goalsAgainst": 189,
           "goalDifference": -4,
-          "winRate": 25,
-          "goalsForAvg": 19.75,
-          "goalsAgainstAvg": 20.25,
-          "goalDifferenceAvg": -0.5
+          "winRate": 22.2,
+          "goalsForAvg": 20.56,
+          "goalsAgainstAvg": 21,
+          "goalDifferenceAvg": -0.44
         },
         "recent": [
+          {
+            "id": 450682,
+            "date": "2026-11-29",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 87174,
+              "name": "SG BORDESHOLM/BRÜGGE",
+              "clubId": "0mjcjfn"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 27,
+            "result": "D"
+          },
           {
             "id": 450679,
             "date": "2026-11-15",
@@ -2886,20 +2900,6 @@
             "goalsFor": 16,
             "goalsAgainst": 16,
             "result": "D"
-          },
-          {
-            "id": 450670,
-            "date": "2026-09-26",
-            "time": "15:00",
-            "isHome": true,
-            "opponent": {
-              "id": 87175,
-              "name": "SG HANDBALL NEUMÜNSTER",
-              "clubId": "1yrb3n9"
-            },
-            "goalsFor": 25,
-            "goalsAgainst": 15,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -2907,61 +2907,61 @@
             "playerId": "0yehxod",
             "name": "Celia Gjerlufsen",
             "number": 19,
-            "games": 8,
-            "goals": 55,
+            "games": 9,
+            "goals": 59,
             "sevenMeterGoals": 18,
-            "sevenMeterAttempts": 24,
-            "goalsPerGame": 6.88,
-            "sevenMeterPercentage": 75
-          },
-          {
-            "playerId": "0vx12ia",
-            "name": "Jade Johannsen",
-            "number": 5,
-            "games": 7,
-            "goals": 19,
-            "sevenMeterGoals": 3,
-            "sevenMeterAttempts": 5,
-            "goalsPerGame": 2.71,
-            "sevenMeterPercentage": 60
+            "sevenMeterAttempts": 26,
+            "goalsPerGame": 6.56,
+            "sevenMeterPercentage": 69.2
           },
           {
             "playerId": "0c2iuss",
             "name": "Lolle Johanna Rahn",
             "number": 14,
-            "games": 8,
-            "goals": 18,
+            "games": 9,
+            "goals": 27,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.25,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0vx12ia",
+            "name": "Jade Johannsen",
+            "number": 5,
+            "games": 8,
+            "goals": 22,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 5,
+            "goalsPerGame": 2.75,
+            "sevenMeterPercentage": 60
           },
           {
             "playerId": "089sjs3",
             "name": "Mariella Mayer",
             "number": 7,
-            "games": 8,
-            "goals": 18,
+            "games": 9,
+            "goals": 20,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.25,
+            "goalsPerGame": 2.22,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1tm3lwm",
             "name": "Nele Peters",
             "number": 9,
-            "games": 8,
-            "goals": 13,
+            "games": 9,
+            "goals": 17,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 1.63,
+            "goalsPerGame": 1.89,
             "sevenMeterPercentage": 0
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 8,
-          "lineupMatches": 8,
+          "finishedMatches": 9,
+          "lineupMatches": 9,
           "percentage": 100
         }
       }
@@ -3608,19 +3608,33 @@
         "phaseName": "Kreisliga Männer - Staffel E",
         "competition": "Kreisliga Männer",
         "season": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "goalsFor": 145,
-          "goalsAgainst": 136,
-          "goalDifference": 9,
-          "winRate": 60,
-          "goalsForAvg": 29,
-          "goalsAgainstAvg": 27.2,
-          "goalDifferenceAvg": 1.8
+          "losses": 3,
+          "goalsFor": 175,
+          "goalsAgainst": 168,
+          "goalDifference": 7,
+          "winRate": 50,
+          "goalsForAvg": 29.17,
+          "goalsAgainstAvg": 28,
+          "goalDifferenceAvg": 1.17
         },
         "recent": [
+          {
+            "id": 561283,
+            "date": "2026-11-29",
+            "time": "17:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81671,
+              "name": "TSV HARDEBEK",
+              "clubId": "1atgz5r"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 32,
+            "result": "L"
+          },
           {
             "id": 561263,
             "date": "2026-11-22",
@@ -3676,20 +3690,6 @@
             "goalsFor": 35,
             "goalsAgainst": 30,
             "result": "W"
-          },
-          {
-            "id": 561253,
-            "date": "2026-09-13",
-            "time": "16:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81691,
-              "name": "DIE HAIE I HSG Horst/Kiebitzreihe III",
-              "clubId": "1w9jsx8"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 21,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -3697,12 +3697,23 @@
             "playerId": "0azdj3f",
             "name": "Flemming Voß",
             "number": 30,
-            "games": 5,
-            "goals": 32,
+            "games": 6,
+            "goals": 34,
             "sevenMeterGoals": 11,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 6.4,
-            "sevenMeterPercentage": 84.6
+            "sevenMeterAttempts": 14,
+            "goalsPerGame": 5.67,
+            "sevenMeterPercentage": 78.6
+          },
+          {
+            "playerId": "1jdjp66",
+            "name": "Folke Thies Rohardt",
+            "number": 13,
+            "games": 5,
+            "goals": 19,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.8,
+            "sevenMeterPercentage": null
           },
           {
             "playerId": "1bp9uxl",
@@ -3716,42 +3727,31 @@
             "sevenMeterPercentage": null
           },
           {
-            "playerId": "1jdjp66",
-            "name": "Folke Thies Rohardt",
-            "number": 13,
-            "games": 4,
-            "goals": 16,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 4,
-            "sevenMeterPercentage": null
-          },
-          {
             "playerId": "1k9rdno",
             "name": "Lars Baganz",
             "number": 7,
-            "games": 5,
-            "goals": 15,
+            "games": 6,
+            "goals": 18,
             "sevenMeterGoals": 2,
             "sevenMeterAttempts": 3,
             "goalsPerGame": 3,
             "sevenMeterPercentage": 66.7
           },
           {
-            "playerId": "0d6u7zr",
-            "name": "Christian Maximilian Böteführ",
-            "number": 9,
-            "games": 4,
+            "playerId": "1dpsotu",
+            "name": "Karsten Riemer",
+            "number": 43,
+            "games": 2,
             "goals": 13,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.25,
+            "goalsPerGame": 6.5,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 5,
-          "lineupMatches": 5,
+          "finishedMatches": 6,
+          "lineupMatches": 6,
           "percentage": 100
         }
       }
@@ -4201,19 +4201,33 @@
         "phaseName": "mD-KL-Hin",
         "competition": "Kreisliga mD Neumünster",
         "season": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 187,
-          "goalsAgainst": 127,
-          "goalDifference": 60,
-          "winRate": 83.3,
-          "goalsForAvg": 31.17,
-          "goalsAgainstAvg": 21.17,
-          "goalDifferenceAvg": 10
+          "goalsFor": 216,
+          "goalsAgainst": 148,
+          "goalDifference": 68,
+          "winRate": 85.7,
+          "goalsForAvg": 30.86,
+          "goalsAgainstAvg": 21.14,
+          "goalDifferenceAvg": 9.71
         },
         "recent": [
+          {
+            "id": 532837,
+            "date": "2026-11-29",
+            "time": "11:45",
+            "isHome": true,
+            "opponent": {
+              "id": 87085,
+              "name": "Bramstedter TS II",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 21,
+            "result": "W"
+          },
           {
             "id": 532835,
             "date": "2026-11-21",
@@ -4269,20 +4283,6 @@
             "goalsFor": 24,
             "goalsAgainst": 28,
             "result": "L"
-          },
-          {
-            "id": 532825,
-            "date": "2026-09-19",
-            "time": "15:15",
-            "isHome": true,
-            "opponent": {
-              "id": 82517,
-              "name": "SV HENSTEDT-ULZBURG II",
-              "clubId": "1j3w2i1"
-            },
-            "goalsFor": 36,
-            "goalsAgainst": 10,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -4290,44 +4290,44 @@
             "playerId": "05bs6zd",
             "name": "Fiete Musiol",
             "number": 2,
-            "games": 6,
-            "goals": 61,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 10.17,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "1nvomam",
-            "name": "Felix Stamms",
-            "number": 12,
-            "games": 5,
-            "goals": 29,
-            "sevenMeterGoals": 2,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 5.8,
+            "games": 7,
+            "goals": 67,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 9.57,
             "sevenMeterPercentage": 100
           },
           {
             "playerId": "1ttg8ec",
             "name": "Tim Frederik Bicker",
             "number": 8,
-            "games": 6,
-            "goals": 28,
+            "games": 7,
+            "goals": 37,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 4.67,
+            "goalsPerGame": 5.29,
+            "sevenMeterPercentage": 100
+          },
+          {
+            "playerId": "1nvomam",
+            "name": "Felix Stamms",
+            "number": 12,
+            "games": 6,
+            "goals": 34,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 5.67,
             "sevenMeterPercentage": 100
           },
           {
             "playerId": "15fmgn9",
             "name": "Philipp Maximilian Jeschke",
             "number": 7,
-            "games": 6,
-            "goals": 19,
+            "games": 7,
+            "goals": 22,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 3.17,
+            "goalsPerGame": 3.14,
             "sevenMeterPercentage": 100
           },
           {
@@ -4343,8 +4343,8 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -4595,19 +4595,33 @@
         "phaseName": "Meisterrunde",
         "competition": "Oberliga Schleswig-Holstein Frauen",
         "season": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 217,
-          "goalsAgainst": 150,
-          "goalDifference": 67,
-          "winRate": 83.3,
-          "goalsForAvg": 36.17,
-          "goalsAgainstAvg": 25,
-          "goalDifferenceAvg": 11.17
+          "goalsFor": 275,
+          "goalsAgainst": 174,
+          "goalDifference": 101,
+          "winRate": 85.7,
+          "goalsForAvg": 39.29,
+          "goalsAgainstAvg": 24.86,
+          "goalDifferenceAvg": 14.43
         },
         "recent": [
+          {
+            "id": 448717,
+            "date": "2026-11-29",
+            "time": "17:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81549,
+              "name": "VfL Bad Schwartau",
+              "clubId": "0gll3ig"
+            },
+            "goalsFor": 58,
+            "goalsAgainst": 24,
+            "result": "W"
+          },
           {
             "id": 448711,
             "date": "2026-11-22",
@@ -4663,82 +4677,68 @@
             "goalsFor": 35,
             "goalsAgainst": 26,
             "result": "W"
-          },
-          {
-            "id": 448681,
-            "date": "2026-09-13",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81543,
-              "name": "TSV NORD HARRISLEE II",
-              "clubId": "0btnixw"
-            },
-            "goalsFor": 53,
-            "goalsAgainst": 20,
-            "result": "W"
           }
         ],
         "topScorers": [
           {
+            "playerId": "0g55ced",
+            "name": "Charlotte Rathjen",
+            "number": 11,
+            "games": 7,
+            "goals": 47,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 6.71,
+            "sevenMeterPercentage": null
+          },
+          {
             "playerId": "0g0yq7l",
             "name": "Lina Sandkamp",
             "number": 9,
-            "games": 6,
-            "goals": 39,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 6.5,
-            "sevenMeterPercentage": 50
+            "games": 7,
+            "goals": 46,
+            "sevenMeterGoals": 2,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 6.57,
+            "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "00rl1ny",
             "name": "Laura Sandkamp",
             "number": 6,
-            "games": 6,
-            "goals": 35,
+            "games": 7,
+            "goals": 44,
             "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 8,
-            "goalsPerGame": 5.83,
-            "sevenMeterPercentage": 87.5
-          },
-          {
-            "playerId": "0g55ced",
-            "name": "Charlotte Rathjen",
-            "number": 11,
-            "games": 6,
-            "goals": 32,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.33,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0498ogs",
-            "name": "Jule Braun",
-            "number": 5,
-            "games": 6,
-            "goals": 32,
-            "sevenMeterGoals": 14,
-            "sevenMeterAttempts": 18,
-            "goalsPerGame": 5.33,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 6.29,
             "sevenMeterPercentage": 77.8
           },
           {
             "playerId": "1ymtyss",
             "name": "Xenia Mayleen Strzysio",
             "number": 20,
-            "games": 6,
-            "goals": 27,
+            "games": 7,
+            "goals": 35,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.5,
+            "goalsPerGame": 5,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0498ogs",
+            "name": "Jule Braun",
+            "number": 5,
+            "games": 7,
+            "goals": 32,
+            "sevenMeterGoals": 14,
+            "sevenMeterAttempts": 18,
+            "goalsPerGame": 4.57,
+            "sevenMeterPercentage": 77.8
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -4989,19 +4989,33 @@
         "phaseName": "Kreisliga Männer - Staffel D",
         "competition": "Kreisliga Männer",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 3,
           "draws": 0,
-          "losses": 3,
-          "goalsFor": 152,
-          "goalsAgainst": 169,
-          "goalDifference": -17,
-          "winRate": 50,
-          "goalsForAvg": 25.33,
-          "goalsAgainstAvg": 28.17,
-          "goalDifferenceAvg": -2.83
+          "losses": 4,
+          "goalsFor": 176,
+          "goalsAgainst": 196,
+          "goalDifference": -20,
+          "winRate": 42.9,
+          "goalsForAvg": 25.14,
+          "goalsAgainstAvg": 28,
+          "goalDifferenceAvg": -2.86
         },
         "recent": [
+          {
+            "id": 505426,
+            "date": "2026-11-29",
+            "time": "14:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81775,
+              "name": "SC KIELER FÖRDE II",
+              "clubId": "00xfnlm"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 27,
+            "result": "L"
+          },
           {
             "id": 505421,
             "date": "2026-11-15",
@@ -5057,20 +5071,6 @@
             "goalsFor": 34,
             "goalsAgainst": 28,
             "result": "W"
-          },
-          {
-            "id": 505406,
-            "date": "2026-09-20",
-            "time": "16:15",
-            "isHome": false,
-            "opponent": {
-              "id": 81778,
-              "name": "Raisdorfer TSV",
-              "clubId": "08jowf3"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 22,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -5078,61 +5078,61 @@
             "playerId": "02c11xc",
             "name": "Florian Bunkenburg",
             "number": 9,
-            "games": 5,
-            "goals": 37,
-            "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 10,
-            "goalsPerGame": 7.4,
-            "sevenMeterPercentage": 70
+            "games": 6,
+            "goals": 40,
+            "sevenMeterGoals": 9,
+            "sevenMeterAttempts": 13,
+            "goalsPerGame": 6.67,
+            "sevenMeterPercentage": 69.2
+          },
+          {
+            "playerId": "19854am",
+            "name": "Paul Enno Stein",
+            "number": 25,
+            "games": 6,
+            "goals": 21,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 3.5,
+            "sevenMeterPercentage": 33.3
+          },
+          {
+            "playerId": "1ckqw2q",
+            "name": "Lasse Witthöft",
+            "number": 13,
+            "games": 6,
+            "goals": 20,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.33,
+            "sevenMeterPercentage": null
           },
           {
             "playerId": "1xzgjo0",
             "name": "Bjarne Freerich Voltz",
             "number": 38,
-            "games": 5,
-            "goals": 18,
+            "games": 6,
+            "goals": 19,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.6,
+            "goalsPerGame": 3.17,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0lu4znk",
             "name": "Jakob Maximilian Brüning",
             "number": 8,
-            "games": 4,
+            "games": 5,
             "goals": 17,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 4.25,
+            "goalsPerGame": 3.4,
             "sevenMeterPercentage": 100
-          },
-          {
-            "playerId": "0shw4g9",
-            "name": "Moritz Graaf",
-            "number": 44,
-            "games": 5,
-            "goals": 17,
-            "sevenMeterGoals": 2,
-            "sevenMeterAttempts": 5,
-            "goalsPerGame": 3.4,
-            "sevenMeterPercentage": 40
-          },
-          {
-            "playerId": "19854am",
-            "name": "Paul Enno Stein",
-            "number": 2,
-            "games": 5,
-            "goals": 17,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 3,
-            "goalsPerGame": 3.4,
-            "sevenMeterPercentage": 33.3
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -5387,19 +5387,33 @@
         "phaseName": "mD-KK-Hin",
         "competition": "Kreisklasse mD Neumünster",
         "season": {
-          "games": 6,
-          "wins": 3,
+          "games": 7,
+          "wins": 4,
           "draws": 0,
           "losses": 3,
-          "goalsFor": 119,
-          "goalsAgainst": 103,
-          "goalDifference": 16,
-          "winRate": 50,
-          "goalsForAvg": 19.83,
-          "goalsAgainstAvg": 17.17,
-          "goalDifferenceAvg": 2.67
+          "goalsFor": 133,
+          "goalsAgainst": 113,
+          "goalDifference": 20,
+          "winRate": 57.1,
+          "goalsForAvg": 19,
+          "goalsAgainstAvg": 16.14,
+          "goalDifferenceAvg": 2.86
         },
         "recent": [
+          {
+            "id": 532841,
+            "date": "2026-11-29",
+            "time": "13:00",
+            "isHome": false,
+            "opponent": {
+              "id": 87125,
+              "name": "HSG WABO 2011",
+              "clubId": "12j6jtz"
+            },
+            "goalsFor": 14,
+            "goalsAgainst": 10,
+            "result": "W"
+          },
           {
             "id": 532877,
             "date": "2026-11-22",
@@ -5455,20 +5469,6 @@
             "goalsFor": 14,
             "goalsAgainst": 16,
             "result": "L"
-          },
-          {
-            "id": 532851,
-            "date": "2026-09-20",
-            "time": "14:00",
-            "isHome": false,
-            "opponent": {
-              "id": 82507,
-              "name": "TUS HARTENHOLM",
-              "clubId": "11bbz3c"
-            },
-            "goalsFor": 16,
-            "goalsAgainst": 8,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -5487,50 +5487,50 @@
             "playerId": "1ba1lhj",
             "name": "Lev Stechmann",
             "number": 7,
-            "games": 6,
-            "goals": 24,
+            "games": 7,
+            "goals": 29,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 4,
+            "goalsPerGame": 4.14,
             "sevenMeterPercentage": 0
           },
           {
             "playerId": "0brppel",
             "name": "Tristan Wrage",
             "number": 10,
-            "games": 6,
-            "goals": 20,
+            "games": 7,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 3.33,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": 0
           },
           {
             "playerId": "1x5ik00",
             "name": "Jan Petersen",
             "number": 4,
-            "games": 6,
-            "goals": 17,
+            "games": 7,
+            "goals": 19,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.83,
+            "goalsPerGame": 2.71,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "09he6px",
             "name": "* *",
             "number": 15,
-            "games": 6,
-            "goals": 11,
+            "games": 7,
+            "goals": 12,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 1.83,
+            "goalsPerGame": 1.71,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -5978,19 +5978,33 @@
         "phaseName": "wJA-ROL-4",
         "competition": "wJA-Regionsoberliga",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 1,
           "draws": 1,
-          "losses": 4,
-          "goalsFor": 129,
-          "goalsAgainst": 233,
-          "goalDifference": -104,
-          "winRate": 16.7,
-          "goalsForAvg": 21.5,
-          "goalsAgainstAvg": 38.83,
-          "goalDifferenceAvg": -17.33
+          "losses": 5,
+          "goalsFor": 146,
+          "goalsAgainst": 292,
+          "goalDifference": -146,
+          "winRate": 14.3,
+          "goalsForAvg": 20.86,
+          "goalsAgainstAvg": 41.71,
+          "goalDifferenceAvg": -20.86
         },
         "recent": [
+          {
+            "id": 508105,
+            "date": "2026-11-29",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81971,
+              "name": "SC Buntekuh Lübeck wA",
+              "clubId": "0g9u6s1"
+            },
+            "goalsFor": 17,
+            "goalsAgainst": 59,
+            "result": "L"
+          },
           {
             "id": 508100,
             "date": "2026-11-21",
@@ -6046,20 +6060,6 @@
             "goalsFor": 14,
             "goalsAgainst": 63,
             "result": "L"
-          },
-          {
-            "id": 508123,
-            "date": "2026-09-13",
-            "time": "15:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81968,
-              "name": "HSG OHLAU",
-              "clubId": "0vigdzt"
-            },
-            "goalsFor": 37,
-            "goalsAgainst": 26,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -6078,50 +6078,50 @@
             "playerId": "0z3o31t",
             "name": "Lea Schmidt",
             "number": 7,
-            "games": 6,
-            "goals": 36,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 6,
-            "sevenMeterPercentage": null
+            "games": 7,
+            "goals": 45,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 6.43,
+            "sevenMeterPercentage": 100
           },
           {
             "playerId": "0qyonct",
             "name": "Henni-Martha Rickmann",
             "number": 14,
-            "games": 5,
-            "goals": 18,
-            "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 10,
-            "goalsPerGame": 3.6,
-            "sevenMeterPercentage": 70
+            "games": 6,
+            "goals": 21,
+            "sevenMeterGoals": 8,
+            "sevenMeterAttempts": 12,
+            "goalsPerGame": 3.5,
+            "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "0ils0a4",
             "name": "Fenija- Lucienne Bresemann",
             "number": 34,
-            "games": 5,
-            "goals": 7,
+            "games": 6,
+            "goals": 11,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 1.4,
+            "goalsPerGame": 1.83,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1hqs42a",
             "name": "Antonia Eva Jüttner",
             "number": 19,
-            "games": 5,
+            "games": 6,
             "goals": 4,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0.8,
+            "goalsPerGame": 0.67,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -6372,19 +6372,33 @@
         "phaseName": "Kreisliga Männer - Staffel E",
         "competition": "Kreisliga Männer",
         "season": {
-          "games": 7,
-          "wins": 4,
+          "games": 8,
+          "wins": 5,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 190,
-          "goalsAgainst": 154,
-          "goalDifference": 36,
-          "winRate": 57.1,
-          "goalsForAvg": 27.14,
-          "goalsAgainstAvg": 22,
-          "goalDifferenceAvg": 5.14
+          "goalsFor": 222,
+          "goalsAgainst": 185,
+          "goalDifference": 37,
+          "winRate": 62.5,
+          "goalsForAvg": 27.75,
+          "goalsAgainstAvg": 23.13,
+          "goalDifferenceAvg": 4.63
         },
         "recent": [
+          {
+            "id": 561286,
+            "date": "2026-11-29",
+            "time": "17:15",
+            "isHome": true,
+            "opponent": {
+              "id": 81689,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF III",
+              "clubId": "16gum8r"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 31,
+            "result": "W"
+          },
           {
             "id": 561262,
             "date": "2026-11-21",
@@ -6440,20 +6454,6 @@
             "goalsFor": 29,
             "goalsAgainst": 25,
             "result": "W"
-          },
-          {
-            "id": 561266,
-            "date": "2026-10-04",
-            "time": "16:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81671,
-              "name": "TSV HARDEBEK",
-              "clubId": "1atgz5r"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 25,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -6461,61 +6461,61 @@
             "playerId": "0qia1vh",
             "name": "Patrik Michel Klatt",
             "number": 11,
-            "games": 7,
-            "goals": 33,
+            "games": 8,
+            "goals": 36,
             "sevenMeterGoals": 10,
             "sevenMeterAttempts": 14,
-            "goalsPerGame": 4.71,
+            "goalsPerGame": 4.5,
             "sevenMeterPercentage": 71.4
           },
           {
             "playerId": "1xdiofd",
             "name": "Florian Schlatz",
             "number": 77,
-            "games": 7,
-            "goals": 29,
+            "games": 8,
+            "goals": 31,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.14,
+            "goalsPerGame": 3.88,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0k9hvn0",
             "name": "Daniel Ahrens",
             "number": 29,
-            "games": 4,
-            "goals": 23,
+            "games": 5,
+            "goals": 28,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.75,
+            "goalsPerGame": 5.6,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0k6zx41",
             "name": "Steven-Maikel Röpcke",
             "number": 4,
-            "games": 7,
-            "goals": 21,
+            "games": 8,
+            "goals": 27,
             "sevenMeterGoals": 2,
             "sevenMeterAttempts": 3,
-            "goalsPerGame": 3,
+            "goalsPerGame": 3.38,
             "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "0off7o1",
             "name": "Michael Menke",
             "number": 8,
-            "games": 6,
-            "goals": 18,
+            "games": 7,
+            "goals": 23,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 3,
+            "goalsPerGame": 3.29,
             "sevenMeterPercentage": 0
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
+          "finishedMatches": 8,
+          "lineupMatches": 8,
           "percentage": 100
         }
       }
@@ -6569,19 +6569,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 6,
-          "wins": 4,
+          "games": 7,
+          "wins": 5,
           "draws": 0,
           "losses": 2,
-          "goalsFor": 170,
-          "goalsAgainst": 145,
-          "goalDifference": 25,
-          "winRate": 66.7,
-          "goalsForAvg": 28.33,
-          "goalsAgainstAvg": 24.17,
-          "goalDifferenceAvg": 4.17
+          "goalsFor": 196,
+          "goalsAgainst": 164,
+          "goalDifference": 32,
+          "winRate": 71.4,
+          "goalsForAvg": 28,
+          "goalsAgainstAvg": 23.43,
+          "goalDifferenceAvg": 4.57
         },
         "recent": [
+          {
+            "id": 506442,
+            "date": "2026-11-29",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81926,
+              "name": "MTV Dänischenhagen III",
+              "clubId": "1e2ucwp"
+            },
+            "goalsFor": 26,
+            "goalsAgainst": 19,
+            "result": "W"
+          },
           {
             "id": 506448,
             "date": "2026-11-22",
@@ -6637,20 +6651,6 @@
             "goalsFor": 32,
             "goalsAgainst": 14,
             "result": "W"
-          },
-          {
-            "id": 506418,
-            "date": "2026-09-20",
-            "time": "19:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81931,
-              "name": "SG HANDBALL EIDERTAL",
-              "clubId": "1ftrwtg"
-            },
-            "goalsFor": 26,
-            "goalsAgainst": 18,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -6658,33 +6658,44 @@
             "playerId": "1t7f2j9",
             "name": "Kathrin Horst",
             "number": 13,
-            "games": 6,
-            "goals": 60,
-            "sevenMeterGoals": 25,
-            "sevenMeterAttempts": 28,
-            "goalsPerGame": 10,
-            "sevenMeterPercentage": 89.3
+            "games": 7,
+            "goals": 69,
+            "sevenMeterGoals": 26,
+            "sevenMeterAttempts": 29,
+            "goalsPerGame": 9.86,
+            "sevenMeterPercentage": 89.7
           },
           {
             "playerId": "10hr4j6",
             "name": "Alexandra Raddatz",
             "number": 3,
-            "games": 6,
-            "goals": 34,
+            "games": 7,
+            "goals": 35,
             "sevenMeterGoals": 8,
             "sevenMeterAttempts": 8,
-            "goalsPerGame": 5.67,
+            "goalsPerGame": 5,
             "sevenMeterPercentage": 100
           },
           {
             "playerId": "07ei4xe",
             "name": "Kristin Goele",
             "number": 25,
-            "games": 6,
-            "goals": 16,
+            "games": 7,
+            "goals": 19,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.67,
+            "goalsPerGame": 2.71,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0eru6rr",
+            "name": "Nina Reinecke",
+            "number": 17,
+            "games": 5,
+            "goals": 15,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           },
           {
@@ -6697,22 +6708,11 @@
             "sevenMeterAttempts": 0,
             "goalsPerGame": 3.5,
             "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0eru6rr",
-            "name": "Nina Reinecke",
-            "number": 17,
-            "games": 4,
-            "goals": 13,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.25,
-            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -6766,19 +6766,33 @@
         "phaseName": "MJC-RL-2",
         "competition": "Regionsliga MÄNNLICH",
         "season": {
-          "games": 5,
+          "games": 6,
           "wins": 1,
           "draws": 0,
-          "losses": 4,
-          "goalsFor": 69,
-          "goalsAgainst": 157,
-          "goalDifference": -88,
-          "winRate": 20,
-          "goalsForAvg": 13.8,
-          "goalsAgainstAvg": 31.4,
-          "goalDifferenceAvg": -17.6
+          "losses": 5,
+          "goalsFor": 88,
+          "goalsAgainst": 193,
+          "goalDifference": -105,
+          "winRate": 16.7,
+          "goalsForAvg": 14.67,
+          "goalsAgainstAvg": 32.17,
+          "goalDifferenceAvg": -17.5
         },
         "recent": [
+          {
+            "id": 677898,
+            "date": "2026-11-29",
+            "time": "15:30",
+            "isHome": false,
+            "opponent": {
+              "id": 82193,
+              "name": "SG PAHLHUDE/TELLINGSTEDT",
+              "clubId": "0odgr6l"
+            },
+            "goalsFor": 19,
+            "goalsAgainst": 36,
+            "result": "L"
+          },
           {
             "id": 677938,
             "date": "2026-11-20",
@@ -6834,20 +6848,6 @@
             "goalsFor": 12,
             "goalsAgainst": 36,
             "result": "L"
-          },
-          {
-            "id": 677904,
-            "date": "2026-09-26",
-            "time": "16:00",
-            "isHome": false,
-            "opponent": {
-              "id": 82195,
-              "name": "TURA MELDORF II",
-              "clubId": "1gz2zvt"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 38,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -6855,34 +6855,45 @@
             "playerId": "1azox52",
             "name": "Henning Alexander Frank",
             "number": 15,
-            "games": 4,
-            "goals": 27,
+            "games": 5,
+            "goals": 36,
             "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 6.75,
-            "sevenMeterPercentage": null
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 7.2,
+            "sevenMeterPercentage": 0
           },
           {
             "playerId": "1sehzss",
             "name": "Ferdinand Johannes Ludwig Frank",
             "number": 29,
-            "games": 4,
-            "goals": 17,
+            "games": 5,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.25,
+            "goalsPerGame": 4.2,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1dr93ko",
             "name": "Noa Langholf",
             "number": 10,
-            "games": 4,
-            "goals": 11,
+            "games": 5,
+            "goals": 14,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 2.75,
+            "goalsPerGame": 2.8,
             "sevenMeterPercentage": 0
+          },
+          {
+            "playerId": "0qvnebn",
+            "name": "Lasse Haacks",
+            "number": 18,
+            "games": 3,
+            "goals": 5,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 1.67,
+            "sevenMeterPercentage": null
           },
           {
             "playerId": "0sdgxcl",
@@ -6894,23 +6905,12 @@
             "sevenMeterAttempts": 0,
             "goalsPerGame": 2,
             "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0qvnebn",
-            "name": "Lasse Haacks",
-            "number": 18,
-            "games": 2,
-            "goals": 3,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 1.5,
-            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 5,
-          "lineupMatches": 4,
-          "percentage": 80
+          "finishedMatches": 6,
+          "lineupMatches": 5,
+          "percentage": 83.3
         }
       }
     },
@@ -6955,6 +6955,160 @@
         "ageGroup": "senior",
         "gender": "female",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81853",
+        "name": "HSG Herzhorn/Kollmar/Neuendorf II",
+        "phaseId": "12967",
+        "phaseName": "Kreisoberliga Frauen West",
+        "competition": "Kreisoberliga Frauen",
+        "season": {
+          "games": 6,
+          "wins": 3,
+          "draws": 0,
+          "losses": 3,
+          "goalsFor": 151,
+          "goalsAgainst": 171,
+          "goalDifference": -20,
+          "winRate": 50,
+          "goalsForAvg": 25.17,
+          "goalsAgainstAvg": 28.5,
+          "goalDifferenceAvg": -3.33
+        },
+        "recent": [
+          {
+            "id": 514353,
+            "date": "2026-11-21",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81836,
+              "name": "Bramstedter TS",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 15,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
+          {
+            "id": 514359,
+            "date": "2026-11-17",
+            "time": "20:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81837,
+              "name": "HSG 91 NORTORF",
+              "clubId": "08ocj2r"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
+          {
+            "id": 514398,
+            "date": "2026-11-15",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81889,
+              "name": "SV Henstedt-Ulzburg III",
+              "clubId": "1j3w2i1"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 27,
+            "result": "L"
+          },
+          {
+            "id": 514392,
+            "date": "2026-11-07",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81839,
+              "name": "HSG SCHÜLP/WESTERRÖNFELD/RENDSBURG II",
+              "clubId": "1myb91w"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 30,
+            "result": "L"
+          },
+          {
+            "id": 514372,
+            "date": "2026-09-27",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81859,
+              "name": "SG DITHMARSCHEN SÜD II",
+              "clubId": "0v7ucet"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 27,
+            "result": "W"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "1diu5fg",
+            "name": "Claudia Eifler",
+            "number": 6,
+            "games": 6,
+            "goals": 40,
+            "sevenMeterGoals": 15,
+            "sevenMeterAttempts": 18,
+            "goalsPerGame": 6.67,
+            "sevenMeterPercentage": 83.3
+          },
+          {
+            "playerId": "0n27yi7",
+            "name": "Dacia Norina Stabenow",
+            "number": 51,
+            "games": 6,
+            "goals": 27,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 11,
+            "goalsPerGame": 4.5,
+            "sevenMeterPercentage": 90.9
+          },
+          {
+            "playerId": "06f6upk",
+            "name": "Martina Rathsach",
+            "number": 44,
+            "games": 6,
+            "goals": 26,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4.33,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1lpfmrg",
+            "name": "Velvet Kassandra Stabenow",
+            "number": 77,
+            "games": 6,
+            "goals": 11,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 1.83,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "091jzy8",
+            "name": "Lea Zielke",
+            "number": 17,
+            "games": 4,
+            "goals": 10,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 2.5,
+            "sevenMeterPercentage": 100
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 6,
+          "lineupMatches": 6,
+          "percentage": 100
+        }
       }
     },
     {
@@ -8186,6 +8340,160 @@
         "ageGroup": "youth",
         "gender": "male",
         "matchMinutes": 50
+      },
+      "opponentProfile": {
+        "teamId": "82009",
+        "name": "HSG OHLAU",
+        "phaseId": "14694",
+        "phaseName": "mJB-ROL-2",
+        "competition": "Regionsoberliga MÄNNLICH",
+        "season": {
+          "games": 10,
+          "wins": 0,
+          "draws": 0,
+          "losses": 10,
+          "goalsFor": 237,
+          "goalsAgainst": 411,
+          "goalDifference": -174,
+          "winRate": 0,
+          "goalsForAvg": 23.7,
+          "goalsAgainstAvg": 41.1,
+          "goalDifferenceAvg": -17.4
+        },
+        "recent": [
+          {
+            "id": 417895,
+            "date": "2026-11-28",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 95169,
+              "name": "TSV Ellerau II",
+              "clubId": "1u01tx2"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 42,
+            "result": "L"
+          },
+          {
+            "id": 417889,
+            "date": "2026-11-15",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 87229,
+              "name": "ATSV STOCKELSDORF",
+              "clubId": "0xo2eha"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
+          {
+            "id": 417883,
+            "date": "2026-11-07",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 87228,
+              "name": "HSG Lübecker Bucht",
+              "clubId": "0xeeh9s"
+            },
+            "goalsFor": 13,
+            "goalsAgainst": 40,
+            "result": "L"
+          },
+          {
+            "id": 417877,
+            "date": "2026-11-01",
+            "time": "13:15",
+            "isHome": true,
+            "opponent": {
+              "id": 87227,
+              "name": "HSG OSTSEE NEUSTADT/GRÖMITZ",
+              "clubId": "0jkvdbu"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 44,
+            "result": "L"
+          },
+          {
+            "id": 417859,
+            "date": "2026-10-25",
+            "time": "13:00",
+            "isHome": false,
+            "opponent": {
+              "id": 82011,
+              "name": "VFL GEESTHACHT",
+              "clubId": "06kfb6c"
+            },
+            "goalsFor": 16,
+            "goalsAgainst": 47,
+            "result": "L"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "1581yib",
+            "name": "Ben Louis Bargel",
+            "number": 8,
+            "games": 9,
+            "goals": 74,
+            "sevenMeterGoals": 7,
+            "sevenMeterAttempts": 8,
+            "goalsPerGame": 8.22,
+            "sevenMeterPercentage": 87.5
+          },
+          {
+            "playerId": "1km70mk",
+            "name": "Max Schäfer",
+            "number": 14,
+            "games": 9,
+            "goals": 39,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4.33,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1ke8rn1",
+            "name": "Ben Johannes Lemke",
+            "number": 7,
+            "games": 7,
+            "goals": 37,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 4,
+            "goalsPerGame": 5.29,
+            "sevenMeterPercentage": 75
+          },
+          {
+            "playerId": "1lq1i95",
+            "name": "Sammy Joseph Hall Kempf",
+            "number": 2,
+            "games": 8,
+            "goals": 31,
+            "sevenMeterGoals": 4,
+            "sevenMeterAttempts": 4,
+            "goalsPerGame": 3.88,
+            "sevenMeterPercentage": 100
+          },
+          {
+            "playerId": "0d3fn5h",
+            "name": "Julian Magnus Hagen Lippke",
+            "number": 11,
+            "games": 9,
+            "goals": 16,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 1.78,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 10,
+          "lineupMatches": 10,
+          "percentage": 100
+        }
       }
     },
     {
@@ -8426,6 +8734,160 @@
         "ageGroup": "youth",
         "gender": "female",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81968",
+        "name": "HSG OHLAU",
+        "phaseId": "13873",
+        "phaseName": "wJA-ROL-4",
+        "competition": "wJA-Regionsoberliga",
+        "season": {
+          "games": 7,
+          "wins": 1,
+          "draws": 0,
+          "losses": 6,
+          "goalsFor": 162,
+          "goalsAgainst": 276,
+          "goalDifference": -114,
+          "winRate": 14.3,
+          "goalsForAvg": 23.14,
+          "goalsAgainstAvg": 39.43,
+          "goalDifferenceAvg": -16.29
+        },
+        "recent": [
+          {
+            "id": 508103,
+            "date": "2026-11-29",
+            "time": "13:15",
+            "isHome": true,
+            "opponent": {
+              "id": 81974,
+              "name": "VFL GEESTHACHT",
+              "clubId": "06kfb6c"
+            },
+            "goalsFor": 17,
+            "goalsAgainst": 46,
+            "result": "L"
+          },
+          {
+            "id": 508095,
+            "date": "2026-11-08",
+            "time": "17:15",
+            "isHome": true,
+            "opponent": {
+              "id": 81972,
+              "name": "BOIZENBURGER HV",
+              "clubId": "1wbsvia"
+            },
+            "goalsFor": 41,
+            "goalsAgainst": 29,
+            "result": "W"
+          },
+          {
+            "id": 508091,
+            "date": "2026-11-01",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81971,
+              "name": "SC Buntekuh Lübeck wA",
+              "clubId": "0g9u6s1"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 39,
+            "result": "L"
+          },
+          {
+            "id": 508078,
+            "date": "2026-10-04",
+            "time": "12:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81960,
+              "name": "HSG WABO 2011",
+              "clubId": "12j6jtz"
+            },
+            "goalsFor": 18,
+            "goalsAgainst": 45,
+            "result": "L"
+          },
+          {
+            "id": 508087,
+            "date": "2026-09-27",
+            "time": "16:45",
+            "isHome": true,
+            "opponent": {
+              "id": 81970,
+              "name": "HSG WAGRIEN",
+              "clubId": "055eb7a"
+            },
+            "goalsFor": 12,
+            "goalsAgainst": 54,
+            "result": "L"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "0sdui3c",
+            "name": "Merle Leinung",
+            "number": 11,
+            "games": 7,
+            "goals": 81,
+            "sevenMeterGoals": 7,
+            "sevenMeterAttempts": 10,
+            "goalsPerGame": 11.57,
+            "sevenMeterPercentage": 70
+          },
+          {
+            "playerId": "0o8begz",
+            "name": "Fenja Mertschat",
+            "number": 14,
+            "games": 6,
+            "goals": 18,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 3,
+            "sevenMeterPercentage": 100
+          },
+          {
+            "playerId": "1dlcdmf",
+            "name": "Damiana Bonilla González",
+            "number": 12,
+            "games": 6,
+            "goals": 16,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 2.67,
+            "sevenMeterPercentage": 0
+          },
+          {
+            "playerId": "1c6c6jb",
+            "name": "Leonie Harder",
+            "number": 6,
+            "games": 4,
+            "goals": 9,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.25,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0w135vw",
+            "name": "Sophie Carolin Schulz",
+            "number": 4,
+            "games": 1,
+            "goals": 7,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 7,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 7,
+          "lineupMatches": 7,
+          "percentage": 100
+        }
       }
     },
     {
@@ -8666,6 +9128,160 @@
         "ageGroup": "senior",
         "gender": "female",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81546",
+        "name": "SV Henstedt-Ulzburg II",
+        "phaseId": "14062",
+        "phaseName": "Meisterrunde",
+        "competition": "Oberliga Schleswig-Holstein Frauen",
+        "season": {
+          "games": 8,
+          "wins": 2,
+          "draws": 1,
+          "losses": 5,
+          "goalsFor": 178,
+          "goalsAgainst": 191,
+          "goalDifference": -13,
+          "winRate": 25,
+          "goalsForAvg": 22.25,
+          "goalsAgainstAvg": 23.88,
+          "goalDifferenceAvg": -1.63
+        },
+        "recent": [
+          {
+            "id": 448720,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81543,
+              "name": "TSV NORD HARRISLEE II",
+              "clubId": "0btnixw"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 23,
+            "result": "D"
+          },
+          {
+            "id": 448713,
+            "date": "2026-11-22",
+            "time": "14:30",
+            "isHome": true,
+            "opponent": {
+              "id": 81542,
+              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN",
+              "clubId": "1hf9d75"
+            },
+            "goalsFor": 25,
+            "goalsAgainst": 28,
+            "result": "L"
+          },
+          {
+            "id": 448680,
+            "date": "2026-11-15",
+            "time": "18:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81547,
+              "name": "DIE HAIE I HSG Horst/Kiebitzreihe",
+              "clubId": "1w9jsx8"
+            },
+            "goalsFor": 19,
+            "goalsAgainst": 20,
+            "result": "L"
+          },
+          {
+            "id": 448706,
+            "date": "2026-11-07",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81541,
+              "name": "ATSV STOCKELSDORF II",
+              "clubId": "0xo2eha"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 28,
+            "result": "L"
+          },
+          {
+            "id": 448697,
+            "date": "2026-09-26",
+            "time": "16:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81550,
+              "name": "SV TODESFELDE II",
+              "clubId": "1ffvokm"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 17,
+            "result": "W"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "0vn37a3",
+            "name": "Mariella Suplie",
+            "number": 7,
+            "games": 8,
+            "goals": 44,
+            "sevenMeterGoals": 9,
+            "sevenMeterAttempts": 14,
+            "goalsPerGame": 5.5,
+            "sevenMeterPercentage": 64.3
+          },
+          {
+            "playerId": "0uvfxhg",
+            "name": "Annika Viktoria Fimmen",
+            "number": 29,
+            "games": 7,
+            "goals": 24,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.43,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1paqaxe",
+            "name": "Katja Gerber",
+            "number": 13,
+            "games": 8,
+            "goals": 23,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 4,
+            "goalsPerGame": 2.88,
+            "sevenMeterPercentage": 75
+          },
+          {
+            "playerId": "1gt40y0",
+            "name": "Laureen Bruhns",
+            "number": 19,
+            "games": 8,
+            "goals": 17,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 2.13,
+            "sevenMeterPercentage": 100
+          },
+          {
+            "playerId": "11eirb1",
+            "name": "Lia Sophie Drahn",
+            "number": 66,
+            "games": 7,
+            "goals": 15,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.14,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 8,
+          "lineupMatches": 8,
+          "percentage": 100
+        }
       }
     },
     {
@@ -8717,19 +9333,47 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 5,
-          "wins": 3,
+          "games": 7,
+          "wins": 5,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 151,
-          "goalsAgainst": 137,
-          "goalDifference": 14,
-          "winRate": 60,
-          "goalsForAvg": 30.2,
-          "goalsAgainstAvg": 27.4,
-          "goalDifferenceAvg": 2.8
+          "goalsFor": 220,
+          "goalsAgainst": 191,
+          "goalDifference": 29,
+          "winRate": 71.4,
+          "goalsForAvg": 31.43,
+          "goalsAgainstAvg": 27.29,
+          "goalDifferenceAvg": 4.14
         },
         "recent": [
+          {
+            "id": 506440,
+            "date": "2026-11-29",
+            "time": "12:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81931,
+              "name": "SG HANDBALL EIDERTAL",
+              "clubId": "1ftrwtg"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 26,
+            "result": "W"
+          },
+          {
+            "id": 506410,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "isHome": true,
+            "opponent": {
+              "id": 94481,
+              "name": "SG Handball Neumünster III",
+              "clubId": "1yrb3n9"
+            },
+            "goalsFor": 34,
+            "goalsAgainst": 28,
+            "result": "W"
+          },
           {
             "id": 506435,
             "date": "2026-11-14",
@@ -8771,34 +9415,6 @@
             "goalsFor": 31,
             "goalsAgainst": 27,
             "result": "W"
-          },
-          {
-            "id": 506420,
-            "date": "2026-10-04",
-            "time": "14:30",
-            "isHome": false,
-            "opponent": {
-              "id": 81926,
-              "name": "MTV Dänischenhagen III",
-              "clubId": "1e2ucwp"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 26,
-            "result": "W"
-          },
-          {
-            "id": 506415,
-            "date": "2026-09-19",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81916,
-              "name": "TSV ALTENHOLZ",
-              "clubId": "0gqip3x"
-            },
-            "goalsFor": 31,
-            "goalsAgainst": 31,
-            "result": "D"
           }
         ],
         "topScorers": [
@@ -8806,61 +9422,61 @@
             "playerId": "1oz0x9a",
             "name": "Selina Schröder",
             "number": 4,
-            "games": 5,
-            "goals": 38,
+            "games": 7,
+            "goals": 57,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 7.6,
+            "goalsPerGame": 8.14,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1qogs97",
             "name": "Malena Diesing",
             "number": 14,
-            "games": 4,
-            "goals": 23,
-            "sevenMeterGoals": 4,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 5.75,
-            "sevenMeterPercentage": 57.1
-          },
-          {
-            "playerId": "0uyzq3z",
-            "name": "Lucy Falkenhahn",
-            "number": 11,
-            "games": 5,
-            "goals": 21,
-            "sevenMeterGoals": 9,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 4.2,
-            "sevenMeterPercentage": 69.2
+            "games": 6,
+            "goals": 37,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 15,
+            "goalsPerGame": 6.17,
+            "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "0oa9m11",
             "name": "Hannah Julia Kuhberg",
             "number": 7,
-            "games": 4,
-            "goals": 19,
+            "games": 6,
+            "goals": 28,
             "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.75,
-            "sevenMeterPercentage": null
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 4.67,
+            "sevenMeterPercentage": 0
           },
           {
             "playerId": "0yga81j",
             "name": "Alina Storck",
             "number": 72,
-            "games": 5,
-            "goals": 15,
-            "sevenMeterGoals": 2,
-            "sevenMeterAttempts": 3,
-            "goalsPerGame": 3,
-            "sevenMeterPercentage": 66.7
+            "games": 7,
+            "goals": 26,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 5,
+            "goalsPerGame": 3.71,
+            "sevenMeterPercentage": 60
+          },
+          {
+            "playerId": "0uyzq3z",
+            "name": "Lucy Falkenhahn",
+            "number": 11,
+            "games": 7,
+            "goals": 23,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 16,
+            "goalsPerGame": 3.29,
+            "sevenMeterPercentage": 62.5
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 5,
-          "lineupMatches": 5,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -9146,6 +9762,160 @@
         "ageGroup": "senior",
         "gender": "male",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81688",
+        "name": "SG Kollmar/Neuendorf II",
+        "phaseId": "12973",
+        "phaseName": "Kreisliga Männer - Staffel E",
+        "competition": "Kreisliga Männer",
+        "season": {
+          "games": 7,
+          "wins": 1,
+          "draws": 0,
+          "losses": 6,
+          "goalsFor": 168,
+          "goalsAgainst": 239,
+          "goalDifference": -71,
+          "winRate": 14.3,
+          "goalsForAvg": 24,
+          "goalsAgainstAvg": 34.14,
+          "goalDifferenceAvg": -10.14
+        },
+        "recent": [
+          {
+            "id": 561284,
+            "date": "2026-11-28",
+            "time": "19:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81721,
+              "name": "TSV Ellerau II",
+              "clubId": "1u01tx2"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 38,
+            "result": "L"
+          },
+          {
+            "id": 561264,
+            "date": "2026-11-20",
+            "time": "20:15",
+            "isHome": false,
+            "opponent": {
+              "id": 81689,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF III",
+              "clubId": "16gum8r"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 38,
+            "result": "L"
+          },
+          {
+            "id": 561274,
+            "date": "2026-11-07",
+            "time": "16:15",
+            "isHome": false,
+            "opponent": {
+              "id": 81724,
+              "name": "HSG OHLAU",
+              "clubId": "0vigdzt"
+            },
+            "goalsFor": 12,
+            "goalsAgainst": 35,
+            "result": "L"
+          },
+          {
+            "id": 561269,
+            "date": "2026-10-31",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81687,
+              "name": "SG Hörnerkirchen/Hohenfelde",
+              "clubId": "0c4lr57"
+            },
+            "goalsFor": 22,
+            "goalsAgainst": 33,
+            "result": "L"
+          },
+          {
+            "id": 561248,
+            "date": "2026-09-27",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81690,
+              "name": "HSG STÖRTAL HUMMELN II",
+              "clubId": "1qw4nbk"
+            },
+            "goalsFor": 21,
+            "goalsAgainst": 37,
+            "result": "L"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "1m2qnvb",
+            "name": "Hannes Peter Nagel",
+            "number": 13,
+            "games": 7,
+            "goals": 45,
+            "sevenMeterGoals": 6,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 6.43,
+            "sevenMeterPercentage": 66.7
+          },
+          {
+            "playerId": "0x694ku",
+            "name": "Kai Hölk",
+            "number": 8,
+            "games": 6,
+            "goals": 27,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4.5,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1iy1xld",
+            "name": "Marco Kaluscha",
+            "number": 2,
+            "games": 5,
+            "goals": 24,
+            "sevenMeterGoals": 7,
+            "sevenMeterAttempts": 10,
+            "goalsPerGame": 4.8,
+            "sevenMeterPercentage": 70
+          },
+          {
+            "playerId": "1femci7",
+            "name": "Per-Erik Schade",
+            "number": 18,
+            "games": 6,
+            "goals": 23,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.83,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1h7mq7t",
+            "name": "Matthis Dederichs",
+            "number": 6,
+            "games": 5,
+            "goals": 11,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.2,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 7,
+          "lineupMatches": 7,
+          "percentage": 100
+        }
       }
     },
     {
@@ -9189,6 +9959,160 @@
         "ageGroup": "senior",
         "gender": "male",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81694",
+        "name": "TuRa Meldorf",
+        "phaseId": "12963",
+        "phaseName": "Kreisoberliga Männer West",
+        "competition": "Kreisoberliga Männer",
+        "season": {
+          "games": 8,
+          "wins": 2,
+          "draws": 1,
+          "losses": 5,
+          "goalsFor": 239,
+          "goalsAgainst": 258,
+          "goalDifference": -19,
+          "winRate": 25,
+          "goalsForAvg": 29.88,
+          "goalsAgainstAvg": 32.25,
+          "goalDifferenceAvg": -2.38
+        },
+        "recent": [
+          {
+            "id": 504593,
+            "date": "2026-11-27",
+            "time": "20:15",
+            "isHome": true,
+            "opponent": {
+              "id": 81682,
+              "name": "SG Kollmar/Neuendorf",
+              "clubId": "0txboff"
+            },
+            "goalsFor": 33,
+            "goalsAgainst": 31,
+            "result": "W"
+          },
+          {
+            "id": 504560,
+            "date": "2026-11-21",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81686,
+              "name": "DIE HAIE I HSG Horst/Kiebitzreihe II",
+              "clubId": "1w9jsx8"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 35,
+            "result": "L"
+          },
+          {
+            "id": 504586,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81684,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF II",
+              "clubId": "16gum8r"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 35,
+            "result": "D"
+          },
+          {
+            "id": 504580,
+            "date": "2026-11-07",
+            "time": "18:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81693,
+              "name": "TSV Weddingstedt II",
+              "clubId": "1ehf4g9"
+            },
+            "goalsFor": 33,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
+          {
+            "id": 504573,
+            "date": "2026-11-01",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81720,
+              "name": "HSG KALKBERG 06",
+              "clubId": "03erpv1"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 37,
+            "result": "L"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "1l9ori7",
+            "name": "Steffen Boe",
+            "number": 5,
+            "games": 7,
+            "goals": 48,
+            "sevenMeterGoals": 15,
+            "sevenMeterAttempts": 17,
+            "goalsPerGame": 6.86,
+            "sevenMeterPercentage": 88.2
+          },
+          {
+            "playerId": "15rk9n8",
+            "name": "Jonas Döhren",
+            "number": 51,
+            "games": 8,
+            "goals": 43,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 5.38,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1ulfb95",
+            "name": "Lasse Petersen",
+            "number": 4,
+            "games": 7,
+            "goals": 39,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 5.57,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0ylsnlk",
+            "name": "Finn Appelt",
+            "number": 17,
+            "games": 8,
+            "goals": 23,
+            "sevenMeterGoals": 5,
+            "sevenMeterAttempts": 10,
+            "goalsPerGame": 2.88,
+            "sevenMeterPercentage": 50
+          },
+          {
+            "playerId": "1ppi9be",
+            "name": "Finn Janick Soltau",
+            "number": 22,
+            "games": 5,
+            "goals": 21,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4.2,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 8,
+          "lineupMatches": 8,
+          "percentage": 100
+        }
       }
     },
     {
@@ -9240,19 +10164,33 @@
         "phaseName": "wJB-RL-2",
         "competition": "Regionsliga WEIBLICH",
         "season": {
-          "games": 5,
+          "games": 6,
           "wins": 2,
-          "draws": 0,
+          "draws": 1,
           "losses": 3,
           "goalsFor": 112,
           "goalsAgainst": 126,
           "goalDifference": -14,
-          "winRate": 40,
-          "goalsForAvg": 22.4,
-          "goalsAgainstAvg": 25.2,
-          "goalDifferenceAvg": -2.8
+          "winRate": 33.3,
+          "goalsForAvg": 18.67,
+          "goalsAgainstAvg": 21,
+          "goalDifferenceAvg": -2.33
         },
         "recent": [
+          {
+            "id": 419781,
+            "date": "2026-11-29",
+            "time": "14:00",
+            "isHome": true,
+            "opponent": {
+              "id": 82027,
+              "name": "HSG WABO 2011",
+              "clubId": "12j6jtz"
+            },
+            "goalsFor": 0,
+            "goalsAgainst": 0,
+            "result": "D"
+          },
           {
             "id": 419756,
             "date": "2026-11-22",
@@ -9308,20 +10246,6 @@
             "goalsFor": 21,
             "goalsAgainst": 27,
             "result": "L"
-          },
-          {
-            "id": 419759,
-            "date": "2026-09-12",
-            "time": "13:00",
-            "isHome": true,
-            "opponent": {
-              "id": 87275,
-              "name": "SG Handball Neumünster II",
-              "clubId": "1yrb3n9"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 27,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -9329,44 +10253,44 @@
             "playerId": "11let04",
             "name": "* *",
             "number": 30,
-            "games": 5,
+            "games": 6,
             "goals": 27,
             "sevenMeterGoals": 7,
             "sevenMeterAttempts": 10,
-            "goalsPerGame": 5.4,
+            "goalsPerGame": 4.5,
             "sevenMeterPercentage": 70
           },
           {
             "playerId": "0f9aooz",
             "name": "* *",
             "number": 26,
-            "games": 4,
+            "games": 5,
             "goals": 20,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 5,
+            "goalsPerGame": 4,
             "sevenMeterPercentage": 0
           },
           {
             "playerId": "13aintb",
             "name": "* *",
             "number": 50,
-            "games": 4,
+            "games": 5,
             "goals": 15,
             "sevenMeterGoals": 2,
             "sevenMeterAttempts": 3,
-            "goalsPerGame": 3.75,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "1i2lz45",
             "name": "* *",
             "number": 32,
-            "games": 5,
+            "games": 6,
             "goals": 12,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 2,
-            "goalsPerGame": 2.4,
+            "goalsPerGame": 2,
             "sevenMeterPercentage": 0
           },
           {
@@ -9382,8 +10306,8 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 5,
-          "lineupMatches": 5,
+          "finishedMatches": 6,
+          "lineupMatches": 6,
           "percentage": 100
         }
       }
@@ -13966,6 +14890,160 @@
         "ageGroup": "senior",
         "gender": "female",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81853",
+        "name": "HSG Herzhorn/Kollmar/Neuendorf II",
+        "phaseId": "12967",
+        "phaseName": "Kreisoberliga Frauen West",
+        "competition": "Kreisoberliga Frauen",
+        "season": {
+          "games": 6,
+          "wins": 3,
+          "draws": 0,
+          "losses": 3,
+          "goalsFor": 151,
+          "goalsAgainst": 171,
+          "goalDifference": -20,
+          "winRate": 50,
+          "goalsForAvg": 25.17,
+          "goalsAgainstAvg": 28.5,
+          "goalDifferenceAvg": -3.33
+        },
+        "recent": [
+          {
+            "id": 514353,
+            "date": "2026-11-21",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81836,
+              "name": "Bramstedter TS",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 15,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
+          {
+            "id": 514359,
+            "date": "2026-11-17",
+            "time": "20:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81837,
+              "name": "HSG 91 NORTORF",
+              "clubId": "08ocj2r"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
+          {
+            "id": 514398,
+            "date": "2026-11-15",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81889,
+              "name": "SV Henstedt-Ulzburg III",
+              "clubId": "1j3w2i1"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 27,
+            "result": "L"
+          },
+          {
+            "id": 514392,
+            "date": "2026-11-07",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81839,
+              "name": "HSG SCHÜLP/WESTERRÖNFELD/RENDSBURG II",
+              "clubId": "1myb91w"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 30,
+            "result": "L"
+          },
+          {
+            "id": 514372,
+            "date": "2026-09-27",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81859,
+              "name": "SG DITHMARSCHEN SÜD II",
+              "clubId": "0v7ucet"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 27,
+            "result": "W"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "1diu5fg",
+            "name": "Claudia Eifler",
+            "number": 6,
+            "games": 6,
+            "goals": 40,
+            "sevenMeterGoals": 15,
+            "sevenMeterAttempts": 18,
+            "goalsPerGame": 6.67,
+            "sevenMeterPercentage": 83.3
+          },
+          {
+            "playerId": "0n27yi7",
+            "name": "Dacia Norina Stabenow",
+            "number": 51,
+            "games": 6,
+            "goals": 27,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 11,
+            "goalsPerGame": 4.5,
+            "sevenMeterPercentage": 90.9
+          },
+          {
+            "playerId": "06f6upk",
+            "name": "Martina Rathsach",
+            "number": 44,
+            "games": 6,
+            "goals": 26,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4.33,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1lpfmrg",
+            "name": "Velvet Kassandra Stabenow",
+            "number": 77,
+            "games": 6,
+            "goals": 11,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 1.83,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "091jzy8",
+            "name": "Lea Zielke",
+            "number": 17,
+            "games": 4,
+            "goals": 10,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 2.5,
+            "sevenMeterPercentage": 100
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 6,
+          "lineupMatches": 6,
+          "percentage": 100
+        }
       }
     },
     {
@@ -19901,19 +20979,33 @@
         "phaseName": "Kreisliga Männer - Staffel E",
         "competition": "Kreisliga Männer",
         "season": {
-          "games": 5,
+          "games": 6,
           "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "goalsFor": 145,
-          "goalsAgainst": 136,
-          "goalDifference": 9,
-          "winRate": 60,
-          "goalsForAvg": 29,
-          "goalsAgainstAvg": 27.2,
-          "goalDifferenceAvg": 1.8
+          "losses": 3,
+          "goalsFor": 175,
+          "goalsAgainst": 168,
+          "goalDifference": 7,
+          "winRate": 50,
+          "goalsForAvg": 29.17,
+          "goalsAgainstAvg": 28,
+          "goalDifferenceAvg": 1.17
         },
         "recent": [
+          {
+            "id": 561283,
+            "date": "2026-11-29",
+            "time": "17:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81671,
+              "name": "TSV HARDEBEK",
+              "clubId": "1atgz5r"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 32,
+            "result": "L"
+          },
           {
             "id": 561263,
             "date": "2026-11-22",
@@ -19969,20 +21061,6 @@
             "goalsFor": 35,
             "goalsAgainst": 30,
             "result": "W"
-          },
-          {
-            "id": 561253,
-            "date": "2026-09-13",
-            "time": "16:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81691,
-              "name": "DIE HAIE I HSG Horst/Kiebitzreihe III",
-              "clubId": "1w9jsx8"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 21,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -19990,12 +21068,23 @@
             "playerId": "0azdj3f",
             "name": "Flemming Voß",
             "number": 30,
-            "games": 5,
-            "goals": 32,
+            "games": 6,
+            "goals": 34,
             "sevenMeterGoals": 11,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 6.4,
-            "sevenMeterPercentage": 84.6
+            "sevenMeterAttempts": 14,
+            "goalsPerGame": 5.67,
+            "sevenMeterPercentage": 78.6
+          },
+          {
+            "playerId": "1jdjp66",
+            "name": "Folke Thies Rohardt",
+            "number": 13,
+            "games": 5,
+            "goals": 19,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.8,
+            "sevenMeterPercentage": null
           },
           {
             "playerId": "1bp9uxl",
@@ -20009,42 +21098,31 @@
             "sevenMeterPercentage": null
           },
           {
-            "playerId": "1jdjp66",
-            "name": "Folke Thies Rohardt",
-            "number": 13,
-            "games": 4,
-            "goals": 16,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 4,
-            "sevenMeterPercentage": null
-          },
-          {
             "playerId": "1k9rdno",
             "name": "Lars Baganz",
             "number": 7,
-            "games": 5,
-            "goals": 15,
+            "games": 6,
+            "goals": 18,
             "sevenMeterGoals": 2,
             "sevenMeterAttempts": 3,
             "goalsPerGame": 3,
             "sevenMeterPercentage": 66.7
           },
           {
-            "playerId": "0d6u7zr",
-            "name": "Christian Maximilian Böteführ",
-            "number": 9,
-            "games": 4,
+            "playerId": "1dpsotu",
+            "name": "Karsten Riemer",
+            "number": 43,
+            "games": 2,
             "goals": 13,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.25,
+            "goalsPerGame": 6.5,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 5,
-          "lineupMatches": 5,
+          "finishedMatches": 6,
+          "lineupMatches": 6,
           "percentage": 100
         }
       }
@@ -20098,19 +21176,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 150,
-          "goalsAgainst": 153,
-          "goalDifference": -3,
-          "winRate": 83.3,
-          "goalsForAvg": 25,
-          "goalsAgainstAvg": 25.5,
-          "goalDifferenceAvg": -0.5
+          "goalsFor": 184,
+          "goalsAgainst": 179,
+          "goalDifference": 5,
+          "winRate": 85.7,
+          "goalsForAvg": 26.29,
+          "goalsAgainstAvg": 25.57,
+          "goalDifferenceAvg": 0.71
         },
         "recent": [
+          {
+            "id": 506439,
+            "date": "2026-11-29",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81932,
+              "name": "SC KIELER FÖRDE II",
+              "clubId": "00xfnlm"
+            },
+            "goalsFor": 34,
+            "goalsAgainst": 26,
+            "result": "W"
+          },
           {
             "id": 506434,
             "date": "2026-11-15",
@@ -20166,23 +21258,20 @@
             "goalsFor": 25,
             "goalsAgainst": 24,
             "result": "W"
-          },
-          {
-            "id": 506414,
-            "date": "2026-09-19",
-            "time": "18:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81926,
-              "name": "MTV Dänischenhagen III",
-              "clubId": "1e2ucwp"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 23,
-            "result": "W"
           }
         ],
         "topScorers": [
+          {
+            "playerId": "1k7h0f8",
+            "name": "Julia Köpke",
+            "number": 31,
+            "games": 7,
+            "goals": 43,
+            "sevenMeterGoals": 10,
+            "sevenMeterAttempts": 15,
+            "goalsPerGame": 6.14,
+            "sevenMeterPercentage": 66.7
+          },
           {
             "playerId": "138wyu7",
             "name": "Lisa-Celine Freese",
@@ -20195,26 +21284,26 @@
             "sevenMeterPercentage": 46.7
           },
           {
-            "playerId": "1k7h0f8",
-            "name": "Julia Köpke",
-            "number": 31,
-            "games": 6,
-            "goals": 30,
-            "sevenMeterGoals": 8,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 5,
-            "sevenMeterPercentage": 61.5
-          },
-          {
             "playerId": "0hn1uhk",
             "name": "Ida Finck",
             "number": 22,
-            "games": 5,
-            "goals": 24,
+            "games": 6,
+            "goals": 28,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 3,
-            "goalsPerGame": 4.8,
+            "goalsPerGame": 4.67,
             "sevenMeterPercentage": 33.3
+          },
+          {
+            "playerId": "0jwewzi",
+            "name": "Wiebke Stölting",
+            "number": 15,
+            "games": 7,
+            "goals": 13,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 2,
+            "goalsPerGame": 1.86,
+            "sevenMeterPercentage": 50
           },
           {
             "playerId": "0w0pvmm",
@@ -20226,22 +21315,11 @@
             "sevenMeterAttempts": 4,
             "goalsPerGame": 3.67,
             "sevenMeterPercentage": 75
-          },
-          {
-            "playerId": "0fn9lgg",
-            "name": "Silja Björnsen",
-            "number": 2,
-            "games": 3,
-            "goals": 10,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 1,
-            "goalsPerGame": 3.33,
-            "sevenMeterPercentage": 0
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -20295,19 +21373,33 @@
         "phaseName": "Kreisklasse Frauen Mitte",
         "competition": "Kreisklasse Frauen",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 2,
           "draws": 0,
-          "losses": 4,
-          "goalsFor": 121,
-          "goalsAgainst": 130,
-          "goalDifference": -9,
-          "winRate": 33.3,
-          "goalsForAvg": 20.17,
-          "goalsAgainstAvg": 21.67,
-          "goalDifferenceAvg": -1.5
+          "losses": 5,
+          "goalsFor": 151,
+          "goalsAgainst": 164,
+          "goalDifference": -13,
+          "winRate": 28.6,
+          "goalsForAvg": 21.57,
+          "goalsAgainstAvg": 23.43,
+          "goalDifferenceAvg": -1.86
         },
         "recent": [
+          {
+            "id": 514296,
+            "date": "2026-11-29",
+            "time": "15:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81898,
+              "name": "HSG KALKBERG 06 III",
+              "clubId": "03erpv1"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 34,
+            "result": "L"
+          },
           {
             "id": 514291,
             "date": "2026-11-14",
@@ -20363,20 +21455,6 @@
             "goalsFor": 20,
             "goalsAgainst": 29,
             "result": "L"
-          },
-          {
-            "id": 514271,
-            "date": "2026-09-20",
-            "time": "16:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81936,
-              "name": "HSG 24109 II",
-              "clubId": "083hx46"
-            },
-            "goalsFor": 17,
-            "goalsAgainst": 21,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -20384,23 +21462,45 @@
             "playerId": "1u6whag",
             "name": "Marieke Bruckmann",
             "number": 23,
-            "games": 6,
-            "goals": 28,
+            "games": 7,
+            "goals": 34,
             "sevenMeterGoals": 4,
             "sevenMeterAttempts": 5,
-            "goalsPerGame": 4.67,
+            "goalsPerGame": 4.86,
             "sevenMeterPercentage": 80
           },
           {
             "playerId": "0ibzg0u",
             "name": "Svea Lorentsen",
             "number": 7,
-            "games": 5,
-            "goals": 22,
+            "games": 6,
+            "goals": 31,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.4,
+            "goalsPerGame": 5.17,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1qsffhl",
+            "name": "* *",
+            "number": 20,
+            "games": 6,
+            "goals": 16,
+            "sevenMeterGoals": 5,
+            "sevenMeterAttempts": 7,
+            "goalsPerGame": 2.67,
+            "sevenMeterPercentage": 71.4
+          },
+          {
+            "playerId": "1evjj3x",
+            "name": "Svenja Christine Bahr",
+            "number": 24,
+            "games": 6,
+            "goals": 15,
+            "sevenMeterGoals": 5,
+            "sevenMeterAttempts": 8,
+            "goalsPerGame": 2.5,
+            "sevenMeterPercentage": 62.5
           },
           {
             "playerId": "0pzods5",
@@ -20412,33 +21512,11 @@
             "sevenMeterAttempts": 0,
             "goalsPerGame": 2.6,
             "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "1evjj3x",
-            "name": "Svenja Christine Bahr",
-            "number": 24,
-            "games": 5,
-            "goals": 13,
-            "sevenMeterGoals": 5,
-            "sevenMeterAttempts": 8,
-            "goalsPerGame": 2.6,
-            "sevenMeterPercentage": 62.5
-          },
-          {
-            "playerId": "11omu0z",
-            "name": "Rike Luise Vogel",
-            "number": 18,
-            "games": 6,
-            "goals": 13,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.17,
-            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -21674,19 +22752,33 @@
         "phaseName": "Meisterrunde",
         "competition": "Oberliga Schleswig-Holstein Frauen",
         "season": {
-          "games": 6,
-          "wins": 5,
+          "games": 7,
+          "wins": 6,
           "draws": 0,
           "losses": 1,
-          "goalsFor": 217,
-          "goalsAgainst": 150,
-          "goalDifference": 67,
-          "winRate": 83.3,
-          "goalsForAvg": 36.17,
-          "goalsAgainstAvg": 25,
-          "goalDifferenceAvg": 11.17
+          "goalsFor": 275,
+          "goalsAgainst": 174,
+          "goalDifference": 101,
+          "winRate": 85.7,
+          "goalsForAvg": 39.29,
+          "goalsAgainstAvg": 24.86,
+          "goalDifferenceAvg": 14.43
         },
         "recent": [
+          {
+            "id": 448717,
+            "date": "2026-11-29",
+            "time": "17:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81549,
+              "name": "VfL Bad Schwartau",
+              "clubId": "0gll3ig"
+            },
+            "goalsFor": 58,
+            "goalsAgainst": 24,
+            "result": "W"
+          },
           {
             "id": 448711,
             "date": "2026-11-22",
@@ -21742,82 +22834,68 @@
             "goalsFor": 35,
             "goalsAgainst": 26,
             "result": "W"
-          },
-          {
-            "id": 448681,
-            "date": "2026-09-13",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81543,
-              "name": "TSV NORD HARRISLEE II",
-              "clubId": "0btnixw"
-            },
-            "goalsFor": 53,
-            "goalsAgainst": 20,
-            "result": "W"
           }
         ],
         "topScorers": [
           {
+            "playerId": "0g55ced",
+            "name": "Charlotte Rathjen",
+            "number": 11,
+            "games": 7,
+            "goals": 47,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 6.71,
+            "sevenMeterPercentage": null
+          },
+          {
             "playerId": "0g0yq7l",
             "name": "Lina Sandkamp",
             "number": 9,
-            "games": 6,
-            "goals": 39,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 6.5,
-            "sevenMeterPercentage": 50
+            "games": 7,
+            "goals": 46,
+            "sevenMeterGoals": 2,
+            "sevenMeterAttempts": 3,
+            "goalsPerGame": 6.57,
+            "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "00rl1ny",
             "name": "Laura Sandkamp",
             "number": 6,
-            "games": 6,
-            "goals": 35,
+            "games": 7,
+            "goals": 44,
             "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 8,
-            "goalsPerGame": 5.83,
-            "sevenMeterPercentage": 87.5
-          },
-          {
-            "playerId": "0g55ced",
-            "name": "Charlotte Rathjen",
-            "number": 11,
-            "games": 6,
-            "goals": 32,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.33,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0498ogs",
-            "name": "Jule Braun",
-            "number": 5,
-            "games": 6,
-            "goals": 32,
-            "sevenMeterGoals": 14,
-            "sevenMeterAttempts": 18,
-            "goalsPerGame": 5.33,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 6.29,
             "sevenMeterPercentage": 77.8
           },
           {
             "playerId": "1ymtyss",
             "name": "Xenia Mayleen Strzysio",
             "number": 20,
-            "games": 6,
-            "goals": 27,
+            "games": 7,
+            "goals": 35,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.5,
+            "goalsPerGame": 5,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0498ogs",
+            "name": "Jule Braun",
+            "number": 5,
+            "games": 7,
+            "goals": 32,
+            "sevenMeterGoals": 14,
+            "sevenMeterAttempts": 18,
+            "goalsPerGame": 4.57,
+            "sevenMeterPercentage": 77.8
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
@@ -22265,19 +23343,33 @@
         "phaseName": "wJB-RL-2",
         "competition": "Regionsliga WEIBLICH",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 4,
           "draws": 0,
-          "losses": 2,
-          "goalsFor": 148,
-          "goalsAgainst": 119,
-          "goalDifference": 29,
-          "winRate": 66.7,
-          "goalsForAvg": 24.67,
-          "goalsAgainstAvg": 19.83,
-          "goalDifferenceAvg": 4.83
+          "losses": 3,
+          "goalsFor": 167,
+          "goalsAgainst": 141,
+          "goalDifference": 26,
+          "winRate": 57.1,
+          "goalsForAvg": 23.86,
+          "goalsAgainstAvg": 20.14,
+          "goalDifferenceAvg": 3.71
         },
         "recent": [
+          {
+            "id": 419778,
+            "date": "2026-11-29",
+            "time": "16:15",
+            "isHome": true,
+            "opponent": {
+              "id": 82032,
+              "name": "HSG OHLAU",
+              "clubId": "0vigdzt"
+            },
+            "goalsFor": 19,
+            "goalsAgainst": 22,
+            "result": "L"
+          },
           {
             "id": 419774,
             "date": "2026-11-15",
@@ -22333,23 +23425,20 @@
             "goalsFor": 27,
             "goalsAgainst": 21,
             "result": "W"
-          },
-          {
-            "id": 419758,
-            "date": "2026-09-13",
-            "time": "16:30",
-            "isHome": false,
-            "opponent": {
-              "id": 82024,
-              "name": "HSG GETTORF/OSDORF",
-              "clubId": "1wy6z5h"
-            },
-            "goalsFor": 17,
-            "goalsAgainst": 18,
-            "result": "L"
           }
         ],
         "topScorers": [
+          {
+            "playerId": "13cvoht",
+            "name": "* *",
+            "number": 32,
+            "games": 7,
+            "goals": 42,
+            "sevenMeterGoals": 8,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 6,
+            "sevenMeterPercentage": 88.9
+          },
           {
             "playerId": "0hmjae4",
             "name": "* *",
@@ -22362,53 +23451,42 @@
             "sevenMeterPercentage": 68.8
           },
           {
-            "playerId": "13cvoht",
-            "name": "* *",
-            "number": 32,
-            "games": 6,
-            "goals": 33,
-            "sevenMeterGoals": 6,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 5.5,
-            "sevenMeterPercentage": 85.7
-          },
-          {
             "playerId": "0k2onv5",
             "name": "* *",
             "number": 17,
-            "games": 6,
-            "goals": 27,
+            "games": 7,
+            "goals": 28,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.5,
+            "goalsPerGame": 4,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "147ndh0",
             "name": "* *",
             "number": 7,
-            "games": 6,
-            "goals": 22,
+            "games": 7,
+            "goals": 26,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.67,
+            "goalsPerGame": 3.71,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "03cxec9",
             "name": "* *",
             "number": 67,
-            "games": 6,
-            "goals": 17,
+            "games": 7,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.83,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }
