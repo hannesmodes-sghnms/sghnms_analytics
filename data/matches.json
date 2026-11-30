@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:51:08.885Z",
+  "generatedAt": "2026-11-30T00:14:00.966Z",
   "matches": [
     {
       "id": 504541,
@@ -13645,6 +13645,243 @@
       },
       "analyticsAvailable": true,
       "analyticsPath": "match-analytics/506443.json"
+    },
+    {
+      "id": 417899,
+      "date": "2026-11-29",
+      "time": "18:00",
+      "home": {
+        "id": 87226,
+        "name": "HSG Holsteinische Schweiz",
+        "clubId": "1qiybue"
+      },
+      "away": {
+        "id": 87274,
+        "name": "SG HANDBALL NEUMÜNSTER",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 31,
+        "away": 28
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7189,
+      "competition": "Regionsoberliga MÄNNLICH",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14694,
+        "name": "mJB-ROL-2"
+      },
+      "venue": {
+        "name": "HANS-HEINRICH SIEVERT HALLE",
+        "address": "HOLSTENSTRAßE 10, 23701 EUTIN"
+      },
+      "ownTeamId": "87274",
+      "ownTeam": {
+        "label": "MJB",
+        "name": "mJB",
+        "ageGroup": "youth",
+        "gender": "male",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 31,
+          "away": 28
+        },
+        "eventFinalScore": {
+          "home": 31,
+          "away": 28
+        },
+        "lineupGoalTotals": {
+          "home": 31,
+          "away": 28
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 59,
+          "goalEventsWithPlayer": 59,
+          "matchedGoalEvents": 59,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/417899.json"
+    },
+    {
+      "id": 514402,
+      "date": "2026-11-29",
+      "time": "18:00",
+      "home": {
+        "id": 81837,
+        "name": "HSG 91 NORTORF",
+        "clubId": "08ocj2r"
+      },
+      "away": {
+        "id": 94480,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 15,
+        "away": 22
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7948,
+      "competition": "Kreisoberliga Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12967,
+        "name": "Kreisoberliga Frauen West"
+      },
+      "venue": {
+        "name": "SPORTHALLE",
+        "address": "GALGENBERGSWEG, 24589 NORTORF"
+      },
+      "ownTeamId": "94480",
+      "ownTeam": {
+        "label": "FRAUEN 2",
+        "name": "2. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 15,
+          "away": 22
+        },
+        "eventFinalScore": {
+          "home": 15,
+          "away": 22
+        },
+        "lineupGoalTotals": {
+          "home": 15,
+          "away": 22
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 37,
+          "goalEventsWithPlayer": 37,
+          "matchedGoalEvents": 37,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/514402.json"
+    },
+    {
+      "id": 504591,
+      "date": "2026-11-29",
+      "time": "19:00",
+      "home": {
+        "id": 81720,
+        "name": "HSG KALKBERG 06",
+        "clubId": "03erpv1"
+      },
+      "away": {
+        "id": 86805,
+        "name": "SG Handball Neumünster",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 20,
+        "away": 28
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7945,
+      "competition": "Kreisoberliga Männer",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12963,
+        "name": "Kreisoberliga Männer West"
+      },
+      "venue": {
+        "name": "SPORTHALLE FAHRENKRUG",
+        "address": "SCHACKENDORFER WEG, 23795 FAHRENKRUG"
+      },
+      "ownTeamId": "86805",
+      "ownTeam": {
+        "label": "HERREN 1",
+        "name": "1. Herren",
+        "ageGroup": "senior",
+        "gender": "male",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 20,
+          "away": 28
+        },
+        "eventFinalScore": {
+          "home": 20,
+          "away": 28
+        },
+        "lineupGoalTotals": {
+          "home": 20,
+          "away": 28
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 48,
+          "goalEventsWithPlayer": 48,
+          "matchedGoalEvents": 48,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/504591.json"
     },
     {
       "id": 553540,
