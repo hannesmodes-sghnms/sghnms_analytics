@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:57:20.694Z",
+  "generatedAt": "2026-12-02T18:01:33.669Z",
   "matches": [
     {
       "id": 448728,
@@ -7164,19 +7164,33 @@
         "phaseName": "wE-KL-West",
         "competition": "Kreisoberliga wE Neumünster",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
-          "goalsFor": 17,
-          "goalsAgainst": 167,
-          "goalDifference": -150,
+          "losses": 7,
+          "goalsFor": 21,
+          "goalsAgainst": 209,
+          "goalDifference": -188,
           "winRate": 0,
-          "goalsForAvg": 2.83,
-          "goalsAgainstAvg": 27.83,
-          "goalDifferenceAvg": -25
+          "goalsForAvg": 3,
+          "goalsAgainstAvg": 29.86,
+          "goalDifferenceAvg": -26.86
         },
         "recent": [
+          {
+            "id": 510005,
+            "date": "2026-12-02",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 87089,
+              "name": "Bramstedter TS",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 4,
+            "goalsAgainst": 42,
+            "result": "L"
+          },
           {
             "id": 510000,
             "date": "2026-11-15",
@@ -7232,54 +7246,40 @@
             "goalsFor": 5,
             "goalsAgainst": 28,
             "result": "L"
-          },
-          {
-            "id": 509979,
-            "date": "2026-09-20",
-            "time": "16:00",
-            "isHome": false,
-            "opponent": {
-              "id": 82492,
-              "name": "Berliner SC/SH",
-              "clubId": "1gd4pey"
-            },
-            "goalsFor": 3,
-            "goalsAgainst": 42,
-            "result": "L"
           }
         ],
         "topScorers": [
           {
-            "playerId": "0ujwcz5",
-            "name": "Klara Hanna Petersen",
-            "number": 9,
-            "games": 6,
-            "goals": 7,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 1.17,
-            "sevenMeterPercentage": 50
-          },
-          {
             "playerId": "0xwuwmp",
             "name": "Emilia Hohl",
             "number": 4,
-            "games": 6,
-            "goals": 5,
+            "games": 7,
+            "goals": 7,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0.83,
+            "goalsPerGame": 1,
             "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "0ujwcz5",
+            "name": "Klara Hanna Petersen",
+            "number": 9,
+            "games": 7,
+            "goals": 7,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 2,
+            "goalsPerGame": 1,
+            "sevenMeterPercentage": 50
           },
           {
             "playerId": "10ndetz",
             "name": "Luisa Mara Lüth",
-            "number": 10,
-            "games": 6,
+            "number": 2,
+            "games": 7,
             "goals": 3,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0.5,
+            "goalsPerGame": 0.43,
             "sevenMeterPercentage": null
           },
           {
@@ -7294,20 +7294,20 @@
             "sevenMeterPercentage": 0
           },
           {
-            "playerId": "0f29liz",
-            "name": "Adele Terteryan",
-            "number": 5,
-            "games": 4,
-            "goals": 0,
+            "playerId": "1tuy9he",
+            "name": "Lia-Marie Dobbert",
+            "number": 7,
+            "games": 7,
+            "goals": 2,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0,
+            "goalsPerGame": 0.29,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }

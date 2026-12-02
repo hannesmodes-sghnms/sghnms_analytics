@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:57:20.694Z",
+  "generatedAt": "2026-12-02T18:01:33.669Z",
   "matches": [
     {
       "id": 448728,
@@ -3888,15 +3888,27 @@
         "teamId": "82494",
         "phaseId": "15509",
         "season": {
-          "games": 6,
+          "games": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
-          "goalsFor": 17,
-          "goalsAgainst": 167,
-          "goalDifference": -150
+          "losses": 7,
+          "goalsFor": 21,
+          "goalsAgainst": 209,
+          "goalDifference": -188
         },
         "recent": [
+          {
+            "id": 510005,
+            "date": "2026-12-02",
+            "time": "17:00",
+            "opponent": {
+              "id": 87089,
+              "name": "Bramstedter TS"
+            },
+            "goalsFor": 4,
+            "goalsAgainst": 42,
+            "result": "L"
+          },
           {
             "id": 510000,
             "date": "2026-11-15",
@@ -3943,18 +3955,6 @@
             },
             "goalsFor": 5,
             "goalsAgainst": 28,
-            "result": "L"
-          },
-          {
-            "id": 509979,
-            "date": "2026-09-20",
-            "time": "16:00",
-            "opponent": {
-              "id": 82492,
-              "name": "Berliner SC/SH"
-            },
-            "goalsFor": 3,
-            "goalsAgainst": 42,
             "result": "L"
           }
         ]

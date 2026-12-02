@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:57:20.746Z",
+  "generatedAt": "2026-12-02T18:01:33.705Z",
   "teams": [
     {
       "teamId": "86801",
@@ -1004,7 +1004,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 4,
               "played": 9,
               "points": 12,
@@ -2038,7 +2038,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 1,
               "played": 9,
               "points": 14,
@@ -2724,7 +2724,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 2,
               "played": 6,
               "points": 10,
@@ -3857,7 +3857,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 8,
               "played": 8,
               "points": 4,
@@ -4820,7 +4820,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 1,
               "played": 6,
               "points": 12,
@@ -5681,7 +5681,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 1,
               "played": 7,
               "points": 14,
@@ -6482,7 +6482,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 3,
               "played": 7,
               "points": 10,
@@ -6518,7 +6518,7 @@
           "teamCount": 10,
           "current": {
             "round": 8,
-            "position": 1,
+            "position": 2,
             "played": 6,
             "won": 6,
             "drawn": 0,
@@ -6623,7 +6623,7 @@
             },
             {
               "round": 8,
-              "position": 1,
+              "position": 2,
               "played": 6,
               "won": 6,
               "drawn": 0,
@@ -6638,6 +6638,53 @@
           "table": [
             {
               "position": 1,
+              "team": {
+                "id": 87089,
+                "name": "Bramstedter TS",
+                "club": {
+                  "id": "030n5ma",
+                  "name": "Bramstedter TS",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5575/square_39747868336261687670.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 8,
+              "won": 7,
+              "drawn": 0,
+              "lost": 1,
+              "goalsFor": 215,
+              "goalsAgainst": 100,
+              "goalDifference": 115,
+              "points": 14,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 509987,
+                  "result": "W"
+                },
+                {
+                  "matchId": 509992,
+                  "result": "L"
+                },
+                {
+                  "matchId": 509993,
+                  "result": "W"
+                },
+                {
+                  "matchId": 509999,
+                  "result": "W"
+                },
+                {
+                  "matchId": 510005,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 2,
               "team": {
                 "id": 87109,
                 "name": "SG HANDBALL NEUMÜNSTER",
@@ -6679,53 +6726,6 @@
                 },
                 {
                   "matchId": 510002,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 2,
-              "team": {
-                "id": 87089,
-                "name": "Bramstedter TS",
-                "club": {
-                  "id": "030n5ma",
-                  "name": "Bramstedter TS",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5575/square_39747868336261687670.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 7,
-              "won": 6,
-              "drawn": 0,
-              "lost": 1,
-              "goalsFor": 173,
-              "goalsAgainst": 96,
-              "goalDifference": 77,
-              "points": 12,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 509980,
-                  "result": "W"
-                },
-                {
-                  "matchId": 509987,
-                  "result": "W"
-                },
-                {
-                  "matchId": 509992,
-                  "result": "L"
-                },
-                {
-                  "matchId": 509993,
-                  "result": "W"
-                },
-                {
-                  "matchId": 509999,
                   "result": "W"
                 }
               ]
@@ -7074,20 +7074,16 @@
                   "name": "Female"
                 }
               },
-              "played": 6,
+              "played": 7,
               "won": 0,
               "drawn": 0,
-              "lost": 6,
-              "goalsFor": 17,
-              "goalsAgainst": 167,
-              "goalDifference": -150,
+              "lost": 7,
+              "goalsFor": 21,
+              "goalsAgainst": 209,
+              "goalDifference": -188,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 509979,
-                  "result": "L"
-                },
                 {
                   "matchId": 509985,
                   "result": "L"
@@ -7102,6 +7098,10 @@
                 },
                 {
                   "matchId": 510000,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510005,
                   "result": "L"
                 }
               ]
@@ -7390,8 +7390,8 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
-              "position": 1,
+              "observedAt": "2026-12-02T18:01:33.705Z",
+              "position": 2,
               "played": 6,
               "points": 12,
               "teamCount": 10
@@ -8264,7 +8264,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 8,
               "played": 7,
               "points": 0,
@@ -9003,7 +9003,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 6,
               "played": 9,
               "points": 2,
@@ -9742,7 +9742,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 6,
               "played": 9,
               "points": 6,
@@ -10734,7 +10734,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 2,
               "played": 8,
               "points": 16,
@@ -11520,7 +11520,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 2,
               "played": 8,
               "points": 12,
@@ -12328,7 +12328,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 6,
               "played": 6,
               "points": 3,
@@ -13354,7 +13354,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 6,
               "played": 10,
               "points": 10,
@@ -14209,7 +14209,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 1,
               "played": 6,
               "points": 10,
@@ -15154,7 +15154,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 3,
               "played": 8,
               "points": 5,
@@ -16060,7 +16060,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 8,
               "played": 7,
               "points": 0,
@@ -17061,7 +17061,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 8,
               "played": 7,
               "points": 4,
@@ -17988,7 +17988,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 3,
               "played": 8,
               "points": 12,
@@ -18902,7 +18902,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 9,
               "played": 7,
               "points": 4,
@@ -18936,7 +18936,7 @@
           "teamCount": 9,
           "current": {
             "round": 17,
-            "position": 4,
+            "position": 5,
             "played": 7,
             "won": 3,
             "drawn": 1,
@@ -19053,8 +19053,21 @@
               "qualifies": true
             },
             {
-              "round": 13,
+              "round": 9,
               "position": 4,
+              "played": 6,
+              "won": 3,
+              "drawn": 1,
+              "lost": 2,
+              "goalsFor": 169,
+              "goalsAgainst": 156,
+              "goalDifference": 13,
+              "points": 7,
+              "qualifies": true
+            },
+            {
+              "round": 13,
+              "position": 5,
               "played": 7,
               "won": 3,
               "drawn": 1,
@@ -19067,7 +19080,7 @@
             },
             {
               "round": 17,
-              "position": 4,
+              "position": 5,
               "played": 7,
               "won": 3,
               "drawn": 1,
@@ -19130,6 +19143,53 @@
             {
               "position": 2,
               "team": {
+                "id": 81775,
+                "name": "SC KIELER FÖRDE II",
+                "club": {
+                  "id": "00xfnlm",
+                  "name": "SC Kieler Förde",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5908/square_353232626b796c346175.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 8,
+              "won": 4,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 164,
+              "goalsAgainst": 194,
+              "goalDifference": -30,
+              "points": 9,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 505416,
+                  "result": "D"
+                },
+                {
+                  "matchId": 505420,
+                  "result": "L"
+                },
+                {
+                  "matchId": 505424,
+                  "result": "W"
+                },
+                {
+                  "matchId": 505426,
+                  "result": "W"
+                },
+                {
+                  "matchId": 505432,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 3,
+              "team": {
                 "id": 81771,
                 "name": "WELLINGDORFER TV",
                 "club": {
@@ -19171,7 +19231,7 @@
               ]
             },
             {
-              "position": 3,
+              "position": 4,
               "team": {
                 "id": 81764,
                 "name": "FT ADLER KIEL II",
@@ -19218,7 +19278,7 @@
               ]
             },
             {
-              "position": 4,
+              "position": 5,
               "team": {
                 "id": 94483,
                 "name": "SG Handball Neumünster II",
@@ -19261,53 +19321,6 @@
                 {
                   "matchId": 505448,
                   "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 5,
-              "team": {
-                "id": 81775,
-                "name": "SC KIELER FÖRDE II",
-                "club": {
-                  "id": "00xfnlm",
-                  "name": "SC Kieler Förde",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5908/square_353232626b796c346175.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 7,
-              "won": 3,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 162,
-              "goalsAgainst": 194,
-              "goalDifference": -32,
-              "points": 7,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 505409,
-                  "result": "L"
-                },
-                {
-                  "matchId": 505416,
-                  "result": "D"
-                },
-                {
-                  "matchId": 505420,
-                  "result": "L"
-                },
-                {
-                  "matchId": 505424,
-                  "result": "W"
-                },
-                {
-                  "matchId": 505426,
-                  "result": "W"
                 }
               ]
             },
@@ -19373,20 +19386,16 @@
                   "name": "Male"
                 }
               },
-              "played": 7,
+              "played": 8,
               "won": 2,
               "drawn": 1,
-              "lost": 4,
+              "lost": 5,
               "goalsFor": 190,
-              "goalsAgainst": 189,
-              "goalDifference": 1,
+              "goalsAgainst": 191,
+              "goalDifference": -1,
               "points": 5,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 505405,
-                  "result": "W"
-                },
                 {
                   "matchId": 505411,
                   "result": "L"
@@ -19401,6 +19410,10 @@
                 },
                 {
                   "matchId": 505425,
+                  "result": "L"
+                },
+                {
+                  "matchId": 505432,
                   "result": "L"
                 }
               ]
@@ -19791,8 +19804,8 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
-              "position": 4,
+              "observedAt": "2026-12-02T18:01:33.705Z",
+              "position": 5,
               "played": 7,
               "points": 7,
               "teamCount": 9
@@ -20693,7 +20706,7 @@
             },
             {
               "date": "2026-12-02",
-              "observedAt": "2026-12-01T23:57:20.746Z",
+              "observedAt": "2026-12-02T18:01:33.705Z",
               "position": 8,
               "played": 8,
               "points": 5,
