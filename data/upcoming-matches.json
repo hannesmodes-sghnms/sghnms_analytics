@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:01:33.669Z",
+  "generatedAt": "2026-12-03T05:05:09.810Z",
   "matches": [
     {
       "id": 448728,
@@ -6372,19 +6372,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 2,
-          "goalsFor": 196,
-          "goalsAgainst": 164,
+          "goalsFor": 223,
+          "goalsAgainst": 191,
           "goalDifference": 32,
-          "winRate": 71.4,
-          "goalsForAvg": 28,
-          "goalsAgainstAvg": 23.43,
-          "goalDifferenceAvg": 4.57
+          "winRate": 62.5,
+          "goalsForAvg": 27.88,
+          "goalsAgainstAvg": 23.88,
+          "goalDifferenceAvg": 4
         },
         "recent": [
+          {
+            "id": 506436,
+            "date": "2026-12-02",
+            "time": "19:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81916,
+              "name": "TSV ALTENHOLZ",
+              "clubId": "0gqip3x"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 27,
+            "result": "D"
+          },
           {
             "id": 506442,
             "date": "2026-11-29",
@@ -6440,20 +6454,6 @@
             "goalsFor": 30,
             "goalsAgainst": 36,
             "result": "L"
-          },
-          {
-            "id": 506422,
-            "date": "2026-10-25",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81932,
-              "name": "SC KIELER FÖRDE II",
-              "clubId": "00xfnlm"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 14,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -6461,44 +6461,44 @@
             "playerId": "1t7f2j9",
             "name": "Kathrin Horst",
             "number": 13,
-            "games": 7,
-            "goals": 69,
-            "sevenMeterGoals": 26,
-            "sevenMeterAttempts": 29,
-            "goalsPerGame": 9.86,
-            "sevenMeterPercentage": 89.7
+            "games": 8,
+            "goals": 79,
+            "sevenMeterGoals": 29,
+            "sevenMeterAttempts": 32,
+            "goalsPerGame": 9.88,
+            "sevenMeterPercentage": 90.6
           },
           {
             "playerId": "10hr4j6",
             "name": "Alexandra Raddatz",
             "number": 3,
-            "games": 7,
-            "goals": 35,
+            "games": 8,
+            "goals": 39,
             "sevenMeterGoals": 8,
             "sevenMeterAttempts": 8,
-            "goalsPerGame": 5,
+            "goalsPerGame": 4.88,
             "sevenMeterPercentage": 100
           },
           {
             "playerId": "07ei4xe",
             "name": "Kristin Goele",
             "number": 25,
-            "games": 7,
-            "goals": 19,
+            "games": 8,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.71,
+            "goalsPerGame": 2.63,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0eru6rr",
             "name": "Nina Reinecke",
             "number": 17,
-            "games": 5,
-            "goals": 15,
+            "games": 6,
+            "goals": 17,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3,
+            "goalsPerGame": 2.83,
             "sevenMeterPercentage": null
           },
           {
@@ -6514,8 +6514,8 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
+          "finishedMatches": 8,
+          "lineupMatches": 8,
           "percentage": 100
         }
       }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:01:33.669Z",
+  "generatedAt": "2026-12-03T05:05:09.810Z",
   "matches": [
     {
       "id": 448728,
@@ -3460,15 +3460,27 @@
         "teamId": "81929",
         "phaseId": "12978",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 5,
-          "draws": 0,
+          "draws": 1,
           "losses": 2,
-          "goalsFor": 196,
-          "goalsAgainst": 164,
+          "goalsFor": 223,
+          "goalsAgainst": 191,
           "goalDifference": 32
         },
         "recent": [
+          {
+            "id": 506436,
+            "date": "2026-12-02",
+            "time": "19:00",
+            "opponent": {
+              "id": 81916,
+              "name": "TSV ALTENHOLZ"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 27,
+            "result": "D"
+          },
           {
             "id": 506442,
             "date": "2026-11-29",
@@ -3516,18 +3528,6 @@
             "goalsFor": 30,
             "goalsAgainst": 36,
             "result": "L"
-          },
-          {
-            "id": 506422,
-            "date": "2026-10-25",
-            "time": "17:00",
-            "opponent": {
-              "id": 81932,
-              "name": "SC KIELER FÖRDE II"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 14,
-            "result": "W"
           }
         ]
       }
