@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:05:09.810Z",
+  "generatedAt": "2026-12-03T21:58:47.506Z",
   "matches": [
     {
       "id": 448728,
@@ -1179,113 +1179,6 @@
       }
     },
     {
-      "id": 411608,
-      "date": "2026-12-06",
-      "time": "12:45",
-      "home": {
-        "id": 87264,
-        "name": "HSG HOLSTEIN KIEL/KRONSHAGEN II"
-      },
-      "away": {
-        "id": 87265,
-        "name": "SG Handball Neumünster"
-      },
-      "ownTeamId": "87265",
-      "ownTeam": {
-        "label": "WJC 1"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14637,
-        "name": "WJC-ROL-2"
-      },
-      "competition": "Regionsoberliga WEIBLICH",
-      "opponentProfile": {
-        "teamId": "87264",
-        "phaseId": "14637",
-        "season": {
-          "games": 9,
-          "wins": 9,
-          "draws": 0,
-          "losses": 0,
-          "goalsFor": 273,
-          "goalsAgainst": 212,
-          "goalDifference": 61
-        },
-        "recent": [
-          {
-            "id": 411597,
-            "date": "2026-11-28",
-            "time": "15:15",
-            "opponent": {
-              "id": 82075,
-              "name": "HSG GETTORF/OSDORF"
-            },
-            "goalsFor": 43,
-            "goalsAgainst": 18,
-            "result": "W"
-          },
-          {
-            "id": 411591,
-            "date": "2026-11-22",
-            "time": "15:15",
-            "opponent": {
-              "id": 82079,
-              "name": "SG BORDESHOLM/BRÜGGE"
-            },
-            "goalsFor": 26,
-            "goalsAgainst": 23,
-            "result": "W"
-          },
-          {
-            "id": 411590,
-            "date": "2026-11-15",
-            "time": "12:15",
-            "opponent": {
-              "id": 82073,
-              "name": "Suchsdorfer SV"
-            },
-            "goalsFor": 38,
-            "goalsAgainst": 36,
-            "result": "W"
-          },
-          {
-            "id": 411584,
-            "date": "2026-11-08",
-            "time": "11:00",
-            "opponent": {
-              "id": 82084,
-              "name": "HSG OHLAU"
-            },
-            "goalsFor": 35,
-            "goalsAgainst": 30,
-            "result": "W"
-          },
-          {
-            "id": 411543,
-            "date": "2026-11-06",
-            "time": "16:15",
-            "opponent": {
-              "id": 94451,
-              "name": "HSG MÖNKEBERG-SCHÖNKIRCHEN II"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 14,
-            "result": "W"
-          }
-        ]
-      }
-    },
-    {
       "id": 598502,
       "date": "2026-12-06",
       "time": "13:00",
@@ -2029,6 +1922,113 @@
             },
             "goalsFor": 32,
             "goalsAgainst": 26,
+            "result": "W"
+          }
+        ]
+      }
+    },
+    {
+      "id": 411608,
+      "date": "2026-12-07",
+      "time": "17:15",
+      "home": {
+        "id": 87264,
+        "name": "HSG HOLSTEIN KIEL/KRONSHAGEN II"
+      },
+      "away": {
+        "id": 87265,
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87265",
+      "ownTeam": {
+        "label": "WJC 1"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14637,
+        "name": "WJC-ROL-2"
+      },
+      "competition": "Regionsoberliga WEIBLICH",
+      "opponentProfile": {
+        "teamId": "87264",
+        "phaseId": "14637",
+        "season": {
+          "games": 9,
+          "wins": 9,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 273,
+          "goalsAgainst": 212,
+          "goalDifference": 61
+        },
+        "recent": [
+          {
+            "id": 411597,
+            "date": "2026-11-28",
+            "time": "15:15",
+            "opponent": {
+              "id": 82075,
+              "name": "HSG GETTORF/OSDORF"
+            },
+            "goalsFor": 43,
+            "goalsAgainst": 18,
+            "result": "W"
+          },
+          {
+            "id": 411591,
+            "date": "2026-11-22",
+            "time": "15:15",
+            "opponent": {
+              "id": 82079,
+              "name": "SG BORDESHOLM/BRÜGGE"
+            },
+            "goalsFor": 26,
+            "goalsAgainst": 23,
+            "result": "W"
+          },
+          {
+            "id": 411590,
+            "date": "2026-11-15",
+            "time": "12:15",
+            "opponent": {
+              "id": 82073,
+              "name": "Suchsdorfer SV"
+            },
+            "goalsFor": 38,
+            "goalsAgainst": 36,
+            "result": "W"
+          },
+          {
+            "id": 411584,
+            "date": "2026-11-08",
+            "time": "11:00",
+            "opponent": {
+              "id": 82084,
+              "name": "HSG OHLAU"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 30,
+            "result": "W"
+          },
+          {
+            "id": 411543,
+            "date": "2026-11-06",
+            "time": "16:15",
+            "opponent": {
+              "id": 94451,
+              "name": "HSG MÖNKEBERG-SCHÖNKIRCHEN II"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 14,
             "result": "W"
           }
         ]
@@ -4102,15 +4102,27 @@
         "teamId": "82140",
         "phaseId": "14626",
         "season": {
-          "games": 5,
-          "wins": 3,
+          "games": 6,
+          "wins": 4,
           "draws": 0,
           "losses": 2,
-          "goalsFor": 123,
-          "goalsAgainst": 97,
-          "goalDifference": 26
+          "goalsFor": 155,
+          "goalsAgainst": 122,
+          "goalDifference": 33
         },
         "recent": [
+          {
+            "id": 553519,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "opponent": {
+              "id": 82151,
+              "name": "TSV WACKEN"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
           {
             "id": 553529,
             "date": "2026-11-15",
@@ -4158,18 +4170,6 @@
             "goalsFor": 23,
             "goalsAgainst": 26,
             "result": "L"
-          },
-          {
-            "id": 553509,
-            "date": "2026-09-13",
-            "time": "12:30",
-            "opponent": {
-              "id": 82149,
-              "name": "HSG STÖRTAL HUMMELN"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 4,
-            "result": "W"
           }
         ]
       }
@@ -5204,13 +5204,13 @@
         "teamId": "81688",
         "phaseId": "12973",
         "season": {
-          "games": 7,
-          "wins": 1,
+          "games": 8,
+          "wins": 2,
           "draws": 0,
           "losses": 6,
-          "goalsFor": 168,
+          "goalsFor": 169,
           "goalsAgainst": 239,
-          "goalDifference": -71
+          "goalDifference": -70
         },
         "recent": [
           {
@@ -5238,6 +5238,18 @@
             "result": "L"
           },
           {
+            "id": 561279,
+            "date": "2026-11-14",
+            "time": "18:00",
+            "opponent": {
+              "id": 81723,
+              "name": "SV HENSTEDT-ULZBURG II"
+            },
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "result": "W"
+          },
+          {
             "id": 561274,
             "date": "2026-11-07",
             "time": "16:15",
@@ -5259,18 +5271,6 @@
             },
             "goalsFor": 22,
             "goalsAgainst": 33,
-            "result": "L"
-          },
-          {
-            "id": 561248,
-            "date": "2026-09-27",
-            "time": "15:00",
-            "opponent": {
-              "id": 81690,
-              "name": "HSG STÖRTAL HUMMELN II"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 37,
             "result": "L"
           }
         ]
