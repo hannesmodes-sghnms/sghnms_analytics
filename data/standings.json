@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:26:51.701Z",
+  "generatedAt": "2026-12-05T04:02:48.243Z",
   "teams": [
     {
       "teamId": "86801",
@@ -21,19 +21,19 @@
           "statsRelevant": true,
           "firstDate": "2026-09-04",
           "lastDate": "2027-04-17",
-          "currentRound": 9,
+          "currentRound": 10,
           "teamCount": 12,
           "current": {
-            "round": 9,
-            "position": 4,
-            "played": 9,
+            "round": 10,
+            "position": 3,
+            "played": 10,
             "won": 6,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 3,
-            "goalsFor": 297,
-            "goalsAgainst": 235,
+            "goalsFor": 325,
+            "goalsAgainst": 263,
             "goalDifference": 62,
-            "points": 12,
+            "points": 13,
             "qualifies": true
           },
           "history": [
@@ -153,58 +153,24 @@
               "goalDifference": 62,
               "points": 12,
               "qualifies": true
+            },
+            {
+              "round": 10,
+              "position": 3,
+              "played": 10,
+              "won": 6,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 325,
+              "goalsAgainst": 263,
+              "goalDifference": 62,
+              "points": 13,
+              "qualifies": true
             }
           ],
           "table": [
             {
               "position": 1,
-              "team": {
-                "id": 81548,
-                "name": "HSG Holsteinische Schweiz",
-                "club": {
-                  "id": "1qiybue",
-                  "name": "HSG Holsteinische Schweiz",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5957/square_35613230313265393266643761613463.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 8,
-              "won": 8,
-              "drawn": 0,
-              "lost": 0,
-              "goalsFor": 206,
-              "goalsAgainst": 168,
-              "goalDifference": 38,
-              "points": 16,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 448696,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448704,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448710,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448711,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448718,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 2,
               "team": {
                 "id": 81542,
                 "name": "HSG HOLSTEIN KIEL/KRONSHAGEN",
@@ -218,20 +184,16 @@
                   "name": "Female"
                 }
               },
-              "played": 9,
-              "won": 8,
+              "played": 10,
+              "won": 9,
               "drawn": 0,
               "lost": 1,
-              "goalsFor": 270,
-              "goalsAgainst": 217,
-              "goalDifference": 53,
-              "points": 16,
+              "goalsFor": 296,
+              "goalsAgainst": 233,
+              "goalDifference": 63,
+              "points": 18,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 448695,
-                  "result": "W"
-                },
                 {
                   "matchId": 448701,
                   "result": "W"
@@ -247,11 +209,109 @@
                 {
                   "matchId": 448719,
                   "result": "W"
+                },
+                {
+                  "matchId": 448725,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 2,
+              "team": {
+                "id": 81548,
+                "name": "HSG Holsteinische Schweiz",
+                "club": {
+                  "id": "1qiybue",
+                  "name": "HSG Holsteinische Schweiz",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5957/square_35613230313265393266643761613463.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 9,
+              "won": 8,
+              "drawn": 0,
+              "lost": 1,
+              "goalsFor": 222,
+              "goalsAgainst": 194,
+              "goalDifference": 28,
+              "points": 16,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 448704,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448710,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448711,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448718,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448725,
+                  "result": "L"
                 }
               ]
             },
             {
               "position": 3,
+              "team": {
+                "id": 86801,
+                "name": "SG HANDBALL NEUMÜNSTER",
+                "club": {
+                  "id": "1yrb3n9",
+                  "name": "SG Handball Neumünster",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/14289/square_356162776b653033796a.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 10,
+              "won": 6,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 325,
+              "goalsAgainst": 263,
+              "goalDifference": 62,
+              "points": 13,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 448702,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448709,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448715,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448722,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448728,
+                  "result": "D"
+                }
+              ]
+            },
+            {
+              "position": 4,
               "team": {
                 "id": 81540,
                 "name": "HSG KREMPERHEIDE/MÜNSTERDORF",
@@ -293,53 +353,6 @@
                 },
                 {
                   "matchId": 448717,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 4,
-              "team": {
-                "id": 86801,
-                "name": "SG HANDBALL NEUMÜNSTER",
-                "club": {
-                  "id": "1yrb3n9",
-                  "name": "SG Handball Neumünster",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/14289/square_356162776b653033796a.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 9,
-              "won": 6,
-              "drawn": 0,
-              "lost": 3,
-              "goalsFor": 297,
-              "goalsAgainst": 235,
-              "goalDifference": 62,
-              "points": 12,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 448696,
-                  "result": "L"
-                },
-                {
-                  "matchId": 448702,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448709,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448715,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448722,
                   "result": "W"
                 }
               ]
@@ -594,20 +607,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 2,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 6,
-              "goalsFor": 206,
-              "goalsAgainst": 227,
+              "goalsFor": 234,
+              "goalsAgainst": 255,
               "goalDifference": -21,
-              "points": 4,
+              "points": 5,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 448693,
-                  "result": "L"
-                },
                 {
                   "matchId": 448700,
                   "result": "L"
@@ -623,6 +632,10 @@
                 {
                   "matchId": 448721,
                   "result": "W"
+                },
+                {
+                  "matchId": 448728,
+                  "result": "D"
                 }
               ]
             },
@@ -1024,6 +1037,14 @@
               "position": 4,
               "played": 9,
               "points": 12,
+              "teamCount": 12
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 3,
+              "played": 10,
+              "points": 13,
               "teamCount": 12
             }
           ]
@@ -2075,6 +2096,14 @@
               "played": 9,
               "points": 14,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 1,
+              "played": 9,
+              "points": 14,
+              "teamCount": 12
             }
           ]
         }
@@ -2773,6 +2802,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 2,
+              "played": 6,
+              "points": 10,
+              "teamCount": 5
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 2,
               "played": 6,
               "points": 10,
@@ -3926,6 +3963,14 @@
               "played": 8,
               "points": 4,
               "teamCount": 11
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 8,
+              "played": 8,
+              "points": 4,
+              "teamCount": 11
             }
           ]
         }
@@ -4905,6 +4950,14 @@
               "played": 6,
               "points": 12,
               "teamCount": 11
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 1,
+              "played": 6,
+              "points": 12,
+              "teamCount": 11
             }
           ]
         }
@@ -5795,6 +5848,14 @@
               "played": 7,
               "points": 14,
               "teamCount": 9
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 1,
+              "played": 7,
+              "points": 14,
+              "teamCount": 9
             }
           ]
         }
@@ -6608,6 +6669,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 3,
+              "played": 7,
+              "points": 10,
+              "teamCount": 8
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 3,
               "played": 7,
               "points": 10,
@@ -7536,6 +7605,14 @@
               "played": 6,
               "points": 12,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 2,
+              "played": 6,
+              "points": 12,
+              "teamCount": 10
             }
           ]
         }
@@ -8426,6 +8503,14 @@
               "played": 7,
               "points": 0,
               "teamCount": 9
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 8,
+              "played": 7,
+              "points": 0,
+              "teamCount": 9
             }
           ]
         }
@@ -9181,6 +9266,14 @@
               "played": 9,
               "points": 2,
               "teamCount": 6
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 6,
+              "played": 9,
+              "points": 2,
+              "teamCount": 6
             }
           ]
         }
@@ -9932,6 +10025,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 6,
+              "played": 9,
+              "points": 6,
+              "teamCount": 6
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 6,
               "played": 9,
               "points": 6,
@@ -10944,6 +11045,14 @@
               "played": 8,
               "points": 16,
               "teamCount": 11
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 2,
+              "played": 8,
+              "points": 16,
+              "teamCount": 11
             }
           ]
         }
@@ -11742,6 +11851,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 2,
+              "played": 8,
+              "points": 12,
+              "teamCount": 7
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 2,
               "played": 8,
               "points": 12,
@@ -12566,6 +12683,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 6,
+              "played": 6,
+              "points": 3,
+              "teamCount": 8
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 6,
               "played": 6,
               "points": 3,
@@ -13612,6 +13737,14 @@
               "played": 10,
               "points": 10,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 6,
+              "played": 10,
+              "points": 10,
+              "teamCount": 12
             }
           ]
         }
@@ -14483,6 +14616,14 @@
               "played": 6,
               "points": 10,
               "teamCount": 9
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 1,
+              "played": 6,
+              "points": 10,
+              "teamCount": 9
             }
           ]
         }
@@ -14919,7 +15060,7 @@
                   "name": "Male"
                 }
               },
-              "played": 6,
+              "played": 7,
               "won": 0,
               "drawn": 0,
               "lost": 3,
@@ -15001,53 +15142,6 @@
             {
               "position": 8,
               "team": {
-                "id": 82205,
-                "name": "HSG HOHE GEEST",
-                "club": {
-                  "id": "1hslhxe",
-                  "name": "HSG Hohe Geest",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5822/square_7961726e646f6e636432.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 8,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "goalsFor": 0,
-              "goalsAgainst": 0,
-              "goalDifference": 0,
-              "points": 0,
-              "qualifies": false,
-              "form": [
-                {
-                  "matchId": 677905,
-                  "result": "L"
-                },
-                {
-                  "matchId": 677909,
-                  "result": "W"
-                },
-                {
-                  "matchId": 677923,
-                  "result": "L"
-                },
-                {
-                  "matchId": 677927,
-                  "result": "W"
-                },
-                {
-                  "matchId": 677935,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 9,
-              "team": {
                 "id": 82194,
                 "name": "TSV BÜSUM",
                 "club": {
@@ -15088,6 +15182,53 @@
                 },
                 {
                   "matchId": 677936,
+                  "result": "L"
+                }
+              ]
+            },
+            {
+              "position": 9,
+              "team": {
+                "id": 82205,
+                "name": "HSG HOHE GEEST",
+                "club": {
+                  "id": "1hslhxe",
+                  "name": "HSG Hohe Geest",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5822/square_7961726e646f6e636432.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 9,
+              "won": 0,
+              "drawn": 0,
+              "lost": 0,
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "goalDifference": 0,
+              "points": 0,
+              "qualifies": false,
+              "form": [
+                {
+                  "matchId": 677905,
+                  "result": "L"
+                },
+                {
+                  "matchId": 677909,
+                  "result": "W"
+                },
+                {
+                  "matchId": 677923,
+                  "result": "L"
+                },
+                {
+                  "matchId": 677927,
+                  "result": "W"
+                },
+                {
+                  "matchId": 677935,
                   "result": "L"
                 }
               ]
@@ -15440,6 +15581,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 3,
+              "played": 8,
+              "points": 5,
+              "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 3,
               "played": 8,
               "points": 5,
@@ -16362,6 +16511,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 8,
+              "played": 7,
+              "points": 0,
+              "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 8,
               "played": 7,
               "points": 0,
@@ -17383,6 +17540,14 @@
               "played": 7,
               "points": 4,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 8,
+              "played": 7,
+              "points": 4,
+              "teamCount": 12
             }
           ]
         }
@@ -18326,6 +18491,14 @@
               "played": 8,
               "points": 12,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 3,
+              "played": 8,
+              "points": 12,
+              "teamCount": 10
             }
           ]
         }
@@ -19256,6 +19429,14 @@
               "played": 7,
               "points": 4,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
+              "position": 9,
+              "played": 7,
+              "points": 4,
+              "teamCount": 10
             }
           ]
         }
@@ -20170,6 +20351,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 5,
+              "played": 7,
+              "points": 7,
+              "teamCount": 9
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 5,
               "played": 7,
               "points": 7,
@@ -21092,6 +21281,14 @@
             {
               "date": "2026-12-04",
               "observedAt": "2026-12-04T11:26:51.701Z",
+              "position": 8,
+              "played": 8,
+              "points": 5,
+              "teamCount": 10
+            },
+            {
+              "date": "2026-12-05",
+              "observedAt": "2026-12-05T04:02:48.243Z",
               "position": 8,
               "played": 8,
               "points": 5,

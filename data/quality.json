@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:26:51.204Z",
+  "generatedAt": "2026-12-05T04:02:47.983Z",
   "matches": [
     {
       "id": 504541,
@@ -8213,6 +8213,52 @@
         "halftimeSource": "event",
         "expectedDurationSeconds": 3000,
         "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      }
+    },
+    {
+      "id": 448728,
+      "date": "2026-12-04",
+      "ownTeamId": "86801",
+      "ownTeam": {
+        "label": "FRAUEN 1",
+        "name": "1. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 28,
+          "away": 28
+        },
+        "eventFinalScore": {
+          "home": 28,
+          "away": 28
+        },
+        "lineupGoalTotals": {
+          "home": 28,
+          "away": 28
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 56,
+          "goalEventsWithPlayer": 56,
+          "matchedGoalEvents": 56,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
         "durationDeltaSeconds": 0,
         "durationMatchesExpected": true,
         "analyticsEligible": true,

@@ -1,203 +1,6 @@
 {
-  "generatedAt": "2026-12-04T11:26:51.654Z",
+  "generatedAt": "2026-12-05T04:02:48.214Z",
   "matches": [
-    {
-      "id": 448728,
-      "date": "2026-12-04",
-      "time": "20:30",
-      "home": {
-        "id": 81545,
-        "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT",
-        "clubId": "1sz55yy"
-      },
-      "away": {
-        "id": 86801,
-        "name": "SG HANDBALL NEUMÜNSTER",
-        "clubId": "1yrb3n9"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionId": 6689,
-      "competition": "Oberliga Schleswig-Holstein Frauen",
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14062,
-        "name": "Meisterrunde"
-      },
-      "venue": {
-        "name": "SPORTHALLE ALT DUVENSTEDT",
-        "address": "DORFSTRAßE / SCHULE, 24791 ALT DUVENSTEDT"
-      },
-      "ownTeamId": "86801",
-      "ownTeam": {
-        "label": "FRAUEN 1",
-        "name": "1. Frauen",
-        "ageGroup": "senior",
-        "gender": "female",
-        "matchMinutes": 60
-      },
-      "opponentProfile": {
-        "teamId": "81545",
-        "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT",
-        "phaseId": "14062",
-        "phaseName": "Meisterrunde",
-        "competition": "Oberliga Schleswig-Holstein Frauen",
-        "season": {
-          "games": 8,
-          "wins": 2,
-          "draws": 0,
-          "losses": 6,
-          "goalsFor": 206,
-          "goalsAgainst": 227,
-          "goalDifference": -21,
-          "winRate": 25,
-          "goalsForAvg": 25.75,
-          "goalsAgainstAvg": 28.38,
-          "goalDifferenceAvg": -2.63
-        },
-        "recent": [
-          {
-            "id": 448721,
-            "date": "2026-11-28",
-            "time": "20:15",
-            "isHome": false,
-            "opponent": {
-              "id": 81544,
-              "name": "IF STJERNEN FLENSBORG",
-              "clubId": "1u88mce"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 24,
-            "result": "W"
-          },
-          {
-            "id": 448714,
-            "date": "2026-11-21",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81543,
-              "name": "TSV NORD HARRISLEE II",
-              "clubId": "0btnixw"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 29,
-            "result": "L"
-          },
-          {
-            "id": 448674,
-            "date": "2026-11-14",
-            "time": "18:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81547,
-              "name": "DIE HAIE I HSG Horst/Kiebitzreihe",
-              "clubId": "1w9jsx8"
-            },
-            "goalsFor": 25,
-            "goalsAgainst": 34,
-            "result": "L"
-          },
-          {
-            "id": 448707,
-            "date": "2026-11-08",
-            "time": "17:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81542,
-              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN",
-              "clubId": "1hf9d75"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 27,
-            "result": "L"
-          },
-          {
-            "id": 448700,
-            "date": "2026-10-31",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81541,
-              "name": "ATSV STOCKELSDORF II",
-              "clubId": "0xo2eha"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 24,
-            "result": "L"
-          }
-        ],
-        "topScorers": [
-          {
-            "playerId": "13kdile",
-            "name": "Jule Hövelmann",
-            "number": 13,
-            "games": 7,
-            "goals": 31,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 4.43,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "01eb5rf",
-            "name": "Lisan Walter",
-            "number": 15,
-            "games": 8,
-            "goals": 26,
-            "sevenMeterGoals": 21,
-            "sevenMeterAttempts": 23,
-            "goalsPerGame": 3.25,
-            "sevenMeterPercentage": 91.3
-          },
-          {
-            "playerId": "1use125",
-            "name": "Rieke Hinrichs",
-            "number": 14,
-            "games": 8,
-            "goals": 26,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.25,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "04kqp4c",
-            "name": "Anna Petsch",
-            "number": 23,
-            "games": 8,
-            "goals": 20,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.5,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0a47u5k",
-            "name": "Lisa Hilgendorff",
-            "number": 77,
-            "games": 6,
-            "goals": 19,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 3.17,
-            "sevenMeterPercentage": 50
-          }
-        ],
-        "scoringCoverage": {
-          "finishedMatches": 8,
-          "lineupMatches": 8,
-          "percentage": 100
-        }
-      }
-    },
     {
       "id": 510009,
       "date": "2026-12-05",
@@ -6569,19 +6372,33 @@
         "phaseName": "MJC-RL-2",
         "competition": "Regionsliga MÄNNLICH",
         "season": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 0,
           "losses": 5,
-          "goalsFor": 88,
+          "goalsFor": 89,
           "goalsAgainst": 193,
-          "goalDifference": -105,
-          "winRate": 16.7,
-          "goalsForAvg": 14.67,
-          "goalsAgainstAvg": 32.17,
-          "goalDifferenceAvg": -17.5
+          "goalDifference": -104,
+          "winRate": 28.6,
+          "goalsForAvg": 12.71,
+          "goalsAgainstAvg": 27.57,
+          "goalDifferenceAvg": -14.86
         },
         "recent": [
+          {
+            "id": 677903,
+            "date": "2026-12-05",
+            "time": "14:00",
+            "isHome": true,
+            "opponent": {
+              "id": 82205,
+              "name": "HSG HOHE GEEST",
+              "clubId": "1hslhxe"
+            },
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "result": "W"
+          },
           {
             "id": 677898,
             "date": "2026-11-29",
@@ -6635,20 +6452,6 @@
               "clubId": "08ocj2r"
             },
             "goalsFor": 20,
-            "goalsAgainst": 36,
-            "result": "L"
-          },
-          {
-            "id": 677913,
-            "date": "2026-10-04",
-            "time": "10:45",
-            "isHome": true,
-            "opponent": {
-              "id": 94455,
-              "name": "SG BORDESHOLM/BRÜGGE II",
-              "clubId": "0mjcjfn"
-            },
-            "goalsFor": 12,
             "goalsAgainst": 36,
             "result": "L"
           }
@@ -6711,9 +6514,9 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
+          "finishedMatches": 7,
           "lineupMatches": 5,
-          "percentage": 83.3
+          "percentage": 71.4
         }
       }
     },
@@ -10935,6 +10738,160 @@
         "ageGroup": "senior",
         "gender": "female",
         "matchMinutes": 60
+      },
+      "opponentProfile": {
+        "teamId": "81541",
+        "name": "ATSV STOCKELSDORF II",
+        "phaseId": "14062",
+        "phaseName": "Meisterrunde",
+        "competition": "Oberliga Schleswig-Holstein Frauen",
+        "season": {
+          "games": 9,
+          "wins": 5,
+          "draws": 0,
+          "losses": 4,
+          "goalsFor": 248,
+          "goalsAgainst": 271,
+          "goalDifference": -23,
+          "winRate": 55.6,
+          "goalsForAvg": 27.56,
+          "goalsAgainstAvg": 30.11,
+          "goalDifferenceAvg": -2.56
+        },
+        "recent": [
+          {
+            "id": 448718,
+            "date": "2026-11-29",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81548,
+              "name": "HSG Holsteinische Schweiz",
+              "clubId": "1qiybue"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 31,
+            "result": "L"
+          },
+          {
+            "id": 448712,
+            "date": "2026-11-22",
+            "time": "16:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81547,
+              "name": "DIE HAIE I HSG Horst/Kiebitzreihe",
+              "clubId": "1w9jsx8"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 32,
+            "result": "L"
+          },
+          {
+            "id": 448682,
+            "date": "2026-11-19",
+            "time": "20:30",
+            "isHome": true,
+            "opponent": {
+              "id": 81542,
+              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN",
+              "clubId": "1hf9d75"
+            },
+            "goalsFor": 25,
+            "goalsAgainst": 36,
+            "result": "L"
+          },
+          {
+            "id": 448669,
+            "date": "2026-11-15",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81540,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF",
+              "clubId": "16gum8r"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 41,
+            "result": "L"
+          },
+          {
+            "id": 448706,
+            "date": "2026-11-07",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81546,
+              "name": "SV Henstedt-Ulzburg II",
+              "clubId": "1j3w2i1"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 24,
+            "result": "W"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "0011weu",
+            "name": "Paula Marie Schnack",
+            "number": 59,
+            "games": 9,
+            "goals": 60,
+            "sevenMeterGoals": 29,
+            "sevenMeterAttempts": 32,
+            "goalsPerGame": 6.67,
+            "sevenMeterPercentage": 90.6
+          },
+          {
+            "playerId": "1pw5fd2",
+            "name": "Berit Schwarz",
+            "number": 15,
+            "games": 9,
+            "goals": 36,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 4,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "16ky6to",
+            "name": "Mia Turowski",
+            "number": 13,
+            "games": 5,
+            "goals": 30,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 6,
+            "sevenMeterPercentage": 0
+          },
+          {
+            "playerId": "04us8y5",
+            "name": "Georgina Christin Wolff",
+            "number": 9,
+            "games": 8,
+            "goals": 23,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.88,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "191lk9m",
+            "name": "Justine Beckmann",
+            "number": 8,
+            "games": 6,
+            "goals": 22,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.67,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 9,
+          "lineupMatches": 9,
+          "percentage": 100
+        }
       }
     },
     {

@@ -1,113 +1,6 @@
 {
-  "generatedAt": "2026-12-04T11:26:51.654Z",
+  "generatedAt": "2026-12-05T04:02:48.214Z",
   "matches": [
-    {
-      "id": 448728,
-      "date": "2026-12-04",
-      "time": "20:30",
-      "home": {
-        "id": 81545,
-        "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT"
-      },
-      "away": {
-        "id": 86801,
-        "name": "SG HANDBALL NEUMÜNSTER"
-      },
-      "ownTeamId": "86801",
-      "ownTeam": {
-        "label": "FRAUEN 1"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14062,
-        "name": "Meisterrunde"
-      },
-      "competition": "Oberliga Schleswig-Holstein Frauen",
-      "opponentProfile": {
-        "teamId": "81545",
-        "phaseId": "14062",
-        "season": {
-          "games": 8,
-          "wins": 2,
-          "draws": 0,
-          "losses": 6,
-          "goalsFor": 206,
-          "goalsAgainst": 227,
-          "goalDifference": -21
-        },
-        "recent": [
-          {
-            "id": 448721,
-            "date": "2026-11-28",
-            "time": "20:15",
-            "opponent": {
-              "id": 81544,
-              "name": "IF STJERNEN FLENSBORG"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 24,
-            "result": "W"
-          },
-          {
-            "id": 448714,
-            "date": "2026-11-21",
-            "time": "17:00",
-            "opponent": {
-              "id": 81543,
-              "name": "TSV NORD HARRISLEE II"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 29,
-            "result": "L"
-          },
-          {
-            "id": 448674,
-            "date": "2026-11-14",
-            "time": "18:00",
-            "opponent": {
-              "id": 81547,
-              "name": "DIE HAIE I HSG Horst/Kiebitzreihe"
-            },
-            "goalsFor": 25,
-            "goalsAgainst": 34,
-            "result": "L"
-          },
-          {
-            "id": 448707,
-            "date": "2026-11-08",
-            "time": "17:00",
-            "opponent": {
-              "id": 81542,
-              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 27,
-            "result": "L"
-          },
-          {
-            "id": 448700,
-            "date": "2026-10-31",
-            "time": "17:00",
-            "opponent": {
-              "id": 81541,
-              "name": "ATSV STOCKELSDORF II"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 24,
-            "result": "L"
-          }
-        ]
-      }
-    },
     {
       "id": 510009,
       "date": "2026-12-05",
@@ -3567,15 +3460,27 @@
         "teamId": "82214",
         "phaseId": "14617",
         "season": {
-          "games": 6,
-          "wins": 1,
+          "games": 7,
+          "wins": 2,
           "draws": 0,
           "losses": 5,
-          "goalsFor": 88,
+          "goalsFor": 89,
           "goalsAgainst": 193,
-          "goalDifference": -105
+          "goalDifference": -104
         },
         "recent": [
+          {
+            "id": 677903,
+            "date": "2026-12-05",
+            "time": "14:00",
+            "opponent": {
+              "id": 82205,
+              "name": "HSG HOHE GEEST"
+            },
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "result": "W"
+          },
           {
             "id": 677898,
             "date": "2026-11-29",
@@ -3621,18 +3526,6 @@
               "name": "HSG 91 NORTORF"
             },
             "goalsFor": 20,
-            "goalsAgainst": 36,
-            "result": "L"
-          },
-          {
-            "id": 677913,
-            "date": "2026-10-04",
-            "time": "10:45",
-            "opponent": {
-              "id": 94455,
-              "name": "SG BORDESHOLM/BRÜGGE II"
-            },
-            "goalsFor": 12,
             "goalsAgainst": 36,
             "result": "L"
           }
@@ -5902,7 +5795,82 @@
         "id": 14062,
         "name": "Meisterrunde"
       },
-      "competition": "Oberliga Schleswig-Holstein Frauen"
+      "competition": "Oberliga Schleswig-Holstein Frauen",
+      "opponentProfile": {
+        "teamId": "81541",
+        "phaseId": "14062",
+        "season": {
+          "games": 9,
+          "wins": 5,
+          "draws": 0,
+          "losses": 4,
+          "goalsFor": 248,
+          "goalsAgainst": 271,
+          "goalDifference": -23
+        },
+        "recent": [
+          {
+            "id": 448718,
+            "date": "2026-11-29",
+            "time": "15:00",
+            "opponent": {
+              "id": 81548,
+              "name": "HSG Holsteinische Schweiz"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 31,
+            "result": "L"
+          },
+          {
+            "id": 448712,
+            "date": "2026-11-22",
+            "time": "16:00",
+            "opponent": {
+              "id": 81547,
+              "name": "DIE HAIE I HSG Horst/Kiebitzreihe"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 32,
+            "result": "L"
+          },
+          {
+            "id": 448682,
+            "date": "2026-11-19",
+            "time": "20:30",
+            "opponent": {
+              "id": 81542,
+              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN"
+            },
+            "goalsFor": 25,
+            "goalsAgainst": 36,
+            "result": "L"
+          },
+          {
+            "id": 448669,
+            "date": "2026-11-15",
+            "time": "17:00",
+            "opponent": {
+              "id": 81540,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 41,
+            "result": "L"
+          },
+          {
+            "id": 448706,
+            "date": "2026-11-07",
+            "time": "15:00",
+            "opponent": {
+              "id": 81546,
+              "name": "SV Henstedt-Ulzburg II"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 24,
+            "result": "W"
+          }
+        ]
+      }
     },
     {
       "id": 504617,

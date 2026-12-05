@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:26:51.205Z",
+  "generatedAt": "2026-12-05T04:02:47.984Z",
   "matches": [
     {
       "id": 504541,
@@ -13961,6 +13961,85 @@
       },
       "analyticsAvailable": true,
       "analyticsPath": "match-analytics/677908.json"
+    },
+    {
+      "id": 448728,
+      "date": "2026-12-04",
+      "time": "20:30",
+      "home": {
+        "id": 81545,
+        "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT",
+        "clubId": "1sz55yy"
+      },
+      "away": {
+        "id": 86801,
+        "name": "SG HANDBALL NEUMÜNSTER",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 28,
+        "away": 28
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 6689,
+      "competition": "Oberliga Schleswig-Holstein Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14062,
+        "name": "Meisterrunde"
+      },
+      "venue": {
+        "name": "SPORTHALLE ALT DUVENSTEDT",
+        "address": "DORFSTRAßE / SCHULE, 24791 ALT DUVENSTEDT"
+      },
+      "ownTeamId": "86801",
+      "ownTeam": {
+        "label": "FRAUEN 1",
+        "name": "1. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 28,
+          "away": 28
+        },
+        "eventFinalScore": {
+          "home": 28,
+          "away": 28
+        },
+        "lineupGoalTotals": {
+          "home": 28,
+          "away": 28
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 56,
+          "goalEventsWithPlayer": 56,
+          "matchedGoalEvents": 56,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/448728.json"
     },
     {
       "id": 553540,
