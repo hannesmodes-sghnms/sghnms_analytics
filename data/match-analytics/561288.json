@@ -1,0 +1,1944 @@
+{
+  "generatedAt": "2026-12-06T17:52:43.485Z",
+  "match": {
+    "id": 561288,
+    "date": "2026-12-06",
+    "time": "16:00",
+    "competitionId": 7946,
+    "competition": "Kreisliga Männer",
+    "competitionScope": "league",
+    "statsRelevant": true,
+    "phase": {
+      "id": 12973,
+      "name": "Kreisliga Männer - Staffel E"
+    },
+    "venue": {
+      "name": "IGS-HALLE",
+      "address": "PLöNER STRAßE 121, 24536 NEUMüNSTER"
+    },
+    "home": {
+      "id": 94484,
+      "name": "SG Handball Neumünster III",
+      "clubId": "1yrb3n9"
+    },
+    "away": {
+      "id": 81690,
+      "name": "HSG STÖRTAL HUMMELN II",
+      "clubId": "1qw4nbk"
+    },
+    "result": {
+      "home": 36,
+      "away": 35
+    },
+    "ownTeamId": "94484",
+    "ownTeam": {
+      "label": "HERREN 3",
+      "name": "3. Herren",
+      "ageGroup": "senior",
+      "gender": "male",
+      "matchMinutes": 60
+    },
+    "isHome": true,
+    "opponent": {
+      "id": 81690,
+      "name": "HSG STÖRTAL HUMMELN II",
+      "clubId": "1qw4nbk"
+    }
+  },
+  "quality": {
+    "status": "verified",
+    "eventsAvailable": true,
+    "lineupsAvailable": true,
+    "officialScore": {
+      "home": 36,
+      "away": 35
+    },
+    "eventFinalScore": {
+      "home": 36,
+      "away": 35
+    },
+    "lineupGoalTotals": {
+      "home": 36,
+      "away": 35
+    },
+    "eventScoreMatchesOfficial": true,
+    "lineupScoreMatchesOfficial": true,
+    "scorerLineupCoverage": {
+      "goalEvents": 71,
+      "goalEventsWithPlayer": 71,
+      "matchedGoalEvents": 71,
+      "percentage": 100
+    },
+    "halftimeAvailable": true,
+    "halftimeSource": "event",
+    "expectedDurationSeconds": 3600,
+    "eventDurationSeconds": 3600,
+    "durationDeltaSeconds": 0,
+    "durationMatchesExpected": true,
+    "analyticsEligible": true,
+    "lineupEligible": true,
+    "warnings": []
+  },
+  "analytics": {
+    "duration": {
+      "expectedSeconds": 3600,
+      "eventSeconds": 3600,
+      "analysisSeconds": 3600,
+      "analysisClock": "60:00"
+    },
+    "score": {
+      "final": {
+        "own": 36,
+        "opponent": 35
+      },
+      "halftime": {
+        "own": 17,
+        "opponent": 15
+      },
+      "halftimeSource": "event"
+    },
+    "matchFlow": [
+      {
+        "eventId": 122828708,
+        "timestamp": "2026-12-06T16:08:02+00:00",
+        "seconds": 118,
+        "clock": "01:58",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 1,
+          "opponent": 0
+        }
+      },
+      {
+        "eventId": 122828707,
+        "timestamp": "2026-12-06T16:10:10+00:00",
+        "seconds": 247,
+        "clock": "04:07",
+        "side": "opponent",
+        "playerId": "0azdj3f",
+        "playerName": "Flemming Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 1,
+          "opponent": 1
+        }
+      },
+      {
+        "eventId": 122828706,
+        "timestamp": "2026-12-06T16:10:36+00:00",
+        "seconds": 273,
+        "clock": "04:33",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 1,
+          "opponent": 2
+        }
+      },
+      {
+        "eventId": 122828705,
+        "timestamp": "2026-12-06T16:12:52+00:00",
+        "seconds": 410,
+        "clock": "06:50",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 1,
+          "opponent": 3
+        }
+      },
+      {
+        "eventId": 122828704,
+        "timestamp": "2026-12-06T16:13:05+00:00",
+        "seconds": 423,
+        "clock": "07:03",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 2,
+          "opponent": 3
+        }
+      },
+      {
+        "eventId": 122828703,
+        "timestamp": "2026-12-06T16:13:57+00:00",
+        "seconds": 473,
+        "clock": "07:53",
+        "side": "own",
+        "playerId": "02qcmgu",
+        "playerName": "Christopher Hagen",
+        "isSevenMeter": false,
+        "score": {
+          "own": 3,
+          "opponent": 3
+        }
+      },
+      {
+        "eventId": 122828702,
+        "timestamp": "2026-12-06T16:14:26+00:00",
+        "seconds": 504,
+        "clock": "08:24",
+        "side": "opponent",
+        "playerId": "0yzrzr8",
+        "playerName": "Tim Gloy",
+        "isSevenMeter": false,
+        "score": {
+          "own": 3,
+          "opponent": 4
+        }
+      },
+      {
+        "eventId": 122828701,
+        "timestamp": "2026-12-06T16:14:42+00:00",
+        "seconds": 520,
+        "clock": "08:40",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 4,
+          "opponent": 4
+        }
+      },
+      {
+        "eventId": 122828700,
+        "timestamp": "2026-12-06T16:16:10+00:00",
+        "seconds": 606,
+        "clock": "10:06",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 4,
+          "opponent": 5
+        }
+      },
+      {
+        "eventId": 122828698,
+        "timestamp": "2026-12-06T16:17:44+00:00",
+        "seconds": 699,
+        "clock": "11:39",
+        "side": "opponent",
+        "playerId": "1k9rdno",
+        "playerName": "Lars Baganz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 4,
+          "opponent": 6
+        }
+      },
+      {
+        "eventId": 122828697,
+        "timestamp": "2026-12-06T16:18:01+00:00",
+        "seconds": 718,
+        "clock": "11:58",
+        "side": "own",
+        "playerId": "1kagx2v",
+        "playerName": "Oliver Pohl",
+        "isSevenMeter": false,
+        "score": {
+          "own": 5,
+          "opponent": 6
+        }
+      },
+      {
+        "eventId": 122828696,
+        "timestamp": "2026-12-06T16:18:25+00:00",
+        "seconds": 742,
+        "clock": "12:22",
+        "side": "opponent",
+        "playerId": "1lyhvk3",
+        "playerName": "Kevin Ladendorf",
+        "isSevenMeter": false,
+        "score": {
+          "own": 5,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 122828695,
+        "timestamp": "2026-12-06T16:18:50+00:00",
+        "seconds": 767,
+        "clock": "12:47",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 6,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 122828694,
+        "timestamp": "2026-12-06T16:19:56+00:00",
+        "seconds": 833,
+        "clock": "13:53",
+        "side": "own",
+        "playerId": "0n5yfg2",
+        "playerName": "Timm Michel Dunker",
+        "isSevenMeter": false,
+        "score": {
+          "own": 7,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 122828691,
+        "timestamp": "2026-12-06T16:21:16+00:00",
+        "seconds": 914,
+        "clock": "15:14",
+        "side": "own",
+        "playerId": "1qb9nrj",
+        "playerName": "Philipp Alkenings",
+        "isSevenMeter": false,
+        "score": {
+          "own": 8,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 122828690,
+        "timestamp": "2026-12-06T16:21:58+00:00",
+        "seconds": 956,
+        "clock": "15:56",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 8,
+          "opponent": 8
+        }
+      },
+      {
+        "eventId": 122828689,
+        "timestamp": "2026-12-06T16:24:27+00:00",
+        "seconds": 1104,
+        "clock": "18:24",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 9,
+          "opponent": 8
+        }
+      },
+      {
+        "eventId": 122828688,
+        "timestamp": "2026-12-06T16:25:02+00:00",
+        "seconds": 1139,
+        "clock": "18:59",
+        "side": "own",
+        "playerId": "1qb9nrj",
+        "playerName": "Philipp Alkenings",
+        "isSevenMeter": false,
+        "score": {
+          "own": 10,
+          "opponent": 8
+        }
+      },
+      {
+        "eventId": 122828687,
+        "timestamp": "2026-12-06T16:26:00+00:00",
+        "seconds": 1194,
+        "clock": "19:54",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 11,
+          "opponent": 8
+        }
+      },
+      {
+        "eventId": 122828686,
+        "timestamp": "2026-12-06T16:26:25+00:00",
+        "seconds": 1222,
+        "clock": "20:22",
+        "side": "opponent",
+        "playerId": "0yzrzr8",
+        "playerName": "Tim Gloy",
+        "isSevenMeter": false,
+        "score": {
+          "own": 11,
+          "opponent": 9
+        }
+      },
+      {
+        "eventId": 122828685,
+        "timestamp": "2026-12-06T16:27:35+00:00",
+        "seconds": 1292,
+        "clock": "21:32",
+        "side": "opponent",
+        "playerId": "0cg0h0k",
+        "playerName": "* *",
+        "isSevenMeter": false,
+        "score": {
+          "own": 11,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 122828684,
+        "timestamp": "2026-12-06T16:28:10+00:00",
+        "seconds": 1328,
+        "clock": "22:08",
+        "side": "own",
+        "playerId": "1qb9nrj",
+        "playerName": "Philipp Alkenings",
+        "isSevenMeter": false,
+        "score": {
+          "own": 12,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 122828683,
+        "timestamp": "2026-12-06T16:29:03+00:00",
+        "seconds": 1378,
+        "clock": "22:58",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 12,
+          "opponent": 11
+        }
+      },
+      {
+        "eventId": 122828682,
+        "timestamp": "2026-12-06T16:29:52+00:00",
+        "seconds": 1429,
+        "clock": "23:49",
+        "side": "own",
+        "playerId": "1xc5ife",
+        "playerName": "Jannick Alkenings",
+        "isSevenMeter": true,
+        "score": {
+          "own": 13,
+          "opponent": 11
+        }
+      },
+      {
+        "eventId": 122828681,
+        "timestamp": "2026-12-06T16:30:57+00:00",
+        "seconds": 1492,
+        "clock": "24:52",
+        "side": "own",
+        "playerId": "1blps00",
+        "playerName": "Matthias Schillkorn",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 11
+        }
+      },
+      {
+        "eventId": 122828680,
+        "timestamp": "2026-12-06T16:31:03+00:00",
+        "seconds": 1500,
+        "clock": "25:00",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 12
+        }
+      },
+      {
+        "eventId": 122828679,
+        "timestamp": "2026-12-06T16:32:41+00:00",
+        "seconds": 1597,
+        "clock": "26:37",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 13
+        }
+      },
+      {
+        "eventId": 122828677,
+        "timestamp": "2026-12-06T16:34:24+00:00",
+        "seconds": 1610,
+        "clock": "26:50",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 15,
+          "opponent": 13
+        }
+      },
+      {
+        "eventId": 122828676,
+        "timestamp": "2026-12-06T16:34:38+00:00",
+        "seconds": 1624,
+        "clock": "27:04",
+        "side": "own",
+        "playerId": "1blps00",
+        "playerName": "Matthias Schillkorn",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 13
+        }
+      },
+      {
+        "eventId": 122828675,
+        "timestamp": "2026-12-06T16:35:20+00:00",
+        "seconds": 1665,
+        "clock": "27:45",
+        "side": "own",
+        "playerId": "0icc3lx",
+        "playerName": "Lennox Tyler Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 17,
+          "opponent": 13
+        }
+      },
+      {
+        "eventId": 122828674,
+        "timestamp": "2026-12-06T16:36:09+00:00",
+        "seconds": 1716,
+        "clock": "28:36",
+        "side": "opponent",
+        "playerId": "1lyhvk3",
+        "playerName": "Kevin Ladendorf",
+        "isSevenMeter": false,
+        "score": {
+          "own": 17,
+          "opponent": 14
+        }
+      },
+      {
+        "eventId": 122828673,
+        "timestamp": "2026-12-06T16:36:47+00:00",
+        "seconds": 1753,
+        "clock": "29:13",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 17,
+          "opponent": 15
+        }
+      },
+      {
+        "eventId": 122828669,
+        "timestamp": "2026-12-06T16:49:13+00:00",
+        "seconds": 1830,
+        "clock": "30:30",
+        "side": "own",
+        "playerId": "0n5yfg2",
+        "playerName": "Timm Michel Dunker",
+        "isSevenMeter": false,
+        "score": {
+          "own": 18,
+          "opponent": 15
+        }
+      },
+      {
+        "eventId": 122828668,
+        "timestamp": "2026-12-06T16:50:40+00:00",
+        "seconds": 1915,
+        "clock": "31:55",
+        "side": "own",
+        "playerId": "16gbugs",
+        "playerName": "Felix Lindemann",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 15
+        }
+      },
+      {
+        "eventId": 122828667,
+        "timestamp": "2026-12-06T16:51:02+00:00",
+        "seconds": 1939,
+        "clock": "32:19",
+        "side": "opponent",
+        "playerId": "0yzrzr8",
+        "playerName": "Tim Gloy",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 16
+        }
+      },
+      {
+        "eventId": 122828666,
+        "timestamp": "2026-12-06T16:52:54+00:00",
+        "seconds": 2049,
+        "clock": "34:09",
+        "side": "opponent",
+        "playerId": "1u6kkhu",
+        "playerName": "Torben Henningsen",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 17
+        }
+      },
+      {
+        "eventId": 122828665,
+        "timestamp": "2026-12-06T16:53:27+00:00",
+        "seconds": 2085,
+        "clock": "34:45",
+        "side": "opponent",
+        "playerId": "0yzrzr8",
+        "playerName": "Tim Gloy",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 18
+        }
+      },
+      {
+        "eventId": 122828663,
+        "timestamp": "2026-12-06T16:54:20+00:00",
+        "seconds": 2136,
+        "clock": "35:36",
+        "side": "own",
+        "playerId": "1xc5ife",
+        "playerName": "Jannick Alkenings",
+        "isSevenMeter": true,
+        "score": {
+          "own": 20,
+          "opponent": 18
+        }
+      },
+      {
+        "eventId": 122828662,
+        "timestamp": "2026-12-06T16:55:41+00:00",
+        "seconds": 2217,
+        "clock": "36:57",
+        "side": "own",
+        "playerId": "1kagx2v",
+        "playerName": "Oliver Pohl",
+        "isSevenMeter": false,
+        "score": {
+          "own": 21,
+          "opponent": 18
+        }
+      },
+      {
+        "eventId": 122828661,
+        "timestamp": "2026-12-06T16:56:23+00:00",
+        "seconds": 2260,
+        "clock": "37:40",
+        "side": "opponent",
+        "playerId": "0yzrzr8",
+        "playerName": "Tim Gloy",
+        "isSevenMeter": false,
+        "score": {
+          "own": 21,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 122828660,
+        "timestamp": "2026-12-06T16:56:42+00:00",
+        "seconds": 2276,
+        "clock": "37:56",
+        "side": "own",
+        "playerId": "02ul2yd",
+        "playerName": "Niklas Joel Otuo-Acheampong",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 122828659,
+        "timestamp": "2026-12-06T16:56:48+00:00",
+        "seconds": 2286,
+        "clock": "38:06",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 20
+        }
+      },
+      {
+        "eventId": 122828658,
+        "timestamp": "2026-12-06T16:57:39+00:00",
+        "seconds": 2337,
+        "clock": "38:57",
+        "side": "opponent",
+        "playerId": "1k9rdno",
+        "playerName": "Lars Baganz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 21
+        }
+      },
+      {
+        "eventId": 122828657,
+        "timestamp": "2026-12-06T16:58:56+00:00",
+        "seconds": 2411,
+        "clock": "40:11",
+        "side": "opponent",
+        "playerId": "0cg0h0k",
+        "playerName": "* *",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 22
+        }
+      },
+      {
+        "eventId": 122828655,
+        "timestamp": "2026-12-06T16:59:46+00:00",
+        "seconds": 2437,
+        "clock": "40:37",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 23,
+          "opponent": 22
+        }
+      },
+      {
+        "eventId": 122828654,
+        "timestamp": "2026-12-06T17:00:14+00:00",
+        "seconds": 2465,
+        "clock": "41:05",
+        "side": "opponent",
+        "playerId": "1k9rdno",
+        "playerName": "Lars Baganz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 23,
+          "opponent": 23
+        }
+      },
+      {
+        "eventId": 122828653,
+        "timestamp": "2026-12-06T17:00:45+00:00",
+        "seconds": 2495,
+        "clock": "41:35",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 23
+        }
+      },
+      {
+        "eventId": 122828652,
+        "timestamp": "2026-12-06T17:01:13+00:00",
+        "seconds": 2524,
+        "clock": "42:04",
+        "side": "opponent",
+        "playerId": "1k9rdno",
+        "playerName": "Lars Baganz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 24
+        }
+      },
+      {
+        "eventId": 122828651,
+        "timestamp": "2026-12-06T17:01:33+00:00",
+        "seconds": 2544,
+        "clock": "42:24",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 25,
+          "opponent": 24
+        }
+      },
+      {
+        "eventId": 122828650,
+        "timestamp": "2026-12-06T17:03:31+00:00",
+        "seconds": 2661,
+        "clock": "44:21",
+        "side": "opponent",
+        "playerId": "1u6kkhu",
+        "playerName": "Torben Henningsen",
+        "isSevenMeter": false,
+        "score": {
+          "own": 25,
+          "opponent": 25
+        }
+      },
+      {
+        "eventId": 122828648,
+        "timestamp": "2026-12-06T17:05:52+00:00",
+        "seconds": 2717,
+        "clock": "45:17",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 25,
+          "opponent": 26
+        }
+      },
+      {
+        "eventId": 122828647,
+        "timestamp": "2026-12-06T17:06:14+00:00",
+        "seconds": 2737,
+        "clock": "45:37",
+        "side": "own",
+        "playerId": "0wg9gbh",
+        "playerName": "Lukas Georg Hänfler",
+        "isSevenMeter": false,
+        "score": {
+          "own": 26,
+          "opponent": 26
+        }
+      },
+      {
+        "eventId": 122828646,
+        "timestamp": "2026-12-06T17:06:54+00:00",
+        "seconds": 2778,
+        "clock": "46:18",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 26,
+          "opponent": 27
+        }
+      },
+      {
+        "eventId": 122828645,
+        "timestamp": "2026-12-06T17:07:56+00:00",
+        "seconds": 2840,
+        "clock": "47:20",
+        "side": "own",
+        "playerId": "1kagx2v",
+        "playerName": "Oliver Pohl",
+        "isSevenMeter": false,
+        "score": {
+          "own": 27,
+          "opponent": 27
+        }
+      },
+      {
+        "eventId": 122828644,
+        "timestamp": "2026-12-06T17:08:41+00:00",
+        "seconds": 2885,
+        "clock": "48:05",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 27,
+          "opponent": 28
+        }
+      },
+      {
+        "eventId": 122828643,
+        "timestamp": "2026-12-06T17:09:57+00:00",
+        "seconds": 2959,
+        "clock": "49:19",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 28,
+          "opponent": 28
+        }
+      },
+      {
+        "eventId": 122828642,
+        "timestamp": "2026-12-06T17:10:25+00:00",
+        "seconds": 2990,
+        "clock": "49:50",
+        "side": "opponent",
+        "playerId": "0azdj3f",
+        "playerName": "Flemming Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 28,
+          "opponent": 29
+        }
+      },
+      {
+        "eventId": 122828641,
+        "timestamp": "2026-12-06T17:10:51+00:00",
+        "seconds": 3015,
+        "clock": "50:15",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 29,
+          "opponent": 29
+        }
+      },
+      {
+        "eventId": 122828640,
+        "timestamp": "2026-12-06T17:11:24+00:00",
+        "seconds": 3048,
+        "clock": "50:48",
+        "side": "own",
+        "playerId": "0ba83d9",
+        "playerName": "Jan Niclas Massannek",
+        "isSevenMeter": false,
+        "score": {
+          "own": 30,
+          "opponent": 29
+        }
+      },
+      {
+        "eventId": 122828639,
+        "timestamp": "2026-12-06T17:11:46+00:00",
+        "seconds": 3071,
+        "clock": "51:11",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 30,
+          "opponent": 30
+        }
+      },
+      {
+        "eventId": 122828638,
+        "timestamp": "2026-12-06T17:12:41+00:00",
+        "seconds": 3123,
+        "clock": "52:03",
+        "side": "own",
+        "playerId": "0icc3lx",
+        "playerName": "Lennox Tyler Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 31,
+          "opponent": 30
+        }
+      },
+      {
+        "eventId": 122828637,
+        "timestamp": "2026-12-06T17:13:16+00:00",
+        "seconds": 3159,
+        "clock": "52:39",
+        "side": "opponent",
+        "playerId": "1lyhvk3",
+        "playerName": "Kevin Ladendorf",
+        "isSevenMeter": false,
+        "score": {
+          "own": 31,
+          "opponent": 31
+        }
+      },
+      {
+        "eventId": 122828636,
+        "timestamp": "2026-12-06T17:15:00+00:00",
+        "seconds": 3244,
+        "clock": "54:04",
+        "side": "own",
+        "playerId": "1blps00",
+        "playerName": "Matthias Schillkorn",
+        "isSevenMeter": false,
+        "score": {
+          "own": 32,
+          "opponent": 31
+        }
+      },
+      {
+        "eventId": 122828635,
+        "timestamp": "2026-12-06T17:15:25+00:00",
+        "seconds": 3266,
+        "clock": "54:26",
+        "side": "opponent",
+        "playerId": "1j0j5iu",
+        "playerName": "Tom Philip Radzio",
+        "isSevenMeter": false,
+        "score": {
+          "own": 32,
+          "opponent": 32
+        }
+      },
+      {
+        "eventId": 122828634,
+        "timestamp": "2026-12-06T17:15:53+00:00",
+        "seconds": 3299,
+        "clock": "54:59",
+        "side": "own",
+        "playerId": "1qb9nrj",
+        "playerName": "Philipp Alkenings",
+        "isSevenMeter": false,
+        "score": {
+          "own": 33,
+          "opponent": 32
+        }
+      },
+      {
+        "eventId": 122828631,
+        "timestamp": "2026-12-06T17:17:53+00:00",
+        "seconds": 3336,
+        "clock": "55:36",
+        "side": "own",
+        "playerId": "0icc3lx",
+        "playerName": "Lennox Tyler Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 34,
+          "opponent": 32
+        }
+      },
+      {
+        "eventId": 122828630,
+        "timestamp": "2026-12-06T17:18:37+00:00",
+        "seconds": 3379,
+        "clock": "56:19",
+        "side": "opponent",
+        "playerId": "1ex658p",
+        "playerName": "Matti Xander Ernst",
+        "isSevenMeter": false,
+        "score": {
+          "own": 34,
+          "opponent": 33
+        }
+      },
+      {
+        "eventId": 122828629,
+        "timestamp": "2026-12-06T17:18:53+00:00",
+        "seconds": 3398,
+        "clock": "56:38",
+        "side": "own",
+        "playerId": "0icc3lx",
+        "playerName": "Lennox Tyler Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 35,
+          "opponent": 33
+        }
+      },
+      {
+        "eventId": 122828628,
+        "timestamp": "2026-12-06T17:20:24+00:00",
+        "seconds": 3488,
+        "clock": "58:08",
+        "side": "opponent",
+        "playerId": "0azdj3f",
+        "playerName": "Flemming Voß",
+        "isSevenMeter": false,
+        "score": {
+          "own": 35,
+          "opponent": 34
+        }
+      },
+      {
+        "eventId": 122828626,
+        "timestamp": "2026-12-06T17:21:41+00:00",
+        "seconds": 3545,
+        "clock": "59:05",
+        "side": "opponent",
+        "playerId": "1u6kkhu",
+        "playerName": "Torben Henningsen",
+        "isSevenMeter": false,
+        "score": {
+          "own": 35,
+          "opponent": 35
+        }
+      },
+      {
+        "eventId": 122828625,
+        "timestamp": "2026-12-06T17:22:30+00:00",
+        "seconds": 3591,
+        "clock": "59:51",
+        "side": "own",
+        "playerId": "0vvg95p",
+        "playerName": "Torben Hinz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 36,
+          "opponent": 35
+        }
+      }
+    ],
+    "fiveMinuteSplits": [
+      {
+        "startSeconds": 0,
+        "endSeconds": 300,
+        "label": "0-5",
+        "goals": {
+          "own": 1,
+          "opponent": 2
+        },
+        "scoreEnd": {
+          "own": 1,
+          "opponent": 2
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 300,
+        "endSeconds": 600,
+        "label": "5-10",
+        "goals": {
+          "own": 3,
+          "opponent": 2
+        },
+        "scoreEnd": {
+          "own": 4,
+          "opponent": 4
+        },
+        "goalDifference": 1
+      },
+      {
+        "startSeconds": 600,
+        "endSeconds": 900,
+        "label": "10-15",
+        "goals": {
+          "own": 3,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 7,
+          "opponent": 7
+        },
+        "goalDifference": 0
+      },
+      {
+        "startSeconds": 900,
+        "endSeconds": 1200,
+        "label": "15-20",
+        "goals": {
+          "own": 4,
+          "opponent": 1
+        },
+        "scoreEnd": {
+          "own": 11,
+          "opponent": 8
+        },
+        "goalDifference": 3
+      },
+      {
+        "startSeconds": 1200,
+        "endSeconds": 1500,
+        "label": "20-25",
+        "goals": {
+          "own": 3,
+          "opponent": 4
+        },
+        "scoreEnd": {
+          "own": 14,
+          "opponent": 12
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 1500,
+        "endSeconds": 1800,
+        "label": "25-30",
+        "goals": {
+          "own": 3,
+          "opponent": 4
+        },
+        "scoreEnd": {
+          "own": 17,
+          "opponent": 15
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 1800,
+        "endSeconds": 2100,
+        "label": "30-35",
+        "goals": {
+          "own": 2,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 19,
+          "opponent": 18
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 2100,
+        "endSeconds": 2400,
+        "label": "35-40",
+        "goals": {
+          "own": 3,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 22,
+          "opponent": 21
+        },
+        "goalDifference": 0
+      },
+      {
+        "startSeconds": 2400,
+        "endSeconds": 2700,
+        "label": "40-45",
+        "goals": {
+          "own": 3,
+          "opponent": 4
+        },
+        "scoreEnd": {
+          "own": 25,
+          "opponent": 25
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 2700,
+        "endSeconds": 3000,
+        "label": "45-50",
+        "goals": {
+          "own": 3,
+          "opponent": 4
+        },
+        "scoreEnd": {
+          "own": 28,
+          "opponent": 29
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 3000,
+        "endSeconds": 3300,
+        "label": "50-55",
+        "goals": {
+          "own": 5,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 33,
+          "opponent": 32
+        },
+        "goalDifference": 2
+      },
+      {
+        "startSeconds": 3300,
+        "endSeconds": 3600,
+        "label": "55-60",
+        "goals": {
+          "own": 3,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 36,
+          "opponent": 35
+        },
+        "goalDifference": 0
+      }
+    ],
+    "gamePhases": null,
+    "sevenMeters": {
+      "own": {
+        "goals": 2,
+        "misses": 2,
+        "attempts": 4,
+        "percentage": 50
+      },
+      "opponent": {
+        "goals": 0,
+        "misses": 0,
+        "attempts": 0,
+        "percentage": null
+      }
+    },
+    "sanctions": {
+      "own": {
+        "warnings": 0,
+        "twoMinutes": 1,
+        "disqualifications": 0,
+        "redCards": 0,
+        "blueCards": 0
+      },
+      "opponent": {
+        "warnings": 2,
+        "twoMinutes": 1,
+        "disqualifications": 0,
+        "redCards": 0,
+        "blueCards": 0
+      }
+    },
+    "longestRuns": {
+      "own": {
+        "side": "home",
+        "goals": 3,
+        "startSeconds": 767,
+        "endSeconds": 914,
+        "startScore": {
+          "home": 5,
+          "away": 7
+        },
+        "endScore": {
+          "home": 8,
+          "away": 7
+        },
+        "start": "12:47",
+        "end": "15:14"
+      },
+      "opponent": {
+        "side": "away",
+        "goals": 3,
+        "startSeconds": 247,
+        "endSeconds": 410,
+        "startScore": {
+          "home": 1,
+          "away": 0
+        },
+        "endScore": {
+          "home": 1,
+          "away": 3
+        },
+        "start": "04:07",
+        "end": "06:50"
+      }
+    },
+    "scoringDroughts": {
+      "own": {
+        "seconds": 305,
+        "startSeconds": 118,
+        "endSeconds": 423,
+        "duration": "05:05",
+        "start": "01:58",
+        "end": "07:03"
+      },
+      "opponent": {
+        "seconds": 266,
+        "startSeconds": 956,
+        "endSeconds": 1222,
+        "duration": "04:26",
+        "start": "15:56",
+        "end": "20:22"
+      }
+    },
+    "timeouts": [
+      {
+        "side": "own",
+        "seconds": 1606,
+        "clock": "26:46",
+        "score": {
+          "own": 14,
+          "opponent": 13
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 12,
+          "opponent": 11
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 2
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 17,
+          "opponent": 15
+        },
+        "goalsAfter": {
+          "own": 3,
+          "opponent": 2
+        }
+      },
+      {
+        "side": "opponent",
+        "seconds": 1796,
+        "clock": "29:56",
+        "score": {
+          "own": 17,
+          "opponent": 15
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 15,
+          "opponent": 13
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 2
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 19,
+          "opponent": 16
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 1
+        }
+      },
+      {
+        "side": "own",
+        "seconds": 2666,
+        "clock": "44:26",
+        "score": {
+          "own": 25,
+          "opponent": 25
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 23,
+          "opponent": 23
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 2
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 27,
+          "opponent": 27
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 2
+        }
+      },
+      {
+        "side": "opponent",
+        "seconds": 3314,
+        "clock": "55:14",
+        "score": {
+          "own": 33,
+          "opponent": 32
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 31,
+          "opponent": 30
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 2
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 35,
+          "opponent": 34
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 2
+        }
+      }
+    ],
+    "numericSituations": {
+      "suspensionsAffectPlayerCount": true,
+      "suspensions": [
+        {
+          "eventId": 122828656,
+          "side": "own",
+          "playerId": "0n5yfg2",
+          "playerName": "Timm Michel Dunker",
+          "startSeconds": 2418,
+          "endSeconds": 2538,
+          "start": "40:18",
+          "end": "42:18"
+        },
+        {
+          "eventId": 122828633,
+          "side": "opponent",
+          "playerId": "1k9rdno",
+          "playerName": "Lars Baganz",
+          "startSeconds": 3303,
+          "endSeconds": 3423,
+          "start": "55:03",
+          "end": "57:03"
+        }
+      ],
+      "even": {
+        "seconds": 3360,
+        "goals": {
+          "own": 32,
+          "opponent": 32
+        }
+      },
+      "powerPlay": {
+        "seconds": 120,
+        "goals": {
+          "own": 2,
+          "opponent": 1
+        }
+      },
+      "shortHanded": {
+        "seconds": 120,
+        "goals": {
+          "own": 2,
+          "opponent": 2
+        }
+      }
+    },
+    "players": {
+      "own": [
+        {
+          "playerId": "0vvg95p",
+          "name": "Torben Hinz",
+          "number": 51,
+          "inLineup": true,
+          "goals": 7,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0ba83d9",
+          "name": "Jan Niclas Massannek",
+          "number": 99,
+          "inLineup": true,
+          "goals": 7,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1qb9nrj",
+          "name": "Philipp Alkenings",
+          "number": 5,
+          "inLineup": true,
+          "goals": 4,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0icc3lx",
+          "name": "Lennox Tyler Voß",
+          "number": 79,
+          "inLineup": true,
+          "goals": 4,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1kagx2v",
+          "name": "Oliver Pohl",
+          "number": 20,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1blps00",
+          "name": "Matthias Schillkorn",
+          "number": 78,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1xc5ife",
+          "name": "Jannick Alkenings",
+          "number": 11,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 2,
+            "misses": 2,
+            "attempts": 4,
+            "percentage": 50
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0n5yfg2",
+          "name": "Timm Michel Dunker",
+          "number": 57,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 1,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0wg9gbh",
+          "name": "Lukas Georg Hänfler",
+          "number": 31,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "02ul2yd",
+          "name": "Niklas Joel Otuo-Acheampong",
+          "number": 58,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "16gbugs",
+          "name": "Felix Lindemann",
+          "number": 87,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "02qcmgu",
+          "name": "Christopher Hagen",
+          "number": 94,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "09ljgol",
+          "name": "Marco Garbers",
+          "number": 1,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0vfgths",
+          "name": "Sascha Bock",
+          "number": 2,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1wizop2",
+          "name": "Thjalf Wilhelm Hesse",
+          "number": 6,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        }
+      ],
+      "opponent": [
+        {
+          "playerId": "1ex658p",
+          "name": "Matti Xander Ernst",
+          "number": 32,
+          "inLineup": true,
+          "goals": 8,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 1,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1j0j5iu",
+          "name": "Tom Philip Radzio",
+          "number": 16,
+          "inLineup": true,
+          "goals": 7,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0yzrzr8",
+          "name": "Tim Gloy",
+          "number": 28,
+          "inLineup": true,
+          "goals": 5,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1k9rdno",
+          "name": "Lars Baganz",
+          "number": 7,
+          "inLineup": true,
+          "goals": 4,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 1,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1lyhvk3",
+          "name": "Kevin Ladendorf",
+          "number": 11,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1u6kkhu",
+          "name": "Torben Henningsen",
+          "number": 15,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 1,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0azdj3f",
+          "name": "Flemming Voß",
+          "number": 30,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0cg0h0k",
+          "name": "* *",
+          "number": 29,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0fa85hk",
+          "name": "Tom Kenneth Schember",
+          "number": 1,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        }
+      ]
+    }
+  }
+}

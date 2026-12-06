@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:42:29.263Z",
+  "generatedAt": "2026-12-06T17:52:42.768Z",
   "matches": [
     {
       "id": 504541,
@@ -14601,6 +14601,247 @@
       "analyticsPath": "match-analytics/505431.json"
     },
     {
+      "id": 450774,
+      "date": "2026-12-06",
+      "time": "10:00",
+      "home": {
+        "id": 87192,
+        "name": "SG GLINDE-REINBEK",
+        "clubId": "1muw0yi"
+      },
+      "away": {
+        "id": 87187,
+        "name": "SG Handball Neumünster",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 30,
+        "away": 37
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 9529,
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14076,
+        "name": "Vorrunde B"
+      },
+      "venue": {
+        "name": "HEINRICH-WILLERS-HALLE",
+        "address": "ERNST-ANTON-STRAßE 27, 21521 AUMüHLE"
+      },
+      "ownTeamId": "87187",
+      "ownTeam": {
+        "label": "MJC 1",
+        "name": "mJC 1",
+        "ageGroup": "youth",
+        "gender": "male",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 30,
+          "away": 37
+        },
+        "eventFinalScore": {
+          "home": 30,
+          "away": 37
+        },
+        "lineupGoalTotals": {
+          "home": 30,
+          "away": 37
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 67,
+          "goalEventsWithPlayer": 67,
+          "matchedGoalEvents": 67,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/450774.json"
+    },
+    {
+      "id": 509834,
+      "date": "2026-12-06",
+      "time": "10:00",
+      "home": {
+        "id": 82493,
+        "name": "TSV Ellerau II",
+        "clubId": "1u01tx2"
+      },
+      "away": {
+        "id": 87110,
+        "name": "SG HANDBALL NEUMÜNSTER II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 24,
+        "away": 4
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7242,
+      "competition": "Kreisoberliga wE Neumünster",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 15510,
+        "name": "wE-KL-Ost"
+      },
+      "venue": {
+        "name": "ERICH STEIN HALLE",
+        "address": "HOJERWEG / AM FREIBAD, 25479 ELLERAU"
+      },
+      "ownTeamId": "87110",
+      "ownTeam": {
+        "label": "WJE 2",
+        "name": "wJE 2",
+        "ageGroup": "youth",
+        "gender": "female",
+        "youthClass": "E",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 24,
+          "away": 4
+        },
+        "eventFinalScore": {
+          "home": 24,
+          "away": 4
+        },
+        "lineupGoalTotals": {
+          "home": 24,
+          "away": 4
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 28,
+          "goalEventsWithPlayer": 28,
+          "matchedGoalEvents": 28,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 2400,
+        "eventDurationSeconds": 2400,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/509834.json"
+    },
+    {
+      "id": 510226,
+      "date": "2026-12-06",
+      "time": "10:30",
+      "home": {
+        "id": 87105,
+        "name": "SG Handball Neumünster",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 87095,
+        "name": "SG BORDESHOLM/BRÜGGE",
+        "clubId": "0mjcjfn"
+      },
+      "result": {
+        "home": 24,
+        "away": 16
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 9955,
+      "competition": "Kreisklasse wD Neumünster",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 15531,
+        "name": "wD-KK"
+      },
+      "venue": {
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "ownTeamId": "87105",
+      "ownTeam": {
+        "label": "WJD",
+        "name": "wJD",
+        "ageGroup": "youth",
+        "gender": "female",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 24,
+          "away": 16
+        },
+        "eventFinalScore": {
+          "home": 24,
+          "away": 16
+        },
+        "lineupGoalTotals": {
+          "home": 24,
+          "away": 16
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 40,
+          "goalEventsWithPlayer": 40,
+          "matchedGoalEvents": 40,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 2400,
+        "eventDurationSeconds": 2400,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/510226.json"
+    },
+    {
       "id": 553540,
       "date": "2026-12-06",
       "time": "12:00",
@@ -14699,6 +14940,561 @@
       },
       "analyticsAvailable": false,
       "analyticsPath": "match-analytics/553540.json"
+    },
+    {
+      "id": 598502,
+      "date": "2026-12-06",
+      "time": "13:00",
+      "home": {
+        "id": 81966,
+        "name": "WJA",
+        "clubId": "0crfeig"
+      },
+      "away": {
+        "id": 87271,
+        "name": "SG HANDBALL NEUMÜNSTER",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 19,
+        "away": 42
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7188,
+      "competition": "wJA-Regionsoberliga",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 13872,
+        "name": "wJA-ROL-3"
+      },
+      "venue": {
+        "name": "SPORTHALLE KOLLMAR",
+        "address": "SCHULSTRAßE 97, 25377 KOLLMAR"
+      },
+      "ownTeamId": "87271",
+      "ownTeam": {
+        "label": "WJA 1",
+        "name": "wJA 1",
+        "ageGroup": "youth",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 19,
+          "away": 42
+        },
+        "eventFinalScore": {
+          "home": 19,
+          "away": 42
+        },
+        "lineupGoalTotals": {
+          "home": 19,
+          "away": 42
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 61,
+          "goalEventsWithPlayer": 61,
+          "matchedGoalEvents": 61,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/598502.json"
+    },
+    {
+      "id": 450685,
+      "date": "2026-12-06",
+      "time": "13:30",
+      "home": {
+        "id": 87175,
+        "name": "SG HANDBALL NEUMÜNSTER",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 87170,
+        "name": "HSG SZOWW",
+        "clubId": "0x7sv8m"
+      },
+      "result": {
+        "home": 16,
+        "away": 23
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 9528,
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14073,
+        "name": "Vorrunde A"
+      },
+      "venue": {
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "ownTeamId": "87175",
+      "ownTeam": {
+        "label": "WJB 1",
+        "name": "wJB 1",
+        "ageGroup": "youth",
+        "gender": "female",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 16,
+          "away": 23
+        },
+        "eventFinalScore": {
+          "home": 16,
+          "away": 23
+        },
+        "lineupGoalTotals": {
+          "home": 16,
+          "away": 23
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 39,
+          "goalEventsWithPlayer": 39,
+          "matchedGoalEvents": 39,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/450685.json"
+    },
+    {
+      "id": 532881,
+      "date": "2026-12-06",
+      "time": "14:00",
+      "home": {
+        "id": 82507,
+        "name": "TUS HARTENHOLM",
+        "clubId": "11bbz3c"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 23,
+        "away": 15
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 9981,
+      "competition": "Kreisklasse mD Neumünster",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 15702,
+        "name": "mD-KK-Hin"
+      },
+      "venue": {
+        "name": "GERHARD LAWERENZ HALLE",
+        "address": "TIMM-SCHOTT WEG, 24628 HARTENHOLM"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 23,
+          "away": 15
+        },
+        "eventFinalScore": {
+          "home": 23,
+          "away": 15
+        },
+        "lineupGoalTotals": {
+          "home": 23,
+          "away": 15
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 38,
+          "goalEventsWithPlayer": 38,
+          "matchedGoalEvents": 38,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 2400,
+        "eventDurationSeconds": 2400,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/532881.json"
+    },
+    {
+      "id": 417900,
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": {
+        "id": 82007,
+        "name": "HSG WAGRIEN",
+        "clubId": "055eb7a"
+      },
+      "away": {
+        "id": 87274,
+        "name": "SG HANDBALL NEUMÜNSTER",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 17,
+        "away": 22
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7189,
+      "competition": "Regionsoberliga MÄNNLICH",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14694,
+        "name": "mJB-ROL-2"
+      },
+      "venue": {
+        "name": "BLAIN-HALLE OLDENBURG",
+        "address": "SCHAUENBURGER PLATZ 4, 23758 OLDENBURG"
+      },
+      "ownTeamId": "87274",
+      "ownTeam": {
+        "label": "MJB",
+        "name": "mJB",
+        "ageGroup": "youth",
+        "gender": "male",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 17,
+          "away": 22
+        },
+        "eventFinalScore": {
+          "home": 17,
+          "away": 22
+        },
+        "lineupGoalTotals": {
+          "home": 17,
+          "away": 22
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 39,
+          "goalEventsWithPlayer": 39,
+          "matchedGoalEvents": 39,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/417900.json"
+    },
+    {
+      "id": 514409,
+      "date": "2026-12-06",
+      "time": "15:15",
+      "home": {
+        "id": 94480,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 81850,
+        "name": "HSG KREMPERHEIDE/MÜNSTERDORF II",
+        "clubId": "16gum8r"
+      },
+      "result": {
+        "home": 35,
+        "away": 17
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7948,
+      "competition": "Kreisoberliga Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12967,
+        "name": "Kreisoberliga Frauen West"
+      },
+      "venue": {
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "ownTeamId": "94480",
+      "ownTeam": {
+        "label": "FRAUEN 2",
+        "name": "2. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 35,
+          "away": 17
+        },
+        "eventFinalScore": {
+          "home": 35,
+          "away": 17
+        },
+        "lineupGoalTotals": {
+          "home": 35,
+          "away": 17
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 52,
+          "goalEventsWithPlayer": 52,
+          "matchedGoalEvents": 52,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/514409.json"
+    },
+    {
+      "id": 561288,
+      "date": "2026-12-06",
+      "time": "16:00",
+      "home": {
+        "id": 94484,
+        "name": "SG Handball Neumünster III",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 81690,
+        "name": "HSG STÖRTAL HUMMELN II",
+        "clubId": "1qw4nbk"
+      },
+      "result": {
+        "home": 36,
+        "away": 35
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7946,
+      "competition": "Kreisliga Männer",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12973,
+        "name": "Kreisliga Männer - Staffel E"
+      },
+      "venue": {
+        "name": "IGS-HALLE",
+        "address": "PLöNER STRAßE 121, 24536 NEUMüNSTER"
+      },
+      "ownTeamId": "94484",
+      "ownTeam": {
+        "label": "HERREN 3",
+        "name": "3. Herren",
+        "ageGroup": "senior",
+        "gender": "male",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 36,
+          "away": 35
+        },
+        "eventFinalScore": {
+          "home": 36,
+          "away": 35
+        },
+        "lineupGoalTotals": {
+          "home": 36,
+          "away": 35
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 71,
+          "goalEventsWithPlayer": 71,
+          "matchedGoalEvents": 71,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/561288.json"
+    },
+    {
+      "id": 504598,
+      "date": "2026-12-06",
+      "time": "17:00",
+      "home": {
+        "id": 86805,
+        "name": "SG Handball Neumünster",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 81684,
+        "name": "HSG KREMPERHEIDE/MÜNSTERDORF II",
+        "clubId": "16gum8r"
+      },
+      "result": {
+        "home": 30,
+        "away": 16
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7945,
+      "competition": "Kreisoberliga Männer",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12963,
+        "name": "Kreisoberliga Männer West"
+      },
+      "venue": {
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "ownTeamId": "86805",
+      "ownTeam": {
+        "label": "HERREN 1",
+        "name": "1. Herren",
+        "ageGroup": "senior",
+        "gender": "male",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 30,
+          "away": 16
+        },
+        "eventFinalScore": {
+          "home": 30,
+          "away": 16
+        },
+        "lineupGoalTotals": {
+          "home": 30,
+          "away": 16
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 46,
+          "goalEventsWithPlayer": 46,
+          "matchedGoalEvents": 46,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/504598.json"
     },
     {
       "id": 518624,
