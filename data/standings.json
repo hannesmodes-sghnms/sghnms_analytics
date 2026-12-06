@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:59:04.747Z",
+  "generatedAt": "2026-12-06T03:42:29.542Z",
   "teams": [
     {
       "teamId": "86801",
@@ -1046,6 +1046,14 @@
               "played": 10,
               "points": 13,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 3,
+              "played": 10,
+              "points": 13,
+              "teamCount": 12
             }
           ]
         }
@@ -1205,6 +1213,19 @@
               "qualifies": true
             },
             {
+              "round": 10,
+              "position": 1,
+              "played": 9,
+              "won": 7,
+              "drawn": 0,
+              "lost": 2,
+              "goalsFor": 264,
+              "goalsAgainst": 226,
+              "goalDifference": 38,
+              "points": 14,
+              "qualifies": true
+            },
+            {
               "round": 11,
               "position": 1,
               "played": 9,
@@ -1269,53 +1290,6 @@
             {
               "position": 2,
               "team": {
-                "id": 81720,
-                "name": "HSG KALKBERG 06",
-                "club": {
-                  "id": "03erpv1",
-                  "name": "HSG Kalkberg 06",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5640/square_71696276666771646578.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 9,
-              "won": 6,
-              "drawn": 1,
-              "lost": 2,
-              "goalsFor": 261,
-              "goalsAgainst": 224,
-              "goalDifference": 37,
-              "points": 13,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 504566,
-                  "result": "D"
-                },
-                {
-                  "matchId": 504573,
-                  "result": "W"
-                },
-                {
-                  "matchId": 504579,
-                  "result": "W"
-                },
-                {
-                  "matchId": 504585,
-                  "result": "W"
-                },
-                {
-                  "matchId": 504591,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 3,
-              "team": {
                 "id": 81719,
                 "name": "TSV Ellerau",
                 "club": {
@@ -1328,20 +1302,16 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
-              "won": 5,
+              "played": 9,
+              "won": 6,
               "drawn": 1,
               "lost": 2,
-              "goalsFor": 247,
-              "goalsAgainst": 221,
-              "goalDifference": 26,
-              "points": 11,
+              "goalsFor": 285,
+              "goalsAgainst": 244,
+              "goalDifference": 41,
+              "points": 13,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 504563,
-                  "result": "W"
-                },
                 {
                   "matchId": 504569,
                   "result": "D"
@@ -1357,11 +1327,109 @@
                 {
                   "matchId": 504590,
                   "result": "W"
+                },
+                {
+                  "matchId": 504597,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 3,
+              "team": {
+                "id": 81720,
+                "name": "HSG KALKBERG 06",
+                "club": {
+                  "id": "03erpv1",
+                  "name": "HSG Kalkberg 06",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5640/square_71696276666771646578.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 10,
+              "won": 6,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 284,
+              "goalsAgainst": 262,
+              "goalDifference": 22,
+              "points": 13,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 504573,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504579,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504585,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504591,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504597,
+                  "result": "L"
                 }
               ]
             },
             {
               "position": 4,
+              "team": {
+                "id": 81682,
+                "name": "SG Kollmar/Neuendorf",
+                "club": {
+                  "id": "0txboff",
+                  "name": "SG Kollmar/Neuendorf",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5797/square_6163346f776965627771.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 11,
+              "won": 6,
+              "drawn": 0,
+              "lost": 5,
+              "goalsFor": 354,
+              "goalsAgainst": 347,
+              "goalDifference": 7,
+              "points": 12,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 504581,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504587,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504593,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504594,
+                  "result": "W"
+                },
+                {
+                  "matchId": 504601,
+                  "result": "L"
+                }
+              ]
+            },
+            {
+              "position": 5,
               "team": {
                 "id": 81684,
                 "name": "HSG KREMPERHEIDE/MÜNSTERDORF II",
@@ -1408,7 +1476,7 @@
               ]
             },
             {
-              "position": 5,
+              "position": 6,
               "team": {
                 "id": 81683,
                 "name": "MTV HERZHORN II",
@@ -1451,53 +1519,6 @@
                 {
                   "matchId": 504601,
                   "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 6,
-              "team": {
-                "id": 81682,
-                "name": "SG Kollmar/Neuendorf",
-                "club": {
-                  "id": "0txboff",
-                  "name": "SG Kollmar/Neuendorf",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5797/square_6163346f776965627771.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 10,
-              "won": 5,
-              "drawn": 0,
-              "lost": 5,
-              "goalsFor": 318,
-              "goalsAgainst": 320,
-              "goalDifference": -2,
-              "points": 10,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 504574,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504581,
-                  "result": "W"
-                },
-                {
-                  "matchId": 504587,
-                  "result": "W"
-                },
-                {
-                  "matchId": 504593,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504601,
-                  "result": "L"
                 }
               ]
             },
@@ -1563,20 +1584,16 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
-              "won": 3,
+              "played": 9,
+              "won": 4,
               "drawn": 1,
               "lost": 4,
-              "goalsFor": 224,
-              "goalsAgainst": 236,
-              "goalDifference": -12,
-              "points": 7,
+              "goalsFor": 253,
+              "goalsAgainst": 257,
+              "goalDifference": -4,
+              "points": 9,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 504566,
-                  "result": "D"
-                },
                 {
                   "matchId": 504572,
                   "result": "L"
@@ -1592,58 +1609,15 @@
                 {
                   "matchId": 504590,
                   "result": "L"
+                },
+                {
+                  "matchId": 504596,
+                  "result": "W"
                 }
               ]
             },
             {
               "position": 9,
-              "team": {
-                "id": 81692,
-                "name": "SG DITHMARSCHEN SÜD",
-                "club": {
-                  "id": "0v7ucet",
-                  "name": "SG Dithmarschen Süd",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5835/square_39393635376637373034393930633837.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 9,
-              "won": 3,
-              "drawn": 0,
-              "lost": 6,
-              "goalsFor": 243,
-              "goalsAgainst": 267,
-              "goalDifference": -24,
-              "points": 6,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 504564,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504571,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504578,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504585,
-                  "result": "L"
-                },
-                {
-                  "matchId": 504592,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 10,
               "team": {
                 "id": 81694,
                 "name": "TuRa Meldorf",
@@ -1657,20 +1631,16 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
-              "won": 2,
+              "played": 9,
+              "won": 3,
               "drawn": 1,
               "lost": 5,
-              "goalsFor": 239,
-              "goalsAgainst": 258,
-              "goalDifference": -19,
-              "points": 5,
+              "goalsFor": 270,
+              "goalsAgainst": 285,
+              "goalDifference": -15,
+              "points": 7,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 504567,
-                  "result": "W"
-                },
                 {
                   "matchId": 504573,
                   "result": "L"
@@ -1686,6 +1656,57 @@
                 {
                   "matchId": 504593,
                   "result": "W"
+                },
+                {
+                  "matchId": 504599,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 10,
+              "team": {
+                "id": 81692,
+                "name": "SG DITHMARSCHEN SÜD",
+                "club": {
+                  "id": "0v7ucet",
+                  "name": "SG Dithmarschen Süd",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5835/square_39393635376637373034393930633837.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 10,
+              "won": 3,
+              "drawn": 0,
+              "lost": 7,
+              "goalsFor": 270,
+              "goalsAgainst": 298,
+              "goalDifference": -28,
+              "points": 6,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 504571,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504578,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504585,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504592,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504599,
+                  "result": "L"
                 }
               ]
             },
@@ -1704,20 +1725,16 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 2,
               "drawn": 0,
-              "lost": 6,
-              "goalsFor": 206,
-              "goalsAgainst": 214,
-              "goalDifference": -8,
+              "lost": 7,
+              "goalsFor": 233,
+              "goalsAgainst": 250,
+              "goalDifference": -17,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 504558,
-                  "result": "L"
-                },
                 {
                   "matchId": 504564,
                   "result": "W"
@@ -1733,6 +1750,10 @@
                 {
                   "matchId": 504582,
                   "result": "W"
+                },
+                {
+                  "matchId": 504594,
+                  "result": "L"
                 }
               ]
             },
@@ -1751,20 +1772,16 @@
                   "name": "Male"
                 }
               },
-              "played": 9,
+              "played": 10,
               "won": 0,
               "drawn": 0,
-              "lost": 9,
-              "goalsFor": 202,
-              "goalsAgainst": 284,
-              "goalDifference": -82,
+              "lost": 10,
+              "goalsFor": 223,
+              "goalsAgainst": 313,
+              "goalDifference": -90,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 504567,
-                  "result": "L"
-                },
                 {
                   "matchId": 504575,
                   "result": "L"
@@ -1779,6 +1796,10 @@
                 },
                 {
                   "matchId": 504589,
+                  "result": "L"
+                },
+                {
+                  "matchId": 504596,
                   "result": "L"
                 }
               ]
@@ -2100,6 +2121,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 1,
+              "played": 9,
+              "points": 14,
+              "teamCount": 12
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 1,
               "played": 9,
               "points": 14,
@@ -2814,6 +2843,14 @@
               "played": 7,
               "points": 12,
               "teamCount": 5
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 2,
+              "played": 7,
+              "points": 12,
+              "teamCount": 5
             }
           ]
         },
@@ -3127,6 +3164,19 @@
               "qualifies": true
             },
             {
+              "round": 9,
+              "position": 8,
+              "played": 7,
+              "won": 2,
+              "drawn": 0,
+              "lost": 4,
+              "goalsFor": 95,
+              "goalsAgainst": 149,
+              "goalDifference": -54,
+              "points": 4,
+              "qualifies": true
+            },
+            {
               "round": 11,
               "position": 8,
               "played": 8,
@@ -3203,7 +3253,7 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 6,
               "drawn": 0,
               "lost": 2,
@@ -3213,10 +3263,6 @@
               "points": 12,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 532856,
-                  "result": "W"
-                },
                 {
                   "matchId": 532862,
                   "result": "W"
@@ -3228,6 +3274,10 @@
                 {
                   "matchId": 532878,
                   "result": "W"
+                },
+                {
+                  "matchId": 532883,
+                  "result": "L"
                 },
                 {
                   "matchId": 532892,
@@ -3532,20 +3582,16 @@
                   "name": "Mixed"
                 }
               },
-              "played": 9,
-              "won": 0,
+              "played": 10,
+              "won": 1,
               "drawn": 1,
               "lost": 7,
-              "goalsFor": 88,
-              "goalsAgainst": 176,
-              "goalDifference": -88,
-              "points": 1,
+              "goalsFor": 107,
+              "goalsAgainst": 191,
+              "goalDifference": -84,
+              "points": 3,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 532860,
-                  "result": "L"
-                },
                 {
                   "matchId": 532866,
                   "result": "L"
@@ -3557,6 +3603,10 @@
                 {
                   "matchId": 532878,
                   "result": "L"
+                },
+                {
+                  "matchId": 532884,
+                  "result": "W"
                 },
                 {
                   "matchId": 532894,
@@ -3579,20 +3629,16 @@
                   "name": "Mixed"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 0,
               "drawn": 0,
-              "lost": 8,
-              "goalsFor": 99,
-              "goalsAgainst": 202,
-              "goalDifference": -103,
+              "lost": 9,
+              "goalsFor": 114,
+              "goalsAgainst": 221,
+              "goalDifference": -107,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 532855,
-                  "result": "L"
-                },
                 {
                   "matchId": 532861,
                   "result": "L"
@@ -3603,6 +3649,10 @@
                 },
                 {
                   "matchId": 532873,
+                  "result": "L"
+                },
+                {
+                  "matchId": 532884,
                   "result": "L"
                 },
                 {
@@ -3626,7 +3676,7 @@
                   "name": "Mixed"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 0,
               "drawn": 0,
               "lost": 0,
@@ -3637,10 +3687,6 @@
               "qualifies": false,
               "form": [
                 {
-                  "matchId": 532863,
-                  "result": "W"
-                },
-                {
                   "matchId": 532865,
                   "result": "W"
                 },
@@ -3650,6 +3696,10 @@
                 },
                 {
                   "matchId": 532877,
+                  "result": "W"
+                },
+                {
+                  "matchId": 532883,
                   "result": "W"
                 },
                 {
@@ -3971,6 +4021,14 @@
               "played": 8,
               "points": 4,
               "teamCount": 11
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 8,
+              "played": 8,
+              "points": 4,
+              "teamCount": 11
             }
           ]
         }
@@ -3998,10 +4056,10 @@
           "statsRelevant": true,
           "firstDate": "2026-09-05",
           "lastDate": "2027-01-09",
-          "currentRound": 8,
+          "currentRound": 9,
           "teamCount": 11,
           "current": {
-            "round": 8,
+            "round": 9,
             "position": 1,
             "played": 6,
             "won": 6,
@@ -4107,6 +4165,19 @@
             },
             {
               "round": 8,
+              "position": 1,
+              "played": 6,
+              "won": 6,
+              "drawn": 0,
+              "lost": 0,
+              "goalsFor": 169,
+              "goalsAgainst": 73,
+              "goalDifference": 96,
+              "points": 12,
+              "qualifies": true
+            },
+            {
+              "round": 9,
               "position": 1,
               "played": 6,
               "won": 6,
@@ -4264,6 +4335,53 @@
             {
               "position": 4,
               "team": {
+                "id": 87087,
+                "name": "Bramstedter TS II",
+                "club": {
+                  "id": "030n5ma",
+                  "name": "Bramstedter TS",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5575/square_39747868336261687670.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 7,
+              "won": 4,
+              "drawn": 1,
+              "lost": 2,
+              "goalsFor": 135,
+              "goalsAgainst": 141,
+              "goalDifference": -6,
+              "points": 9,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 510195,
+                  "result": "W"
+                },
+                {
+                  "matchId": 510208,
+                  "result": "W"
+                },
+                {
+                  "matchId": 510213,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510220,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510221,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 5,
+              "team": {
                 "id": 82482,
                 "name": "TSV Ellerau II",
                 "club": {
@@ -4309,101 +4427,7 @@
               ]
             },
             {
-              "position": 5,
-              "team": {
-                "id": 87087,
-                "name": "Bramstedter TS II",
-                "club": {
-                  "id": "030n5ma",
-                  "name": "Bramstedter TS",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5575/square_39747868336261687670.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 6,
-              "won": 3,
-              "drawn": 1,
-              "lost": 2,
-              "goalsFor": 115,
-              "goalsAgainst": 127,
-              "goalDifference": -12,
-              "points": 7,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 510189,
-                  "result": "D"
-                },
-                {
-                  "matchId": 510195,
-                  "result": "W"
-                },
-                {
-                  "matchId": 510208,
-                  "result": "W"
-                },
-                {
-                  "matchId": 510213,
-                  "result": "L"
-                },
-                {
-                  "matchId": 510220,
-                  "result": "L"
-                }
-              ]
-            },
-            {
               "position": 6,
-              "team": {
-                "id": 82485,
-                "name": "SV Henstedt-Ulzburg III",
-                "club": {
-                  "id": "1j3w2i1",
-                  "name": "SV Henstedt-Ulzburg",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5505/square_796877366a6c37746665.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 6,
-              "won": 2,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 100,
-              "goalsAgainst": 113,
-              "goalDifference": -13,
-              "points": 5,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 510189,
-                  "result": "D"
-                },
-                {
-                  "matchId": 510194,
-                  "result": "L"
-                },
-                {
-                  "matchId": 510204,
-                  "result": "W"
-                },
-                {
-                  "matchId": 510211,
-                  "result": "L"
-                },
-                {
-                  "matchId": 510218,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 7,
               "team": {
                 "id": 82483,
                 "name": "SV SÜLFELD",
@@ -4450,7 +4474,7 @@
               ]
             },
             {
-              "position": 8,
+              "position": 7,
               "team": {
                 "id": 82479,
                 "name": "HSG OHLAU II",
@@ -4493,6 +4517,53 @@
                 {
                   "matchId": 510210,
                   "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 8,
+              "team": {
+                "id": 82485,
+                "name": "SV Henstedt-Ulzburg III",
+                "club": {
+                  "id": "1j3w2i1",
+                  "name": "SV Henstedt-Ulzburg",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5505/square_796877366a6c37746665.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 6,
+              "won": 2,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 100,
+              "goalsAgainst": 113,
+              "goalDifference": -13,
+              "points": 5,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 510189,
+                  "result": "D"
+                },
+                {
+                  "matchId": 510194,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510204,
+                  "result": "W"
+                },
+                {
+                  "matchId": 510211,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510218,
+                  "result": "L"
                 }
               ]
             },
@@ -4562,16 +4633,12 @@
               "won": 0,
               "drawn": 0,
               "lost": 6,
-              "goalsFor": 58,
+              "goalsFor": 63,
               "goalsAgainst": 138,
-              "goalDifference": -80,
+              "goalDifference": -75,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 510173,
-                  "result": "L"
-                },
                 {
                   "matchId": 510179,
                   "result": "L"
@@ -4586,6 +4653,10 @@
                 },
                 {
                   "matchId": 510203,
+                  "result": "L"
+                },
+                {
+                  "matchId": 510221,
                   "result": "L"
                 }
               ]
@@ -4954,6 +5025,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 1,
+              "played": 6,
+              "points": 12,
+              "teamCount": 11
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 1,
               "played": 6,
               "points": 12,
@@ -5507,8 +5586,8 @@
                   "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5537/square_6c7577736b757877346d.jpg"
                 },
                 "gender": {
-                  "id": "M",
-                  "name": "Male"
+                  "id": "X",
+                  "name": "Mixed"
                 }
               },
               "played": 8,
@@ -5852,6 +5931,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 1,
+              "played": 8,
+              "points": 16,
+              "teamCount": 9
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 1,
               "played": 8,
               "points": 16,
@@ -6230,53 +6317,6 @@
             {
               "position": 6,
               "team": {
-                "id": 94506,
-                "name": "SV Weede v. 1949 e.V.",
-                "club": {
-                  "id": "1kccyht",
-                  "name": "SV Weede v. 1949 e.V.",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5591/square_36737361303563673379.jpg"
-                },
-                "gender": {
-                  "id": "X",
-                  "name": "Mixed"
-                }
-              },
-              "played": 6,
-              "won": 2,
-              "drawn": 0,
-              "lost": 4,
-              "goalsFor": 58,
-              "goalsAgainst": 101,
-              "goalDifference": -43,
-              "points": 4,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 518572,
-                  "result": "L"
-                },
-                {
-                  "matchId": 518577,
-                  "result": "L"
-                },
-                {
-                  "matchId": 518585,
-                  "result": "L"
-                },
-                {
-                  "matchId": 518586,
-                  "result": "W"
-                },
-                {
-                  "matchId": 518591,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 7,
-              "team": {
                 "id": 94064,
                 "name": "TV TRAPPENKAMP",
                 "club": {
@@ -6322,6 +6362,53 @@
               ]
             },
             {
+              "position": 7,
+              "team": {
+                "id": 94506,
+                "name": "SV Weede v. 1949 e.V.",
+                "club": {
+                  "id": "1kccyht",
+                  "name": "SV Weede v. 1949 e.V.",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5591/square_36737361303563673379.jpg"
+                },
+                "gender": {
+                  "id": "X",
+                  "name": "Mixed"
+                }
+              },
+              "played": 7,
+              "won": 2,
+              "drawn": 0,
+              "lost": 5,
+              "goalsFor": 72,
+              "goalsAgainst": 120,
+              "goalDifference": -48,
+              "points": 4,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 518577,
+                  "result": "L"
+                },
+                {
+                  "matchId": 518581,
+                  "result": "L"
+                },
+                {
+                  "matchId": 518585,
+                  "result": "L"
+                },
+                {
+                  "matchId": 518586,
+                  "result": "W"
+                },
+                {
+                  "matchId": 518591,
+                  "result": "L"
+                }
+              ]
+            },
+            {
               "position": 8,
               "team": {
                 "id": 94065,
@@ -6336,23 +6423,23 @@
                   "name": "Mixed"
                 }
               },
-              "played": 6,
-              "won": 0,
+              "played": 7,
+              "won": 1,
               "drawn": 0,
               "lost": 6,
-              "goalsFor": 27,
-              "goalsAgainst": 150,
-              "goalDifference": -123,
-              "points": 0,
+              "goalsFor": 46,
+              "goalsAgainst": 164,
+              "goalDifference": -118,
+              "points": 2,
               "qualifies": true,
               "form": [
                 {
-                  "matchId": 518573,
+                  "matchId": 518576,
                   "result": "L"
                 },
                 {
-                  "matchId": 518576,
-                  "result": "L"
+                  "matchId": 518581,
+                  "result": "W"
                 },
                 {
                   "matchId": 518582,
@@ -6677,6 +6764,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 3,
+              "played": 7,
+              "points": 10,
+              "teamCount": 8
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 3,
               "played": 7,
               "points": 10,
@@ -7626,6 +7721,14 @@
               "played": 7,
               "points": 14,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 1,
+              "played": 7,
+              "points": 14,
+              "teamCount": 10
             }
           ]
         }
@@ -7944,20 +8047,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
-              "won": 3,
+              "played": 8,
+              "won": 4,
               "drawn": 0,
               "lost": 3,
-              "goalsFor": 88,
-              "goalsAgainst": 76,
-              "goalDifference": 12,
-              "points": 6,
+              "goalsFor": 109,
+              "goalsAgainst": 81,
+              "goalDifference": 28,
+              "points": 8,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 509809,
-                  "result": "L"
-                },
                 {
                   "matchId": 509814,
                   "result": "W"
@@ -7973,6 +8072,10 @@
                 {
                   "matchId": 509832,
                   "result": "L"
+                },
+                {
+                  "matchId": 509835,
+                  "result": "W"
                 }
               ]
             },
@@ -8038,20 +8141,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
+              "played": 8,
               "won": 2,
               "drawn": 0,
-              "lost": 4,
-              "goalsFor": 54,
-              "goalsAgainst": 89,
-              "goalDifference": -35,
+              "lost": 5,
+              "goalsFor": 59,
+              "goalsAgainst": 110,
+              "goalDifference": -51,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 509816,
-                  "result": "W"
-                },
                 {
                   "matchId": 509820,
                   "result": "W"
@@ -8066,6 +8165,10 @@
                 },
                 {
                   "matchId": 509831,
+                  "result": "L"
+                },
+                {
+                  "matchId": 509835,
                   "result": "L"
                 }
               ]
@@ -8520,6 +8623,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 8,
+              "played": 7,
+              "points": 0,
+              "teamCount": 9
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 8,
               "played": 7,
               "points": 0,
@@ -9287,6 +9398,14 @@
               "played": 9,
               "points": 2,
               "teamCount": 6
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 6,
+              "played": 9,
+              "points": 2,
+              "teamCount": 6
             }
           ]
         }
@@ -10050,6 +10169,14 @@
               "played": 9,
               "points": 6,
               "teamCount": 6
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 6,
+              "played": 9,
+              "points": 6,
+              "teamCount": 6
             }
           ]
         }
@@ -10222,6 +10349,19 @@
               "qualifies": true
             },
             {
+              "round": 11,
+              "position": 2,
+              "played": 8,
+              "won": 8,
+              "drawn": 0,
+              "lost": 0,
+              "goalsFor": 300,
+              "goalsAgainst": 148,
+              "goalDifference": 152,
+              "points": 16,
+              "qualifies": true
+            },
+            {
               "round": 19,
               "position": 2,
               "played": 8,
@@ -10380,6 +10520,53 @@
             {
               "position": 4,
               "team": {
+                "id": 82082,
+                "name": "HSG HERZHORN/KOLLMAR/NEUENDORF",
+                "club": {
+                  "id": "0crfeig",
+                  "name": "HSG Herzhorn/Kollmar/Neuendorf",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6033/square_646567626b7036686d73.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 9,
+              "won": 5,
+              "drawn": 0,
+              "lost": 4,
+              "goalsFor": 258,
+              "goalsAgainst": 222,
+              "goalDifference": 36,
+              "points": 10,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 411586,
+                  "result": "L"
+                },
+                {
+                  "matchId": 411596,
+                  "result": "L"
+                },
+                {
+                  "matchId": 411599,
+                  "result": "W"
+                },
+                {
+                  "matchId": 411607,
+                  "result": "W"
+                },
+                {
+                  "matchId": 411654,
+                  "result": "L"
+                }
+              ]
+            },
+            {
+              "position": 5,
+              "team": {
                 "id": 87263,
                 "name": "HSG KREMPERHEIDE/MÜNSTERDORF",
                 "club": {
@@ -10425,7 +10612,7 @@
               ]
             },
             {
-              "position": 5,
+              "position": 6,
               "team": {
                 "id": 82073,
                 "name": "Suchsdorfer SV",
@@ -10468,53 +10655,6 @@
                 {
                   "matchId": 411654,
                   "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 6,
-              "team": {
-                "id": 82082,
-                "name": "HSG HERZHORN/KOLLMAR/NEUENDORF",
-                "club": {
-                  "id": "0crfeig",
-                  "name": "HSG Herzhorn/Kollmar/Neuendorf",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6033/square_646567626b7036686d73.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 8,
-              "won": 4,
-              "drawn": 0,
-              "lost": 4,
-              "goalsFor": 228,
-              "goalsAgainst": 198,
-              "goalDifference": 30,
-              "points": 8,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 411575,
-                  "result": "L"
-                },
-                {
-                  "matchId": 411586,
-                  "result": "L"
-                },
-                {
-                  "matchId": 411596,
-                  "result": "L"
-                },
-                {
-                  "matchId": 411599,
-                  "result": "W"
-                },
-                {
-                  "matchId": 411654,
-                  "result": "L"
                 }
               ]
             },
@@ -10674,20 +10814,16 @@
                   "name": "Female"
                 }
               },
-              "played": 9,
+              "played": 10,
               "won": 1,
               "drawn": 0,
-              "lost": 8,
-              "goalsFor": 197,
-              "goalsAgainst": 260,
-              "goalDifference": -63,
+              "lost": 9,
+              "goalsFor": 221,
+              "goalsAgainst": 290,
+              "goalDifference": -69,
               "points": 2,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 411567,
-                  "result": "L"
-                },
                 {
                   "matchId": 411578,
                   "result": "W"
@@ -10702,6 +10838,10 @@
                 },
                 {
                   "matchId": 411601,
+                  "result": "L"
+                },
+                {
+                  "matchId": 411607,
                   "result": "L"
                 }
               ]
@@ -11062,6 +11202,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 2,
+              "played": 8,
+              "points": 16,
+              "teamCount": 11
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 2,
               "played": 8,
               "points": 16,
@@ -11872,6 +12020,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 2,
+              "played": 8,
+              "points": 12,
+              "teamCount": 7
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 2,
               "played": 8,
               "points": 12,
@@ -12708,6 +12864,14 @@
               "played": 6,
               "points": 3,
               "teamCount": 8
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 6,
+              "played": 6,
+              "points": 3,
+              "teamCount": 8
             }
           ]
         }
@@ -12733,10 +12897,10 @@
           "statsRelevant": true,
           "firstDate": "2026-08-30",
           "lastDate": "2027-04-24",
-          "currentRound": 10,
+          "currentRound": 11,
           "teamCount": 12,
           "current": {
-            "round": 10,
+            "round": 11,
             "position": 6,
             "played": 10,
             "won": 5,
@@ -12878,6 +13042,19 @@
               "goalDifference": 22,
               "points": 10,
               "qualifies": true
+            },
+            {
+              "round": 11,
+              "position": 6,
+              "played": 10,
+              "won": 5,
+              "drawn": 0,
+              "lost": 5,
+              "goalsFor": 289,
+              "goalsAgainst": 267,
+              "goalDifference": 22,
+              "points": 10,
+              "qualifies": true
             }
           ],
           "table": [
@@ -12896,20 +13073,16 @@
                   "name": "Male"
                 }
               },
-              "played": 9,
-              "won": 8,
+              "played": 10,
+              "won": 9,
               "drawn": 0,
               "lost": 1,
-              "goalsFor": 291,
-              "goalsAgainst": 226,
-              "goalDifference": 65,
-              "points": 16,
+              "goalsFor": 319,
+              "goalsAgainst": 252,
+              "goalDifference": 67,
+              "points": 18,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 417868,
-                  "result": "W"
-                },
                 {
                   "matchId": 417870,
                   "result": "W"
@@ -12925,6 +13098,10 @@
                 {
                   "matchId": 417891,
                   "result": "L"
+                },
+                {
+                  "matchId": 417905,
+                  "result": "W"
                 }
               ]
             },
@@ -13272,20 +13449,16 @@
                   "name": "Male"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 4,
               "drawn": 0,
-              "lost": 4,
-              "goalsFor": 249,
-              "goalsAgainst": 214,
-              "goalDifference": 35,
+              "lost": 5,
+              "goalsFor": 275,
+              "goalsAgainst": 242,
+              "goalDifference": 33,
               "points": 8,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 417871,
-                  "result": "W"
-                },
                 {
                   "matchId": 417878,
                   "result": "L"
@@ -13301,6 +13474,10 @@
                 {
                   "matchId": 417899,
                   "result": "W"
+                },
+                {
+                  "matchId": 417905,
+                  "result": "L"
                 }
               ]
             },
@@ -13758,6 +13935,14 @@
               "played": 10,
               "points": 10,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 6,
+              "played": 10,
+              "points": 10,
+              "teamCount": 12
             }
           ]
         }
@@ -13783,19 +13968,19 @@
           "statsRelevant": true,
           "firstDate": "2026-09-05",
           "lastDate": "2027-04-24",
-          "currentRound": 12,
+          "currentRound": 9,
           "teamCount": 9,
           "current": {
-            "round": 12,
+            "round": 9,
             "position": 1,
-            "played": 6,
+            "played": 7,
             "won": 5,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 1,
-            "goalsFor": 157,
-            "goalsAgainst": 122,
+            "goalsFor": 180,
+            "goalsAgainst": 145,
             "goalDifference": 35,
-            "points": 10,
+            "points": 11,
             "qualifies": true
           },
           "history": [
@@ -13915,19 +14100,6 @@
               "goalDifference": 35,
               "points": 11,
               "qualifies": true
-            },
-            {
-              "round": 12,
-              "position": 1,
-              "played": 6,
-              "won": 5,
-              "drawn": 0,
-              "lost": 1,
-              "goalsFor": 157,
-              "goalsAgainst": 122,
-              "goalDifference": 35,
-              "points": 10,
-              "qualifies": true
             }
           ],
           "table": [
@@ -13946,20 +14118,16 @@
                   "name": "Female"
                 }
               },
-              "played": 6,
+              "played": 7,
               "won": 5,
-              "drawn": 0,
+              "drawn": 1,
               "lost": 1,
-              "goalsFor": 157,
-              "goalsAgainst": 122,
+              "goalsFor": 180,
+              "goalsAgainst": 145,
               "goalDifference": 35,
-              "points": 10,
+              "points": 11,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 419759,
-                  "result": "L"
-                },
                 {
                   "matchId": 419764,
                   "result": "W"
@@ -13973,6 +14141,10 @@
                   "result": "W"
                 },
                 {
+                  "matchId": 419782,
+                  "result": "D"
+                },
+                {
                   "matchId": 419786,
                   "result": "W"
                 }
@@ -13980,6 +14152,53 @@
             },
             {
               "position": 2,
+              "team": {
+                "id": 82014,
+                "name": "HSG Schleswig",
+                "club": {
+                  "id": "0wox617",
+                  "name": "HSG Schleswig",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5685/square_64636430323264326265373538343530.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 8,
+              "won": 4,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 190,
+              "goalsAgainst": 164,
+              "goalDifference": 26,
+              "points": 9,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 419766,
+                  "result": "L"
+                },
+                {
+                  "matchId": 419770,
+                  "result": "W"
+                },
+                {
+                  "matchId": 419774,
+                  "result": "W"
+                },
+                {
+                  "matchId": 419778,
+                  "result": "L"
+                },
+                {
+                  "matchId": 419782,
+                  "result": "D"
+                }
+              ]
+            },
+            {
+              "position": 3,
               "team": {
                 "id": 82030,
                 "name": "Raisdorf B-JUGEND WEIBLICH",
@@ -14026,7 +14245,7 @@
               ]
             },
             {
-              "position": 3,
+              "position": 4,
               "team": {
                 "id": 82027,
                 "name": "HSG WABO 2011",
@@ -14069,53 +14288,6 @@
                 {
                   "matchId": 419781,
                   "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 4,
-              "team": {
-                "id": 82014,
-                "name": "HSG Schleswig",
-                "club": {
-                  "id": "0wox617",
-                  "name": "HSG Schleswig",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5685/square_64636430323264326265373538343530.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 7,
-              "won": 4,
-              "drawn": 0,
-              "lost": 3,
-              "goalsFor": 167,
-              "goalsAgainst": 141,
-              "goalDifference": 26,
-              "points": 8,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 419762,
-                  "result": "W"
-                },
-                {
-                  "matchId": 419766,
-                  "result": "L"
-                },
-                {
-                  "matchId": 419770,
-                  "result": "W"
-                },
-                {
-                  "matchId": 419774,
-                  "result": "W"
-                },
-                {
-                  "matchId": 419778,
-                  "result": "L"
                 }
               ]
             },
@@ -14662,6 +14834,14 @@
               "position": 1,
               "played": 6,
               "points": 10,
+              "teamCount": 9
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 1,
+              "played": 7,
+              "points": 11,
               "teamCount": 9
             }
           ]
@@ -15632,6 +15812,14 @@
               "played": 8,
               "points": 5,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 3,
+              "played": 8,
+              "points": 5,
+              "teamCount": 10
             }
           ]
         }
@@ -16562,6 +16750,14 @@
               "played": 7,
               "points": 0,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 8,
+              "played": 7,
+              "points": 0,
+              "teamCount": 10
             }
           ]
         }
@@ -16587,10 +16783,10 @@
           "statsRelevant": true,
           "firstDate": "2026-09-08",
           "lastDate": "2027-05-02",
-          "currentRound": 9,
+          "currentRound": 10,
           "teamCount": 12,
           "current": {
-            "round": 9,
+            "round": 10,
             "position": 8,
             "played": 7,
             "won": 2,
@@ -16709,6 +16905,19 @@
             },
             {
               "round": 9,
+              "position": 8,
+              "played": 7,
+              "won": 2,
+              "drawn": 0,
+              "lost": 5,
+              "goalsFor": 167,
+              "goalsAgainst": 192,
+              "goalDifference": -25,
+              "points": 4,
+              "qualifies": true
+            },
+            {
+              "round": 10,
               "position": 8,
               "played": 7,
               "won": 2,
@@ -16960,6 +17169,53 @@
             {
               "position": 6,
               "team": {
+                "id": 81860,
+                "name": "TURA MELDORF",
+                "club": {
+                  "id": "1gz2zvt",
+                  "name": "TuRa Meldorf",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5587/square_6c366633696d34633937.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 8,
+              "won": 4,
+              "drawn": 0,
+              "lost": 4,
+              "goalsFor": 249,
+              "goalsAgainst": 230,
+              "goalDifference": 19,
+              "points": 8,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 514378,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514384,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514391,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514397,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514410,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 7,
+              "team": {
                 "id": 81853,
                 "name": "HSG Herzhorn/Kollmar/Neuendorf II",
                 "club": {
@@ -17000,53 +17256,6 @@
                 },
                 {
                   "matchId": 514398,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 7,
-              "team": {
-                "id": 81860,
-                "name": "TURA MELDORF",
-                "club": {
-                  "id": "1gz2zvt",
-                  "name": "TuRa Meldorf",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5587/square_6c366633696d34633937.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 7,
-              "won": 3,
-              "drawn": 0,
-              "lost": 4,
-              "goalsFor": 216,
-              "goalsAgainst": 217,
-              "goalDifference": -1,
-              "points": 6,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 514371,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514378,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514384,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514391,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514397,
                   "result": "L"
                 }
               ]
@@ -17113,20 +17322,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
+              "played": 8,
               "won": 2,
               "drawn": 0,
-              "lost": 5,
-              "goalsFor": 150,
-              "goalsAgainst": 205,
-              "goalDifference": -55,
+              "lost": 6,
+              "goalsFor": 163,
+              "goalsAgainst": 238,
+              "goalDifference": -75,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514372,
-                  "result": "L"
-                },
                 {
                   "matchId": 514375,
                   "result": "L"
@@ -17142,6 +17347,10 @@
                 {
                   "matchId": 514403,
                   "result": "W"
+                },
+                {
+                  "matchId": 514410,
+                  "result": "L"
                 }
               ]
             },
@@ -17587,6 +17796,14 @@
               "played": 7,
               "points": 4,
               "teamCount": 12
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 8,
+              "played": 7,
+              "points": 4,
+              "teamCount": 12
             }
           ]
         }
@@ -17612,19 +17829,19 @@
           "statsRelevant": true,
           "firstDate": "2026-09-06",
           "lastDate": "2027-03-21",
-          "currentRound": 12,
+          "currentRound": 9,
           "teamCount": 10,
           "current": {
-            "round": 12,
-            "position": 3,
-            "played": 8,
-            "won": 6,
+            "round": 9,
+            "position": 2,
+            "played": 9,
+            "won": 7,
             "drawn": 0,
             "lost": 2,
-            "goalsFor": 238,
-            "goalsAgainst": 214,
-            "goalDifference": 24,
-            "points": 12,
+            "goalsFor": 272,
+            "goalsAgainst": 245,
+            "goalDifference": 27,
+            "points": 14,
             "qualifies": true
           },
           "history": [
@@ -17734,20 +17951,7 @@
             },
             {
               "round": 9,
-              "position": 3,
-              "played": 8,
-              "won": 6,
-              "drawn": 0,
-              "lost": 2,
-              "goalsFor": 238,
-              "goalsAgainst": 214,
-              "goalDifference": 24,
-              "points": 12,
-              "qualifies": true
-            },
-            {
-              "round": 10,
-              "position": 1,
+              "position": 2,
               "played": 9,
               "won": 7,
               "drawn": 0,
@@ -17756,19 +17960,6 @@
               "goalsAgainst": 245,
               "goalDifference": 27,
               "points": 14,
-              "qualifies": true
-            },
-            {
-              "round": 12,
-              "position": 3,
-              "played": 8,
-              "won": 6,
-              "drawn": 0,
-              "lost": 2,
-              "goalsFor": 238,
-              "goalsAgainst": 214,
-              "goalDifference": 24,
-              "points": 12,
               "qualifies": true
             }
           ],
@@ -17788,20 +17979,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
-              "won": 5,
+              "played": 9,
+              "won": 6,
               "drawn": 3,
               "lost": 0,
-              "goalsFor": 249,
-              "goalsAgainst": 196,
-              "goalDifference": 53,
-              "points": 13,
+              "goalsFor": 275,
+              "goalsAgainst": 216,
+              "goalDifference": 59,
+              "points": 15,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 506421,
-                  "result": "W"
-                },
                 {
                   "matchId": 506426,
                   "result": "W"
@@ -17817,58 +18004,15 @@
                 {
                   "matchId": 506441,
                   "result": "W"
+                },
+                {
+                  "matchId": 506446,
+                  "result": "W"
                 }
               ]
             },
             {
               "position": 2,
-              "team": {
-                "id": 81838,
-                "name": "SG BORDESHOLM/BRÜGGE II",
-                "club": {
-                  "id": "0mjcjfn",
-                  "name": "SG Bordesholm/Brügge",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6038/square_357938366d7733773135.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 7,
-              "won": 6,
-              "drawn": 0,
-              "lost": 1,
-              "goalsFor": 184,
-              "goalsAgainst": 179,
-              "goalDifference": 5,
-              "points": 12,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 506419,
-                  "result": "W"
-                },
-                {
-                  "matchId": 506424,
-                  "result": "W"
-                },
-                {
-                  "matchId": 506429,
-                  "result": "W"
-                },
-                {
-                  "matchId": 506434,
-                  "result": "W"
-                },
-                {
-                  "matchId": 506439,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 3,
               "team": {
                 "id": 94481,
                 "name": "SG Handball Neumünster III",
@@ -17882,20 +18026,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
-              "won": 6,
+              "played": 9,
+              "won": 7,
               "drawn": 0,
               "lost": 2,
-              "goalsFor": 238,
-              "goalsAgainst": 214,
-              "goalDifference": 24,
-              "points": 12,
+              "goalsFor": 272,
+              "goalsAgainst": 245,
+              "goalDifference": 27,
+              "points": 14,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 506421,
-                  "result": "L"
-                },
                 {
                   "matchId": 506427,
                   "result": "W"
@@ -17911,11 +18051,15 @@
                 {
                   "matchId": 506443,
                   "result": "W"
+                },
+                {
+                  "matchId": 506444,
+                  "result": "W"
                 }
               ]
             },
             {
-              "position": 4,
+              "position": 3,
               "team": {
                 "id": 81845,
                 "name": "ECKERNFÖRDER MTV",
@@ -17929,20 +18073,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
-              "won": 5,
+              "played": 8,
+              "won": 6,
               "drawn": 1,
               "lost": 1,
-              "goalsFor": 220,
-              "goalsAgainst": 191,
-              "goalDifference": 29,
-              "points": 11,
+              "goalsFor": 262,
+              "goalsAgainst": 224,
+              "goalDifference": 38,
+              "points": 13,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 506420,
-                  "result": "W"
-                },
                 {
                   "matchId": 506425,
                   "result": "W"
@@ -17958,6 +18098,57 @@
                 {
                   "matchId": 506440,
                   "result": "W"
+                },
+                {
+                  "matchId": 506445,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 4,
+              "team": {
+                "id": 81838,
+                "name": "SG BORDESHOLM/BRÜGGE II",
+                "club": {
+                  "id": "0mjcjfn",
+                  "name": "SG Bordesholm/Brügge",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6038/square_357938366d7733773135.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 8,
+              "won": 6,
+              "drawn": 0,
+              "lost": 2,
+              "goalsFor": 215,
+              "goalsAgainst": 213,
+              "goalDifference": 2,
+              "points": 12,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 506424,
+                  "result": "W"
+                },
+                {
+                  "matchId": 506429,
+                  "result": "W"
+                },
+                {
+                  "matchId": 506434,
+                  "result": "W"
+                },
+                {
+                  "matchId": 506439,
+                  "result": "W"
+                },
+                {
+                  "matchId": 506444,
+                  "result": "L"
                 }
               ]
             },
@@ -18117,20 +18308,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 2,
               "drawn": 0,
-              "lost": 6,
-              "goalsFor": 185,
-              "goalsAgainst": 229,
-              "goalDifference": -44,
+              "lost": 7,
+              "goalsFor": 218,
+              "goalsAgainst": 271,
+              "goalDifference": -53,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 506422,
-                  "result": "L"
-                },
                 {
                   "matchId": 506428,
                   "result": "L"
@@ -18145,6 +18332,10 @@
                 },
                 {
                   "matchId": 506439,
+                  "result": "L"
+                },
+                {
+                  "matchId": 506445,
                   "result": "L"
                 }
               ]
@@ -18164,20 +18355,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 1,
               "drawn": 1,
-              "lost": 6,
-              "goalsFor": 173,
-              "goalsAgainst": 213,
-              "goalDifference": -40,
+              "lost": 7,
+              "goalsFor": 193,
+              "goalsAgainst": 239,
+              "goalDifference": -46,
               "points": 3,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 506423,
-                  "result": "L"
-                },
                 {
                   "matchId": 506427,
                   "result": "L"
@@ -18192,6 +18379,10 @@
                 },
                 {
                   "matchId": 506440,
+                  "result": "L"
+                },
+                {
+                  "matchId": 506446,
                   "result": "L"
                 }
               ]
@@ -18564,6 +18755,14 @@
               "played": 8,
               "points": 12,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 2,
+              "played": 9,
+              "points": 14,
+              "teamCount": 10
             }
           ]
         }
@@ -18589,18 +18788,18 @@
           "statsRelevant": true,
           "firstDate": "2026-09-06",
           "lastDate": "2027-03-21",
-          "currentRound": 11,
+          "currentRound": 9,
           "teamCount": 10,
           "current": {
-            "round": 11,
+            "round": 9,
             "position": 9,
-            "played": 7,
+            "played": 8,
             "won": 2,
             "drawn": 0,
-            "lost": 5,
-            "goalsFor": 124,
-            "goalsAgainst": 142,
-            "goalDifference": -18,
+            "lost": 6,
+            "goalsFor": 146,
+            "goalsAgainst": 165,
+            "goalDifference": -19,
             "points": 4,
             "qualifies": true
           },
@@ -18721,19 +18920,6 @@
               "goalDifference": -19,
               "points": 4,
               "qualifies": true
-            },
-            {
-              "round": 11,
-              "position": 9,
-              "played": 7,
-              "won": 2,
-              "drawn": 0,
-              "lost": 5,
-              "goalsFor": 124,
-              "goalsAgainst": 142,
-              "goalDifference": -18,
-              "points": 4,
-              "qualifies": true
             }
           ],
           "table": [
@@ -18834,6 +19020,53 @@
             {
               "position": 3,
               "team": {
+                "id": 81896,
+                "name": "LEEZENER SC",
+                "club": {
+                  "id": "1rff314",
+                  "name": "Leezener SC",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5788/square_36636369656469706366.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 7,
+              "won": 4,
+              "drawn": 2,
+              "lost": 1,
+              "goalsFor": 192,
+              "goalsAgainst": 163,
+              "goalDifference": 29,
+              "points": 10,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 514274,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514282,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514288,
+                  "result": "D"
+                },
+                {
+                  "matchId": 514300,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514305,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 4,
+              "team": {
                 "id": 81944,
                 "name": "HEIKENDORFER SV",
                 "club": {
@@ -18874,53 +19107,6 @@
                 },
                 {
                   "matchId": 514298,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 4,
-              "team": {
-                "id": 81896,
-                "name": "LEEZENER SC",
-                "club": {
-                  "id": "1rff314",
-                  "name": "Leezener SC",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5788/square_36636369656469706366.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 6,
-              "won": 3,
-              "drawn": 2,
-              "lost": 1,
-              "goalsFor": 177,
-              "goalsAgainst": 150,
-              "goalDifference": 27,
-              "points": 8,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 514269,
-                  "result": "D"
-                },
-                {
-                  "matchId": 514274,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514282,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514288,
-                  "result": "D"
-                },
-                {
-                  "matchId": 514300,
                   "result": "W"
                 }
               ]
@@ -19022,6 +19208,53 @@
             {
               "position": 7,
               "team": {
+                "id": 81934,
+                "name": "SC FORTUNA WELLSEE",
+                "club": {
+                  "id": "00tcvb1",
+                  "name": "SC Fortuna Wellsee von 1948 e.V.",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6010/square_6376306538766639676b.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 8,
+              "won": 3,
+              "drawn": 0,
+              "lost": 5,
+              "goalsFor": 174,
+              "goalsAgainst": 186,
+              "goalDifference": -12,
+              "points": 6,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 514281,
+                  "result": "W"
+                },
+                {
+                  "matchId": 514286,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514291,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514296,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514301,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 8,
+              "team": {
                 "id": 81935,
                 "name": "HSG GETTORF/OSDORF III",
                 "club": {
@@ -19067,53 +19300,6 @@
               ]
             },
             {
-              "position": 8,
-              "team": {
-                "id": 81934,
-                "name": "SC FORTUNA WELLSEE",
-                "club": {
-                  "id": "00tcvb1",
-                  "name": "SC Fortuna Wellsee von 1948 e.V.",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/6010/square_6376306538766639676b.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 7,
-              "won": 2,
-              "drawn": 0,
-              "lost": 5,
-              "goalsFor": 151,
-              "goalsAgainst": 164,
-              "goalDifference": -13,
-              "points": 4,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 514271,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514281,
-                  "result": "W"
-                },
-                {
-                  "matchId": 514286,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514291,
-                  "result": "L"
-                },
-                {
-                  "matchId": 514296,
-                  "result": "L"
-                }
-              ]
-            },
-            {
               "position": 9,
               "team": {
                 "id": 94482,
@@ -19128,20 +19314,16 @@
                   "name": "Female"
                 }
               },
-              "played": 7,
+              "played": 8,
               "won": 2,
               "drawn": 0,
-              "lost": 5,
-              "goalsFor": 124,
-              "goalsAgainst": 142,
-              "goalDifference": -18,
+              "lost": 6,
+              "goalsFor": 146,
+              "goalsAgainst": 165,
+              "goalDifference": -19,
               "points": 4,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514273,
-                  "result": "L"
-                },
                 {
                   "matchId": 514284,
                   "result": "L"
@@ -19156,6 +19338,10 @@
                 },
                 {
                   "matchId": 514300,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514301,
                   "result": "L"
                 }
               ]
@@ -19175,20 +19361,16 @@
                   "name": "Female"
                 }
               },
-              "played": 8,
+              "played": 9,
               "won": 0,
               "drawn": 0,
-              "lost": 8,
-              "goalsFor": 94,
-              "goalsAgainst": 237,
-              "goalDifference": -143,
+              "lost": 9,
+              "goalsFor": 107,
+              "goalsAgainst": 252,
+              "goalDifference": -145,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 514279,
-                  "result": "L"
-                },
                 {
                   "matchId": 514281,
                   "result": "L"
@@ -19203,6 +19385,10 @@
                 },
                 {
                   "matchId": 514299,
+                  "result": "L"
+                },
+                {
+                  "matchId": 514305,
                   "result": "L"
                 }
               ]
@@ -19528,6 +19714,14 @@
               "played": 7,
               "points": 4,
               "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 9,
+              "played": 8,
+              "points": 4,
+              "teamCount": 10
             }
           ]
         }
@@ -19553,19 +19747,19 @@
           "statsRelevant": true,
           "firstDate": "2026-09-05",
           "lastDate": "2027-03-21",
-          "currentRound": 18,
+          "currentRound": 17,
           "teamCount": 9,
           "current": {
-            "round": 18,
-            "position": 5,
-            "played": 7,
-            "won": 3,
+            "round": 17,
+            "position": 3,
+            "played": 8,
+            "won": 4,
             "drawn": 1,
             "lost": 3,
-            "goalsFor": 194,
-            "goalsAgainst": 182,
-            "goalDifference": 12,
-            "points": 7,
+            "goalsFor": 229,
+            "goalsAgainst": 203,
+            "goalDifference": 26,
+            "points": 9,
             "qualifies": true
           },
           "history": [
@@ -19675,32 +19869,19 @@
             },
             {
               "round": 9,
-              "position": 4,
-              "played": 6,
-              "won": 3,
+              "position": 3,
+              "played": 7,
+              "won": 4,
               "drawn": 1,
               "lost": 2,
-              "goalsFor": 169,
-              "goalsAgainst": 156,
-              "goalDifference": 13,
-              "points": 7,
+              "goalsFor": 204,
+              "goalsAgainst": 177,
+              "goalDifference": 27,
+              "points": 9,
               "qualifies": true
             },
             {
               "round": 13,
-              "position": 5,
-              "played": 7,
-              "won": 3,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 194,
-              "goalsAgainst": 182,
-              "goalDifference": 12,
-              "points": 7,
-              "qualifies": true
-            },
-            {
-              "round": 16,
               "position": 3,
               "played": 8,
               "won": 4,
@@ -19723,19 +19904,6 @@
               "goalsAgainst": 203,
               "goalDifference": 26,
               "points": 9,
-              "qualifies": true
-            },
-            {
-              "round": 18,
-              "position": 5,
-              "played": 7,
-              "won": 3,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 194,
-              "goalsAgainst": 182,
-              "goalDifference": 12,
-              "points": 7,
               "qualifies": true
             }
           ],
@@ -19837,6 +20005,53 @@
             {
               "position": 3,
               "team": {
+                "id": 94483,
+                "name": "SG Handball Neumünster II",
+                "club": {
+                  "id": "1yrb3n9",
+                  "name": "SG Handball Neumünster",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/14289/square_356162776b653033796a.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 8,
+              "won": 4,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 229,
+              "goalsAgainst": 203,
+              "goalDifference": 26,
+              "points": 9,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 505413,
+                  "result": "L"
+                },
+                {
+                  "matchId": 505420,
+                  "result": "W"
+                },
+                {
+                  "matchId": 505425,
+                  "result": "W"
+                },
+                {
+                  "matchId": 505431,
+                  "result": "W"
+                },
+                {
+                  "matchId": 505448,
+                  "result": "L"
+                }
+              ]
+            },
+            {
+              "position": 4,
+              "team": {
                 "id": 81775,
                 "name": "SC KIELER FÖRDE II",
                 "club": {
@@ -19882,7 +20097,7 @@
               ]
             },
             {
-              "position": 4,
+              "position": 5,
               "team": {
                 "id": 81764,
                 "name": "FT ADLER KIEL II",
@@ -19925,53 +20140,6 @@
                 {
                   "matchId": 505448,
                   "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 5,
-              "team": {
-                "id": 94483,
-                "name": "SG Handball Neumünster II",
-                "club": {
-                  "id": "1yrb3n9",
-                  "name": "SG Handball Neumünster",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/14289/square_356162776b653033796a.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 7,
-              "won": 3,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 194,
-              "goalsAgainst": 182,
-              "goalDifference": 12,
-              "points": 7,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 505408,
-                  "result": "D"
-                },
-                {
-                  "matchId": 505413,
-                  "result": "L"
-                },
-                {
-                  "matchId": 505420,
-                  "result": "W"
-                },
-                {
-                  "matchId": 505425,
-                  "result": "W"
-                },
-                {
-                  "matchId": 505448,
-                  "result": "L"
                 }
               ]
             },
@@ -20131,20 +20299,16 @@
                   "name": "Male"
                 }
               },
-              "played": 5,
+              "played": 6,
               "won": 0,
               "drawn": 0,
-              "lost": 5,
-              "goalsFor": 96,
-              "goalsAgainst": 146,
-              "goalDifference": -50,
+              "lost": 6,
+              "goalsFor": 117,
+              "goalsAgainst": 181,
+              "goalDifference": -64,
               "points": 0,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 505399,
-                  "result": "L"
-                },
                 {
                   "matchId": 505402,
                   "result": "L"
@@ -20159,6 +20323,10 @@
                 },
                 {
                   "matchId": 505422,
+                  "result": "L"
+                },
+                {
+                  "matchId": 505431,
                   "result": "L"
                 }
               ]
@@ -20484,6 +20652,14 @@
               "played": 7,
               "points": 7,
               "teamCount": 9
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
+              "position": 3,
+              "played": 8,
+              "points": 9,
+              "teamCount": 9
             }
           ]
         }
@@ -20509,10 +20685,10 @@
           "statsRelevant": true,
           "firstDate": "2026-09-06",
           "lastDate": "2027-03-21",
-          "currentRound": 8,
+          "currentRound": 9,
           "teamCount": 10,
           "current": {
-            "round": 8,
+            "round": 9,
             "position": 8,
             "played": 8,
             "won": 2,
@@ -20618,6 +20794,19 @@
             },
             {
               "round": 8,
+              "position": 8,
+              "played": 8,
+              "won": 2,
+              "drawn": 1,
+              "lost": 5,
+              "goalsFor": 229,
+              "goalsAgainst": 250,
+              "goalDifference": -21,
+              "points": 5,
+              "qualifies": true
+            },
+            {
+              "round": 9,
               "position": 8,
               "played": 8,
               "won": 2,
@@ -20775,53 +20964,6 @@
             {
               "position": 4,
               "team": {
-                "id": 81721,
-                "name": "TSV Ellerau II",
-                "club": {
-                  "id": "1u01tx2",
-                  "name": "TSV Ellerau",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5746/square_6c7130636e333437786c.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 6,
-              "won": 4,
-              "drawn": 0,
-              "lost": 2,
-              "goalsFor": 176,
-              "goalsAgainst": 159,
-              "goalDifference": 17,
-              "points": 8,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 561262,
-                  "result": "W"
-                },
-                {
-                  "matchId": 561267,
-                  "result": "W"
-                },
-                {
-                  "matchId": 561271,
-                  "result": "W"
-                },
-                {
-                  "matchId": 561277,
-                  "result": "L"
-                },
-                {
-                  "matchId": 561284,
-                  "result": "W"
-                }
-              ]
-            },
-            {
-              "position": 5,
-              "team": {
                 "id": 81671,
                 "name": "TSV HARDEBEK",
                 "club": {
@@ -20867,7 +21009,101 @@
               ]
             },
             {
+              "position": 5,
+              "team": {
+                "id": 81721,
+                "name": "TSV Ellerau II",
+                "club": {
+                  "id": "1u01tx2",
+                  "name": "TSV Ellerau",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5746/square_6c7130636e333437786c.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 7,
+              "won": 4,
+              "drawn": 0,
+              "lost": 3,
+              "goalsFor": 211,
+              "goalsAgainst": 201,
+              "goalDifference": 10,
+              "points": 8,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 561267,
+                  "result": "W"
+                },
+                {
+                  "matchId": 561271,
+                  "result": "W"
+                },
+                {
+                  "matchId": 561277,
+                  "result": "L"
+                },
+                {
+                  "matchId": 561284,
+                  "result": "W"
+                },
+                {
+                  "matchId": 561290,
+                  "result": "L"
+                }
+              ]
+            },
+            {
               "position": 6,
+              "team": {
+                "id": 81691,
+                "name": "DIE HAIE I HSG Horst/Kiebitzreihe III",
+                "club": {
+                  "id": "1w9jsx8",
+                  "name": "HSG Horst/Kiebitzreihe",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5725/square_71717761363269617577.jpg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 8,
+              "won": 4,
+              "drawn": 0,
+              "lost": 4,
+              "goalsFor": 221,
+              "goalsAgainst": 224,
+              "goalDifference": -3,
+              "points": 8,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 561265,
+                  "result": "W"
+                },
+                {
+                  "matchId": 561270,
+                  "result": "L"
+                },
+                {
+                  "matchId": 561275,
+                  "result": "L"
+                },
+                {
+                  "matchId": 561280,
+                  "result": "L"
+                },
+                {
+                  "matchId": 561290,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 7,
               "team": {
                 "id": 81690,
                 "name": "HSG STÖRTAL HUMMELN II",
@@ -20909,53 +21145,6 @@
                 },
                 {
                   "matchId": 561283,
-                  "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 7,
-              "team": {
-                "id": 81691,
-                "name": "DIE HAIE I HSG Horst/Kiebitzreihe III",
-                "club": {
-                  "id": "1w9jsx8",
-                  "name": "HSG Horst/Kiebitzreihe",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5725/square_71717761363269617577.jpg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 7,
-              "won": 3,
-              "drawn": 0,
-              "lost": 4,
-              "goalsFor": 179,
-              "goalsAgainst": 189,
-              "goalDifference": -10,
-              "points": 6,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 561259,
-                  "result": "W"
-                },
-                {
-                  "matchId": 561265,
-                  "result": "W"
-                },
-                {
-                  "matchId": 561270,
-                  "result": "L"
-                },
-                {
-                  "matchId": 561275,
-                  "result": "L"
-                },
-                {
-                  "matchId": 561280,
                   "result": "L"
                 }
               ]
@@ -21410,6 +21599,14 @@
             {
               "date": "2026-12-05",
               "observedAt": "2026-12-05T17:59:04.747Z",
+              "position": 8,
+              "played": 8,
+              "points": 5,
+              "teamCount": 10
+            },
+            {
+              "date": "2026-12-06",
+              "observedAt": "2026-12-06T03:42:29.542Z",
               "position": 8,
               "played": 8,
               "points": 5,
