@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:03:25.040Z",
+  "generatedAt": "2026-12-08T08:03:12.444Z",
   "matches": [
     {
       "id": 514416,
@@ -4097,7 +4097,82 @@
         "id": 14637,
         "name": "WJC-ROL-2"
       },
-      "competition": "Regionsoberliga WEIBLICH"
+      "competition": "Regionsoberliga WEIBLICH",
+      "opponentProfile": {
+        "teamId": "82073",
+        "phaseId": "14637",
+        "season": {
+          "games": 10,
+          "wins": 5,
+          "draws": 1,
+          "losses": 4,
+          "goalsFor": 305,
+          "goalsAgainst": 284,
+          "goalDifference": 21
+        },
+        "recent": [
+          {
+            "id": 411603,
+            "date": "2026-12-06",
+            "time": "13:00",
+            "opponent": {
+              "id": 82075,
+              "name": "HSG GETTORF/OSDORF"
+            },
+            "goalsFor": 44,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
+          {
+            "id": 411598,
+            "date": "2026-11-28",
+            "time": "09:00",
+            "opponent": {
+              "id": 82079,
+              "name": "SG BORDESHOLM/BRÜGGE"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 24,
+            "result": "W"
+          },
+          {
+            "id": 411593,
+            "date": "2026-11-22",
+            "time": "14:30",
+            "opponent": {
+              "id": 82083,
+              "name": "SV Henstedt-Ulzburg III"
+            },
+            "goalsFor": 33,
+            "goalsAgainst": 20,
+            "result": "W"
+          },
+          {
+            "id": 411590,
+            "date": "2026-11-15",
+            "time": "12:15",
+            "opponent": {
+              "id": 87264,
+              "name": "HSG HOLSTEIN KIEL/KRONSHAGEN II"
+            },
+            "goalsFor": 36,
+            "goalsAgainst": 38,
+            "result": "L"
+          },
+          {
+            "id": 411654,
+            "date": "2026-11-08",
+            "time": "14:00",
+            "opponent": {
+              "id": 82082,
+              "name": "HSG HERZHORN/KOLLMAR/NEUENDORF"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 31,
+            "result": "W"
+          }
+        ]
+      }
     },
     {
       "id": 598509,
