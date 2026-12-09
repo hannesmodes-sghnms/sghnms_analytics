@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:47:38.768Z",
+  "generatedAt": "2026-12-09T07:25:30.120Z",
   "matches": [
     {
       "id": 514416,
@@ -50,19 +50,33 @@
         "phaseName": "Kreisoberliga Frauen West",
         "competition": "Kreisoberliga Frauen",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "goalsFor": 187,
-          "goalsAgainst": 274,
-          "goalDifference": -87,
-          "winRate": 22.2,
-          "goalsForAvg": 20.78,
-          "goalsAgainstAvg": 30.44,
-          "goalDifferenceAvg": -9.67
+          "losses": 8,
+          "goalsFor": 210,
+          "goalsAgainst": 318,
+          "goalDifference": -108,
+          "winRate": 20,
+          "goalsForAvg": 21,
+          "goalsAgainstAvg": 31.8,
+          "goalDifferenceAvg": -10.8
         },
         "recent": [
+          {
+            "id": 514389,
+            "date": "2026-12-08",
+            "time": "19:15",
+            "isHome": false,
+            "opponent": {
+              "id": 81836,
+              "name": "Bramstedter TS",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 44,
+            "result": "L"
+          },
           {
             "id": 514410,
             "date": "2026-12-05",
@@ -118,20 +132,6 @@
             "goalsFor": 20,
             "goalsAgainst": 19,
             "result": "W"
-          },
-          {
-            "id": 514382,
-            "date": "2026-10-31",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81840,
-              "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT II",
-              "clubId": "1sz55yy"
-            },
-            "goalsFor": 13,
-            "goalsAgainst": 41,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -139,12 +139,12 @@
             "playerId": "0xp0snr",
             "name": "Tessa von Böhlen",
             "number": 6,
-            "games": 9,
-            "goals": 33,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 3.67,
-            "sevenMeterPercentage": 50
+            "games": 10,
+            "goals": 37,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 5,
+            "goalsPerGame": 3.7,
+            "sevenMeterPercentage": 60
           },
           {
             "playerId": "0v5laww",
@@ -161,39 +161,39 @@
             "playerId": "139voxw",
             "name": "Kathleen Wiese",
             "number": 21,
-            "games": 9,
-            "goals": 29,
+            "games": 10,
+            "goals": 30,
             "sevenMeterGoals": 3,
             "sevenMeterAttempts": 5,
-            "goalsPerGame": 3.22,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": 60
           },
           {
             "playerId": "1rsesss",
             "name": "Eileen Butzek",
             "number": 11,
-            "games": 6,
-            "goals": 21,
+            "games": 7,
+            "goals": 27,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.5,
+            "goalsPerGame": 3.86,
             "sevenMeterPercentage": null
           },
           {
-            "playerId": "1g32t6l",
-            "name": "Gesa Breier",
-            "number": 20,
-            "games": 2,
-            "goals": 15,
-            "sevenMeterGoals": 6,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 7.5,
-            "sevenMeterPercentage": 85.7
+            "playerId": "11y56jw",
+            "name": "Jenny Quandt",
+            "number": 10,
+            "games": 7,
+            "goals": 18,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.57,
+            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 9,
-          "lineupMatches": 9,
+          "finishedMatches": 10,
+          "lineupMatches": 10,
           "percentage": 100
         }
       }
@@ -22015,19 +22015,33 @@
         "phaseName": "Kreisoberliga Frauen West",
         "competition": "Kreisoberliga Frauen",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 2,
           "draws": 0,
-          "losses": 7,
-          "goalsFor": 187,
-          "goalsAgainst": 274,
-          "goalDifference": -87,
-          "winRate": 22.2,
-          "goalsForAvg": 20.78,
-          "goalsAgainstAvg": 30.44,
-          "goalDifferenceAvg": -9.67
+          "losses": 8,
+          "goalsFor": 210,
+          "goalsAgainst": 318,
+          "goalDifference": -108,
+          "winRate": 20,
+          "goalsForAvg": 21,
+          "goalsAgainstAvg": 31.8,
+          "goalDifferenceAvg": -10.8
         },
         "recent": [
+          {
+            "id": 514389,
+            "date": "2026-12-08",
+            "time": "19:15",
+            "isHome": false,
+            "opponent": {
+              "id": 81836,
+              "name": "Bramstedter TS",
+              "clubId": "030n5ma"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 44,
+            "result": "L"
+          },
           {
             "id": 514410,
             "date": "2026-12-05",
@@ -22083,20 +22097,6 @@
             "goalsFor": 20,
             "goalsAgainst": 19,
             "result": "W"
-          },
-          {
-            "id": 514382,
-            "date": "2026-10-31",
-            "time": "17:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81840,
-              "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT II",
-              "clubId": "1sz55yy"
-            },
-            "goalsFor": 13,
-            "goalsAgainst": 41,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -22104,12 +22104,12 @@
             "playerId": "0xp0snr",
             "name": "Tessa von Böhlen",
             "number": 6,
-            "games": 9,
-            "goals": 33,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 3.67,
-            "sevenMeterPercentage": 50
+            "games": 10,
+            "goals": 37,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 5,
+            "goalsPerGame": 3.7,
+            "sevenMeterPercentage": 60
           },
           {
             "playerId": "0v5laww",
@@ -22126,39 +22126,39 @@
             "playerId": "139voxw",
             "name": "Kathleen Wiese",
             "number": 21,
-            "games": 9,
-            "goals": 29,
+            "games": 10,
+            "goals": 30,
             "sevenMeterGoals": 3,
             "sevenMeterAttempts": 5,
-            "goalsPerGame": 3.22,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": 60
           },
           {
             "playerId": "1rsesss",
             "name": "Eileen Butzek",
             "number": 11,
-            "games": 6,
-            "goals": 21,
+            "games": 7,
+            "goals": 27,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.5,
+            "goalsPerGame": 3.86,
             "sevenMeterPercentage": null
           },
           {
-            "playerId": "1g32t6l",
-            "name": "Gesa Breier",
-            "number": 20,
-            "games": 2,
-            "goals": 15,
-            "sevenMeterGoals": 6,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 7.5,
-            "sevenMeterPercentage": 85.7
+            "playerId": "11y56jw",
+            "name": "Jenny Quandt",
+            "number": 10,
+            "games": 7,
+            "goals": 18,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.57,
+            "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 9,
-          "lineupMatches": 9,
+          "finishedMatches": 10,
+          "lineupMatches": 10,
           "percentage": 100
         }
       }
