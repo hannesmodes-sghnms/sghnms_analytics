@@ -1,43 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:57:20.905Z",
+  "generatedAt": "2026-12-11T22:02:36.112Z",
   "matches": [
-    {
-      "matchId": "514416",
-      "localDate": "2026-12-12",
-      "localTime": "15:00",
-      "venue": {
-        "id": null,
-        "name": "GROßSPORTHALLE",
-        "address": "HOPER STRAßE 6, 25693 ST. MICHAELISDONN"
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "Kreisoberliga Frauen",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "81859",
-        "clubId": "0v7ucet",
-        "name": "SG DITHMARSCHEN SÜD II"
-      },
-      "away": {
-        "teamId": "94480",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "94480",
-      "ownSide": "away",
-      "sgTeamLabel": "FRAUEN 2",
-      "rules": {
-        "halfMinutes": 30,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": null
-      }
-    },
     {
       "matchId": "532838",
       "localDate": "2026-12-12",
@@ -718,6 +682,42 @@
       "sgTeamLabel": "WJC 2",
       "rules": {
         "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "514416",
+      "localDate": "2026-12-31",
+      "localTime": "15:00",
+      "venue": {
+        "id": null,
+        "name": "GROßSPORTHALLE",
+        "address": "HOPER STRAßE 6, 25693 ST. MICHAELISDONN"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Kreisoberliga Frauen",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "81859",
+        "clubId": "0v7ucet",
+        "name": "SG DITHMARSCHEN SÜD II"
+      },
+      "away": {
+        "teamId": "94480",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "94480",
+      "ownSide": "away",
+      "sgTeamLabel": "FRAUEN 2",
+      "rules": {
+        "halfMinutes": 30,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
       }

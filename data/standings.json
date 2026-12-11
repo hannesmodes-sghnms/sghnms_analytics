@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:57:20.964Z",
+  "generatedAt": "2026-12-11T22:02:36.167Z",
   "teams": [
     {
       "teamId": "86801",
@@ -21,10 +21,10 @@
           "statsRelevant": true,
           "firstDate": "2026-09-04",
           "lastDate": "2027-04-17",
-          "currentRound": 10,
+          "currentRound": 11,
           "teamCount": 12,
           "current": {
-            "round": 10,
+            "round": 11,
             "position": 3,
             "played": 10,
             "won": 6,
@@ -156,6 +156,19 @@
             },
             {
               "round": 10,
+              "position": 3,
+              "played": 10,
+              "won": 6,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 325,
+              "goalsAgainst": 263,
+              "goalDifference": 62,
+              "points": 13,
+              "qualifies": true
+            },
+            {
+              "round": 11,
               "position": 3,
               "played": 10,
               "won": 6,
@@ -454,6 +467,53 @@
             {
               "position": 7,
               "team": {
+                "id": 81545,
+                "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT",
+                "club": {
+                  "id": "1sz55yy",
+                  "name": "HSG Fockbek/Nübbel/Alt Duvenstedt",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5719/square_326b6469736463696c36.jpg"
+                },
+                "gender": {
+                  "id": "F",
+                  "name": "Female"
+                }
+              },
+              "played": 10,
+              "won": 3,
+              "drawn": 1,
+              "lost": 6,
+              "goalsFor": 265,
+              "goalsAgainst": 280,
+              "goalDifference": -15,
+              "points": 7,
+              "qualifies": true,
+              "form": [
+                {
+                  "matchId": 448707,
+                  "result": "L"
+                },
+                {
+                  "matchId": 448714,
+                  "result": "L"
+                },
+                {
+                  "matchId": 448721,
+                  "result": "W"
+                },
+                {
+                  "matchId": 448728,
+                  "result": "D"
+                },
+                {
+                  "matchId": 448734,
+                  "result": "W"
+                }
+              ]
+            },
+            {
+              "position": 8,
+              "team": {
                 "id": 81546,
                 "name": "SV Henstedt-Ulzburg II",
                 "club": {
@@ -466,20 +526,16 @@
                   "name": "Female"
                 }
               },
-              "played": 9,
+              "played": 10,
               "won": 3,
               "drawn": 1,
-              "lost": 5,
-              "goalsFor": 199,
-              "goalsAgainst": 211,
-              "goalDifference": -12,
+              "lost": 6,
+              "goalsFor": 224,
+              "goalsAgainst": 242,
+              "goalDifference": -18,
               "points": 7,
               "qualifies": true,
               "form": [
-                {
-                  "matchId": 448697,
-                  "result": "W"
-                },
                 {
                   "matchId": 448706,
                   "result": "L"
@@ -495,11 +551,15 @@
                 {
                   "matchId": 448727,
                   "result": "W"
+                },
+                {
+                  "matchId": 448734,
+                  "result": "L"
                 }
               ]
             },
             {
-              "position": 8,
+              "position": 9,
               "team": {
                 "id": 81550,
                 "name": "SV TODESFELDE II",
@@ -542,53 +602,6 @@
                 {
                   "matchId": 448722,
                   "result": "L"
-                }
-              ]
-            },
-            {
-              "position": 9,
-              "team": {
-                "id": 81545,
-                "name": "HSG FOCKBEK/NÜBBEL/ALT DUVENSTEDT",
-                "club": {
-                  "id": "1sz55yy",
-                  "name": "HSG Fockbek/Nübbel/Alt Duvenstedt",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5719/square_326b6469736463696c36.jpg"
-                },
-                "gender": {
-                  "id": "F",
-                  "name": "Female"
-                }
-              },
-              "played": 9,
-              "won": 2,
-              "drawn": 1,
-              "lost": 6,
-              "goalsFor": 234,
-              "goalsAgainst": 255,
-              "goalDifference": -21,
-              "points": 5,
-              "qualifies": true,
-              "form": [
-                {
-                  "matchId": 448700,
-                  "result": "L"
-                },
-                {
-                  "matchId": 448707,
-                  "result": "L"
-                },
-                {
-                  "matchId": 448714,
-                  "result": "L"
-                },
-                {
-                  "matchId": 448721,
-                  "result": "W"
-                },
-                {
-                  "matchId": 448728,
-                  "result": "D"
                 }
               ]
             },
@@ -1089,7 +1102,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 3,
               "played": 10,
               "points": 13,
@@ -2208,7 +2221,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 1,
               "played": 10,
               "points": 16,
@@ -2966,7 +2979,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 2,
               "played": 7,
               "points": 12,
@@ -4184,7 +4197,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 8,
               "played": 9,
               "points": 4,
@@ -5232,7 +5245,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 1,
               "played": 7,
               "points": 14,
@@ -6178,7 +6191,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 1,
               "played": 8,
               "points": 16,
@@ -7051,7 +7064,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 3,
               "played": 7,
               "points": 10,
@@ -8044,7 +8057,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 2,
               "played": 7,
               "points": 14,
@@ -8990,7 +9003,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 8,
               "played": 8,
               "points": 0,
@@ -9814,7 +9827,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 6,
               "played": 10,
               "points": 2,
@@ -10638,7 +10651,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 5,
               "played": 10,
               "points": 8,
@@ -11715,7 +11728,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 1,
               "played": 9,
               "points": 18,
@@ -12586,7 +12599,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 2,
               "played": 9,
               "points": 14,
@@ -13466,7 +13479,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 6,
               "played": 6,
               "points": 3,
@@ -14577,7 +14590,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 5,
               "played": 11,
               "points": 12,
@@ -15521,7 +15534,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 1,
               "played": 7,
               "points": 11,
@@ -16538,7 +16551,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 3,
               "played": 8,
               "points": 5,
@@ -17516,7 +17529,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 8,
               "played": 7,
               "points": 0,
@@ -18602,7 +18615,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 8,
               "played": 8,
               "points": 6,
@@ -19601,7 +19614,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 2,
               "played": 9,
               "points": 14,
@@ -20600,7 +20613,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 9,
               "played": 8,
               "points": 4,
@@ -21578,7 +21591,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 3,
               "played": 8,
               "points": 9,
@@ -22569,7 +22582,7 @@
             },
             {
               "date": "2026-12-11",
-              "observedAt": "2026-12-11T11:57:20.964Z",
+              "observedAt": "2026-12-11T22:02:36.167Z",
               "position": 7,
               "played": 9,
               "points": 7,
