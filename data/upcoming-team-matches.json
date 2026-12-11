@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:58:20.984Z",
+  "generatedAt": "2026-12-11T11:57:20.905Z",
   "matches": [
     {
       "id": 514416,
@@ -1072,113 +1072,6 @@
       }
     },
     {
-      "id": 508107,
-      "date": "2026-12-13",
-      "time": "13:00",
-      "home": {
-        "id": 81972,
-        "name": "BOIZENBURGER HV"
-      },
-      "away": {
-        "id": 87272,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87272",
-      "ownTeam": {
-        "label": "WJA 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 13873,
-        "name": "wJA-ROL-4"
-      },
-      "competition": "wJA-Regionsoberliga",
-      "opponentProfile": {
-        "teamId": "81972",
-        "phaseId": "13873",
-        "season": {
-          "games": 7,
-          "wins": 1,
-          "draws": 1,
-          "losses": 5,
-          "goalsFor": 146,
-          "goalsAgainst": 292,
-          "goalDifference": -146
-        },
-        "recent": [
-          {
-            "id": 508105,
-            "date": "2026-11-29",
-            "time": "17:00",
-            "opponent": {
-              "id": 81971,
-              "name": "SC Buntekuh Lübeck wA"
-            },
-            "goalsFor": 17,
-            "goalsAgainst": 59,
-            "result": "L"
-          },
-          {
-            "id": 508100,
-            "date": "2026-11-21",
-            "time": "14:30",
-            "opponent": {
-              "id": 81970,
-              "name": "HSG WAGRIEN"
-            },
-            "goalsFor": 18,
-            "goalsAgainst": 41,
-            "result": "L"
-          },
-          {
-            "id": 508095,
-            "date": "2026-11-08",
-            "time": "17:15",
-            "opponent": {
-              "id": 81968,
-              "name": "HSG OHLAU"
-            },
-            "goalsFor": 29,
-            "goalsAgainst": 41,
-            "result": "L"
-          },
-          {
-            "id": 508090,
-            "date": "2026-11-01",
-            "time": "13:00",
-            "opponent": {
-              "id": 81960,
-              "name": "HSG WABO 2011"
-            },
-            "goalsFor": 18,
-            "goalsAgainst": 49,
-            "result": "L"
-          },
-          {
-            "id": 508089,
-            "date": "2026-09-27",
-            "time": "11:15",
-            "opponent": {
-              "id": 81974,
-              "name": "VFL GEESTHACHT"
-            },
-            "goalsFor": 14,
-            "goalsAgainst": 63,
-            "result": "L"
-          }
-        ]
-      }
-    },
-    {
       "id": 417907,
       "date": "2026-12-13",
       "time": "15:45",
@@ -2030,6 +1923,113 @@
             "goalsFor": 26,
             "goalsAgainst": 13,
             "result": "W"
+          }
+        ]
+      }
+    },
+    {
+      "id": 508107,
+      "date": "2026-12-31",
+      "time": "13:00",
+      "home": {
+        "id": 81972,
+        "name": "BOIZENBURGER HV"
+      },
+      "away": {
+        "id": 87272,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87272",
+      "ownTeam": {
+        "label": "WJA 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 13873,
+        "name": "wJA-ROL-4"
+      },
+      "competition": "wJA-Regionsoberliga",
+      "opponentProfile": {
+        "teamId": "81972",
+        "phaseId": "13873",
+        "season": {
+          "games": 7,
+          "wins": 1,
+          "draws": 1,
+          "losses": 5,
+          "goalsFor": 146,
+          "goalsAgainst": 292,
+          "goalDifference": -146
+        },
+        "recent": [
+          {
+            "id": 508105,
+            "date": "2026-11-29",
+            "time": "17:00",
+            "opponent": {
+              "id": 81971,
+              "name": "SC Buntekuh Lübeck wA"
+            },
+            "goalsFor": 17,
+            "goalsAgainst": 59,
+            "result": "L"
+          },
+          {
+            "id": 508100,
+            "date": "2026-11-21",
+            "time": "14:30",
+            "opponent": {
+              "id": 81970,
+              "name": "HSG WAGRIEN"
+            },
+            "goalsFor": 18,
+            "goalsAgainst": 41,
+            "result": "L"
+          },
+          {
+            "id": 508095,
+            "date": "2026-11-08",
+            "time": "17:15",
+            "opponent": {
+              "id": 81968,
+              "name": "HSG OHLAU"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 41,
+            "result": "L"
+          },
+          {
+            "id": 508090,
+            "date": "2026-11-01",
+            "time": "13:00",
+            "opponent": {
+              "id": 81960,
+              "name": "HSG WABO 2011"
+            },
+            "goalsFor": 18,
+            "goalsAgainst": 49,
+            "result": "L"
+          },
+          {
+            "id": 508089,
+            "date": "2026-09-27",
+            "time": "11:15",
+            "opponent": {
+              "id": 81974,
+              "name": "VFL GEESTHACHT"
+            },
+            "goalsFor": 14,
+            "goalsAgainst": 63,
+            "result": "L"
           }
         ]
       }

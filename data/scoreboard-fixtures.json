@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:58:20.984Z",
+  "generatedAt": "2026-12-11T11:57:20.905Z",
   "matches": [
     {
       "matchId": "514416",
@@ -363,42 +363,6 @@
       }
     },
     {
-      "matchId": "508107",
-      "localDate": "2026-12-13",
-      "localTime": "13:00",
-      "venue": {
-        "id": null,
-        "name": "RICHARD SCHWENK HALLE",
-        "address": "LUDWIG-REINHARD-STRAßE 21, 19258 BOIZENBURG"
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "wJA-Regionsoberliga",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "81972",
-        "clubId": "1wbsvia",
-        "name": "BOIZENBURGER HV"
-      },
-      "away": {
-        "teamId": "87272",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87272",
-      "ownSide": "away",
-      "sgTeamLabel": "WJA 2",
-      "rules": {
-        "halfMinutes": 30,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": null
-      }
-    },
-    {
       "matchId": "417907",
       "localDate": "2026-12-13",
       "localTime": "15:45",
@@ -682,6 +646,42 @@
       "sgTeamLabel": "WJC 1",
       "rules": {
         "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "508107",
+      "localDate": "2026-12-31",
+      "localTime": "13:00",
+      "venue": {
+        "id": null,
+        "name": "RICHARD SCHWENK HALLE",
+        "address": "LUDWIG-REINHARD-STRAßE 21, 19258 BOIZENBURG"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "wJA-Regionsoberliga",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "81972",
+        "clubId": "1wbsvia",
+        "name": "BOIZENBURGER HV"
+      },
+      "away": {
+        "teamId": "87272",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87272",
+      "ownSide": "away",
+      "sgTeamLabel": "WJA 2",
+      "rules": {
+        "halfMinutes": 30,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
       }
