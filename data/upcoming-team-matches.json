@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:02:36.112Z",
+  "generatedAt": "2026-12-12T12:07:49.076Z",
   "matches": [
     {
       "id": 532838,
@@ -1534,15 +1534,27 @@
         "teamId": "82489",
         "phaseId": "15509",
         "season": {
-          "games": 7,
-          "wins": 5,
+          "games": 8,
+          "wins": 6,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 159,
-          "goalsAgainst": 57,
-          "goalDifference": 102
+          "goalsFor": 189,
+          "goalsAgainst": 78,
+          "goalDifference": 111
         },
         "recent": [
+          {
+            "id": 509968,
+            "date": "2026-12-12",
+            "time": "11:15",
+            "opponent": {
+              "id": 82492,
+              "name": "Berliner SC/SH"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 21,
+            "result": "W"
+          },
           {
             "id": 510008,
             "date": "2026-12-06",
@@ -1589,18 +1601,6 @@
             },
             "goalsFor": 25,
             "goalsAgainst": 4,
-            "result": "W"
-          },
-          {
-            "id": 509983,
-            "date": "2026-10-03",
-            "time": "14:30",
-            "opponent": {
-              "id": 82497,
-              "name": "HSG KALKBERG 06"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 8,
             "result": "W"
           }
         ]

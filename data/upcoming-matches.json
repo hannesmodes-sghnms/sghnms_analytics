@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:02:36.112Z",
+  "generatedAt": "2026-12-12T12:07:49.076Z",
   "matches": [
     {
       "id": 532838,
@@ -2816,19 +2816,33 @@
         "phaseName": "wE-KL-West",
         "competition": "Kreisoberliga wE Neumünster",
         "season": {
-          "games": 7,
-          "wins": 5,
+          "games": 8,
+          "wins": 6,
           "draws": 1,
           "losses": 1,
-          "goalsFor": 159,
-          "goalsAgainst": 57,
-          "goalDifference": 102,
-          "winRate": 71.4,
-          "goalsForAvg": 22.71,
-          "goalsAgainstAvg": 8.14,
-          "goalDifferenceAvg": 14.57
+          "goalsFor": 189,
+          "goalsAgainst": 78,
+          "goalDifference": 111,
+          "winRate": 75,
+          "goalsForAvg": 23.63,
+          "goalsAgainstAvg": 9.75,
+          "goalDifferenceAvg": 13.88
         },
         "recent": [
+          {
+            "id": 509968,
+            "date": "2026-12-12",
+            "time": "11:15",
+            "isHome": true,
+            "opponent": {
+              "id": 82492,
+              "name": "Berliner SC/SH",
+              "clubId": "1gd4pey"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 21,
+            "result": "W"
+          },
           {
             "id": 510008,
             "date": "2026-12-06",
@@ -2884,23 +2898,20 @@
             "goalsFor": 25,
             "goalsAgainst": 4,
             "result": "W"
-          },
-          {
-            "id": 509983,
-            "date": "2026-10-03",
-            "time": "14:30",
-            "isHome": false,
-            "opponent": {
-              "id": 82497,
-              "name": "HSG KALKBERG 06",
-              "clubId": "03erpv1"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 8,
-            "result": "W"
           }
         ],
         "topScorers": [
+          {
+            "playerId": "126k9mh",
+            "name": "Romy Franziska Reinermann",
+            "number": 10,
+            "games": 7,
+            "goals": 56,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 2,
+            "goalsPerGame": 8,
+            "sevenMeterPercentage": 0
+          },
           {
             "playerId": "12cpzm7",
             "name": "Juna Lou Pixie Saprautzki",
@@ -2913,36 +2924,25 @@
             "sevenMeterPercentage": 100
           },
           {
-            "playerId": "126k9mh",
-            "name": "Romy Franziska Reinermann",
-            "number": 10,
-            "games": 6,
-            "goals": 39,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 6.5,
-            "sevenMeterPercentage": 0
-          },
-          {
             "playerId": "0xzg1de",
             "name": "Elin Gahl",
             "number": 2,
-            "games": 7,
-            "goals": 19,
+            "games": 8,
+            "goals": 24,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 2.71,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": 0
           },
           {
             "playerId": "1utqmuw",
             "name": "Lina Alicia Mathes",
             "number": 9,
-            "games": 6,
+            "games": 7,
             "goals": 18,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3,
+            "goalsPerGame": 2.57,
             "sevenMeterPercentage": null
           },
           {
@@ -2958,8 +2958,8 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
+          "finishedMatches": 8,
+          "lineupMatches": 8,
           "percentage": 100
         }
       }
