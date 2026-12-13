@@ -1,0 +1,1706 @@
+{
+  "generatedAt": "2026-12-13T19:51:50.063Z",
+  "match": {
+    "id": 411610,
+    "date": "2026-12-13",
+    "time": "12:30",
+    "competitionId": 7195,
+    "competition": "Regionsoberliga WEIBLICH",
+    "competitionScope": "league",
+    "statsRelevant": true,
+    "phase": {
+      "id": 14637,
+      "name": "WJC-ROL-2"
+    },
+    "venue": {
+      "name": "LAKWEGHALLE",
+      "address": "LAKWEG 20, 24568 KALTENKIRCHEN"
+    },
+    "home": {
+      "id": 82084,
+      "name": "HSG OHLAU",
+      "clubId": "0vigdzt"
+    },
+    "away": {
+      "id": 87265,
+      "name": "SG Handball Neumünster",
+      "clubId": "1yrb3n9"
+    },
+    "result": {
+      "home": 29,
+      "away": 29
+    },
+    "ownTeamId": "87265",
+    "ownTeam": {
+      "label": "WJC 1",
+      "name": "wJC 1",
+      "ageGroup": "youth",
+      "gender": "female",
+      "matchMinutes": 50
+    },
+    "isHome": false,
+    "opponent": {
+      "id": 82084,
+      "name": "HSG OHLAU",
+      "clubId": "0vigdzt"
+    }
+  },
+  "quality": {
+    "status": "verified",
+    "eventsAvailable": true,
+    "lineupsAvailable": true,
+    "officialScore": {
+      "home": 29,
+      "away": 29
+    },
+    "eventFinalScore": {
+      "home": 29,
+      "away": 29
+    },
+    "lineupGoalTotals": {
+      "home": 29,
+      "away": 29
+    },
+    "eventScoreMatchesOfficial": true,
+    "lineupScoreMatchesOfficial": true,
+    "scorerLineupCoverage": {
+      "goalEvents": 58,
+      "goalEventsWithPlayer": 58,
+      "matchedGoalEvents": 58,
+      "percentage": 100
+    },
+    "halftimeAvailable": true,
+    "halftimeSource": "event",
+    "expectedDurationSeconds": 3000,
+    "eventDurationSeconds": 3000,
+    "durationDeltaSeconds": 0,
+    "durationMatchesExpected": true,
+    "analyticsEligible": true,
+    "lineupEligible": true,
+    "warnings": []
+  },
+  "analytics": {
+    "duration": {
+      "expectedSeconds": 3000,
+      "eventSeconds": 3000,
+      "analysisSeconds": 3000,
+      "analysisClock": "50:00"
+    },
+    "score": {
+      "final": {
+        "own": 29,
+        "opponent": 29
+      },
+      "halftime": {
+        "own": 16,
+        "opponent": 14
+      },
+      "halftimeSource": "event"
+    },
+    "matchFlow": [
+      {
+        "eventId": 131654431,
+        "timestamp": "2026-12-13T12:32:16+00:00",
+        "seconds": 31,
+        "clock": "00:31",
+        "side": "own",
+        "playerId": "05vzgcz",
+        "playerName": "Paulina Sofia Sieglinde Tullius",
+        "isSevenMeter": false,
+        "score": {
+          "own": 1,
+          "opponent": 0
+        }
+      },
+      {
+        "eventId": 131654430,
+        "timestamp": "2026-12-13T12:34:11+00:00",
+        "seconds": 147,
+        "clock": "02:27",
+        "side": "own",
+        "playerId": "1rcttyd",
+        "playerName": "Maya Karczewska",
+        "isSevenMeter": false,
+        "score": {
+          "own": 2,
+          "opponent": 0
+        }
+      },
+      {
+        "eventId": 131654429,
+        "timestamp": "2026-12-13T12:35:10+00:00",
+        "seconds": 205,
+        "clock": "03:25",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": false,
+        "score": {
+          "own": 2,
+          "opponent": 1
+        }
+      },
+      {
+        "eventId": 131654428,
+        "timestamp": "2026-12-13T12:35:49+00:00",
+        "seconds": 242,
+        "clock": "04:02",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 2,
+          "opponent": 2
+        }
+      },
+      {
+        "eventId": 131654427,
+        "timestamp": "2026-12-13T12:36:41+00:00",
+        "seconds": 295,
+        "clock": "04:55",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": false,
+        "score": {
+          "own": 2,
+          "opponent": 3
+        }
+      },
+      {
+        "eventId": 131654426,
+        "timestamp": "2026-12-13T12:37:17+00:00",
+        "seconds": 331,
+        "clock": "05:31",
+        "side": "own",
+        "playerId": "02qnkth",
+        "playerName": "Lara Gerritzen",
+        "isSevenMeter": true,
+        "score": {
+          "own": 3,
+          "opponent": 3
+        }
+      },
+      {
+        "eventId": 131654425,
+        "timestamp": "2026-12-13T12:38:00+00:00",
+        "seconds": 375,
+        "clock": "06:15",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": true,
+        "score": {
+          "own": 3,
+          "opponent": 4
+        }
+      },
+      {
+        "eventId": 131654424,
+        "timestamp": "2026-12-13T12:38:18+00:00",
+        "seconds": 394,
+        "clock": "06:34",
+        "side": "own",
+        "playerId": "01f7c1u",
+        "playerName": "Felina Gebel",
+        "isSevenMeter": false,
+        "score": {
+          "own": 4,
+          "opponent": 4
+        }
+      },
+      {
+        "eventId": 131654423,
+        "timestamp": "2026-12-13T12:38:39+00:00",
+        "seconds": 414,
+        "clock": "06:54",
+        "side": "opponent",
+        "playerId": "0bciad1",
+        "playerName": "Mila Keana Hörstrup",
+        "isSevenMeter": false,
+        "score": {
+          "own": 4,
+          "opponent": 5
+        }
+      },
+      {
+        "eventId": 131654422,
+        "timestamp": "2026-12-13T12:39:10+00:00",
+        "seconds": 445,
+        "clock": "07:25",
+        "side": "own",
+        "playerId": "1rfgfwu",
+        "playerName": "Tuana Saritürk",
+        "isSevenMeter": false,
+        "score": {
+          "own": 5,
+          "opponent": 5
+        }
+      },
+      {
+        "eventId": 131654421,
+        "timestamp": "2026-12-13T12:41:24+00:00",
+        "seconds": 579,
+        "clock": "09:39",
+        "side": "opponent",
+        "playerId": "0bciad1",
+        "playerName": "Mila Keana Hörstrup",
+        "isSevenMeter": false,
+        "score": {
+          "own": 5,
+          "opponent": 6
+        }
+      },
+      {
+        "eventId": 131654420,
+        "timestamp": "2026-12-13T12:41:44+00:00",
+        "seconds": 599,
+        "clock": "09:59",
+        "side": "own",
+        "playerId": "05vzgcz",
+        "playerName": "Paulina Sofia Sieglinde Tullius",
+        "isSevenMeter": false,
+        "score": {
+          "own": 6,
+          "opponent": 6
+        }
+      },
+      {
+        "eventId": 131654419,
+        "timestamp": "2026-12-13T12:41:58+00:00",
+        "seconds": 612,
+        "clock": "10:12",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 6,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 131654418,
+        "timestamp": "2026-12-13T12:42:25+00:00",
+        "seconds": 640,
+        "clock": "10:40",
+        "side": "own",
+        "playerId": "05vzgcz",
+        "playerName": "Paulina Sofia Sieglinde Tullius",
+        "isSevenMeter": false,
+        "score": {
+          "own": 7,
+          "opponent": 7
+        }
+      },
+      {
+        "eventId": 131654417,
+        "timestamp": "2026-12-13T12:42:52+00:00",
+        "seconds": 663,
+        "clock": "11:03",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 7,
+          "opponent": 8
+        }
+      },
+      {
+        "eventId": 131654415,
+        "timestamp": "2026-12-13T12:44:04+00:00",
+        "seconds": 740,
+        "clock": "12:20",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": false,
+        "score": {
+          "own": 7,
+          "opponent": 9
+        }
+      },
+      {
+        "eventId": 131654414,
+        "timestamp": "2026-12-13T12:44:23+00:00",
+        "seconds": 758,
+        "clock": "12:38",
+        "side": "own",
+        "playerId": "1rfgfwu",
+        "playerName": "Tuana Saritürk",
+        "isSevenMeter": false,
+        "score": {
+          "own": 8,
+          "opponent": 9
+        }
+      },
+      {
+        "eventId": 131654413,
+        "timestamp": "2026-12-13T12:44:55+00:00",
+        "seconds": 791,
+        "clock": "13:11",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 9,
+          "opponent": 9
+        }
+      },
+      {
+        "eventId": 131654411,
+        "timestamp": "2026-12-13T12:47:34+00:00",
+        "seconds": 870,
+        "clock": "14:30",
+        "side": "own",
+        "playerId": "0hfs5mt",
+        "playerName": "Madleen Juliana Geist",
+        "isSevenMeter": false,
+        "score": {
+          "own": 10,
+          "opponent": 9
+        }
+      },
+      {
+        "eventId": 131654410,
+        "timestamp": "2026-12-13T12:47:46+00:00",
+        "seconds": 881,
+        "clock": "14:41",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 10,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 131654409,
+        "timestamp": "2026-12-13T12:48:10+00:00",
+        "seconds": 906,
+        "clock": "15:06",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 11,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 131654408,
+        "timestamp": "2026-12-13T12:50:28+00:00",
+        "seconds": 1043,
+        "clock": "17:23",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 12,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 131654407,
+        "timestamp": "2026-12-13T12:51:00+00:00",
+        "seconds": 1075,
+        "clock": "17:55",
+        "side": "own",
+        "playerId": "1n16wdz",
+        "playerName": "Anna-Laura Duske",
+        "isSevenMeter": false,
+        "score": {
+          "own": 13,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 131654405,
+        "timestamp": "2026-12-13T12:53:21+00:00",
+        "seconds": 1147,
+        "clock": "19:07",
+        "side": "own",
+        "playerId": "0t9jtet",
+        "playerName": "Lilien Kalusok",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 10
+        }
+      },
+      {
+        "eventId": 131654404,
+        "timestamp": "2026-12-13T12:53:32+00:00",
+        "seconds": 1158,
+        "clock": "19:18",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 11
+        }
+      },
+      {
+        "eventId": 131654403,
+        "timestamp": "2026-12-13T12:55:31+00:00",
+        "seconds": 1252,
+        "clock": "20:52",
+        "side": "opponent",
+        "playerId": "1ot8139",
+        "playerName": "Jule Geiselhart",
+        "isSevenMeter": false,
+        "score": {
+          "own": 14,
+          "opponent": 12
+        }
+      },
+      {
+        "eventId": 131654399,
+        "timestamp": "2026-12-13T12:57:25+00:00",
+        "seconds": 1286,
+        "clock": "21:26",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 13
+        }
+      },
+      {
+        "eventId": 131654400,
+        "timestamp": "2026-12-13T12:56:49+00:00",
+        "seconds": 1286,
+        "clock": "21:26",
+        "side": "own",
+        "playerId": "1rcttyd",
+        "playerName": "Maya Karczewska",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 12
+        }
+      },
+      {
+        "eventId": 131654401,
+        "timestamp": "2026-12-13T12:56:31+00:00",
+        "seconds": 1286,
+        "clock": "21:26",
+        "side": "own",
+        "playerId": "0t9jtet",
+        "playerName": "Lilien Kalusok",
+        "isSevenMeter": false,
+        "score": {
+          "own": 15,
+          "opponent": 12
+        }
+      },
+      {
+        "eventId": 131654398,
+        "timestamp": "2026-12-13T12:59:18+00:00",
+        "seconds": 1423,
+        "clock": "23:43",
+        "side": "opponent",
+        "playerId": "0bciad1",
+        "playerName": "Mila Keana Hörstrup",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 14
+        }
+      },
+      {
+        "eventId": 131654395,
+        "timestamp": "2026-12-13T13:11:48+00:00",
+        "seconds": 1559,
+        "clock": "25:59",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 15
+        }
+      },
+      {
+        "eventId": 131654394,
+        "timestamp": "2026-12-13T13:12:55+00:00",
+        "seconds": 1627,
+        "clock": "27:07",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 16
+        }
+      },
+      {
+        "eventId": 131654393,
+        "timestamp": "2026-12-13T13:13:59+00:00",
+        "seconds": 1691,
+        "clock": "28:11",
+        "side": "opponent",
+        "playerId": "1ot8139",
+        "playerName": "Jule Geiselhart",
+        "isSevenMeter": false,
+        "score": {
+          "own": 16,
+          "opponent": 17
+        }
+      },
+      {
+        "eventId": 131654392,
+        "timestamp": "2026-12-13T13:14:54+00:00",
+        "seconds": 1746,
+        "clock": "29:06",
+        "side": "own",
+        "playerId": "01f7c1u",
+        "playerName": "Felina Gebel",
+        "isSevenMeter": false,
+        "score": {
+          "own": 17,
+          "opponent": 17
+        }
+      },
+      {
+        "eventId": 131654390,
+        "timestamp": "2026-12-13T13:15:38+00:00",
+        "seconds": 1775,
+        "clock": "29:35",
+        "side": "own",
+        "playerId": "05vzgcz",
+        "playerName": "Paulina Sofia Sieglinde Tullius",
+        "isSevenMeter": false,
+        "score": {
+          "own": 18,
+          "opponent": 17
+        }
+      },
+      {
+        "eventId": 131654389,
+        "timestamp": "2026-12-13T13:16:57+00:00",
+        "seconds": 1854,
+        "clock": "30:54",
+        "side": "opponent",
+        "playerId": "0fk3smr",
+        "playerName": "Liv Mumm",
+        "isSevenMeter": false,
+        "score": {
+          "own": 18,
+          "opponent": 18
+        }
+      },
+      {
+        "eventId": 131654388,
+        "timestamp": "2026-12-13T13:17:13+00:00",
+        "seconds": 1869,
+        "clock": "31:09",
+        "side": "own",
+        "playerId": "1rfgfwu",
+        "playerName": "Tuana Saritürk",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 18
+        }
+      },
+      {
+        "eventId": 131654387,
+        "timestamp": "2026-12-13T13:18:00+00:00",
+        "seconds": 1918,
+        "clock": "31:58",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 19,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 131654386,
+        "timestamp": "2026-12-13T13:18:33+00:00",
+        "seconds": 1950,
+        "clock": "32:30",
+        "side": "own",
+        "playerId": "1rcttyd",
+        "playerName": "Maya Karczewska",
+        "isSevenMeter": false,
+        "score": {
+          "own": 20,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 131654385,
+        "timestamp": "2026-12-13T13:19:30+00:00",
+        "seconds": 2007,
+        "clock": "33:27",
+        "side": "own",
+        "playerId": "02qnkth",
+        "playerName": "Lara Gerritzen",
+        "isSevenMeter": false,
+        "score": {
+          "own": 21,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 131654384,
+        "timestamp": "2026-12-13T13:20:14+00:00",
+        "seconds": 2051,
+        "clock": "34:11",
+        "side": "own",
+        "playerId": "1rfgfwu",
+        "playerName": "Tuana Saritürk",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 19
+        }
+      },
+      {
+        "eventId": 131654383,
+        "timestamp": "2026-12-13T13:20:43+00:00",
+        "seconds": 2080,
+        "clock": "34:40",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 20
+        }
+      },
+      {
+        "eventId": 131654382,
+        "timestamp": "2026-12-13T13:21:20+00:00",
+        "seconds": 2117,
+        "clock": "35:17",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": false,
+        "score": {
+          "own": 22,
+          "opponent": 21
+        }
+      },
+      {
+        "eventId": 131654381,
+        "timestamp": "2026-12-13T13:21:45+00:00",
+        "seconds": 2142,
+        "clock": "35:42",
+        "side": "own",
+        "playerId": "05vzgcz",
+        "playerName": "Paulina Sofia Sieglinde Tullius",
+        "isSevenMeter": false,
+        "score": {
+          "own": 23,
+          "opponent": 21
+        }
+      },
+      {
+        "eventId": 131654380,
+        "timestamp": "2026-12-13T13:22:50+00:00",
+        "seconds": 2186,
+        "clock": "36:26",
+        "side": "opponent",
+        "playerId": "1bgflwc",
+        "playerName": "Amelie Sophie Klemmer",
+        "isSevenMeter": true,
+        "score": {
+          "own": 23,
+          "opponent": 22
+        }
+      },
+      {
+        "eventId": 131654379,
+        "timestamp": "2026-12-13T13:23:36+00:00",
+        "seconds": 2234,
+        "clock": "37:14",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 23,
+          "opponent": 23
+        }
+      },
+      {
+        "eventId": 131654378,
+        "timestamp": "2026-12-13T13:23:52+00:00",
+        "seconds": 2249,
+        "clock": "37:29",
+        "side": "own",
+        "playerId": "1rfgfwu",
+        "playerName": "Tuana Saritürk",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 23
+        }
+      },
+      {
+        "eventId": 131654377,
+        "timestamp": "2026-12-13T13:24:24+00:00",
+        "seconds": 2282,
+        "clock": "38:02",
+        "side": "opponent",
+        "playerId": "0w2o5g2",
+        "playerName": "Jonna Kruse",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 24
+        }
+      },
+      {
+        "eventId": 131654375,
+        "timestamp": "2026-12-13T13:27:40+00:00",
+        "seconds": 2394,
+        "clock": "39:54",
+        "side": "opponent",
+        "playerId": "0fk3smr",
+        "playerName": "Liv Mumm",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 25
+        }
+      },
+      {
+        "eventId": 131654374,
+        "timestamp": "2026-12-13T13:29:17+00:00",
+        "seconds": 2491,
+        "clock": "41:31",
+        "side": "opponent",
+        "playerId": "0adq93e",
+        "playerName": "Malin Emmelie Lensch",
+        "isSevenMeter": false,
+        "score": {
+          "own": 24,
+          "opponent": 26
+        }
+      },
+      {
+        "eventId": 131654373,
+        "timestamp": "2026-12-13T13:31:02+00:00",
+        "seconds": 2595,
+        "clock": "43:15",
+        "side": "own",
+        "playerId": "1n16wdz",
+        "playerName": "Anna-Laura Duske",
+        "isSevenMeter": false,
+        "score": {
+          "own": 25,
+          "opponent": 26
+        }
+      },
+      {
+        "eventId": 131654371,
+        "timestamp": "2026-12-13T13:34:13+00:00",
+        "seconds": 2653,
+        "clock": "44:13",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 26,
+          "opponent": 26
+        }
+      },
+      {
+        "eventId": 131654370,
+        "timestamp": "2026-12-13T13:34:25+00:00",
+        "seconds": 2666,
+        "clock": "44:26",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 26,
+          "opponent": 27
+        }
+      },
+      {
+        "eventId": 131654369,
+        "timestamp": "2026-12-13T13:34:39+00:00",
+        "seconds": 2679,
+        "clock": "44:39",
+        "side": "own",
+        "playerId": "0t9jtet",
+        "playerName": "Lilien Kalusok",
+        "isSevenMeter": false,
+        "score": {
+          "own": 27,
+          "opponent": 27
+        }
+      },
+      {
+        "eventId": 131654368,
+        "timestamp": "2026-12-13T13:37:59+00:00",
+        "seconds": 2849,
+        "clock": "47:29",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 28,
+          "opponent": 27
+        }
+      },
+      {
+        "eventId": 131654367,
+        "timestamp": "2026-12-13T13:38:27+00:00",
+        "seconds": 2877,
+        "clock": "47:57",
+        "side": "opponent",
+        "playerId": "0bciad1",
+        "playerName": "Mila Keana Hörstrup",
+        "isSevenMeter": false,
+        "score": {
+          "own": 28,
+          "opponent": 28
+        }
+      },
+      {
+        "eventId": 131654366,
+        "timestamp": "2026-12-13T13:38:48+00:00",
+        "seconds": 2899,
+        "clock": "48:19",
+        "side": "own",
+        "playerId": "1npxv0f",
+        "playerName": "Sophia Charlotte Frida Schade",
+        "isSevenMeter": false,
+        "score": {
+          "own": 29,
+          "opponent": 28
+        }
+      },
+      {
+        "eventId": 131654365,
+        "timestamp": "2026-12-13T13:39:50+00:00",
+        "seconds": 2961,
+        "clock": "49:21",
+        "side": "opponent",
+        "playerId": "0ddnwl1",
+        "playerName": "Merle Fritz",
+        "isSevenMeter": false,
+        "score": {
+          "own": 29,
+          "opponent": 29
+        }
+      }
+    ],
+    "fiveMinuteSplits": [
+      {
+        "startSeconds": 0,
+        "endSeconds": 300,
+        "label": "0-5",
+        "goals": {
+          "own": 2,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 2,
+          "opponent": 3
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 300,
+        "endSeconds": 600,
+        "label": "5-10",
+        "goals": {
+          "own": 4,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 6,
+          "opponent": 6
+        },
+        "goalDifference": 1
+      },
+      {
+        "startSeconds": 600,
+        "endSeconds": 900,
+        "label": "10-15",
+        "goals": {
+          "own": 4,
+          "opponent": 4
+        },
+        "scoreEnd": {
+          "own": 10,
+          "opponent": 10
+        },
+        "goalDifference": 0
+      },
+      {
+        "startSeconds": 900,
+        "endSeconds": 1200,
+        "label": "15-20",
+        "goals": {
+          "own": 4,
+          "opponent": 1
+        },
+        "scoreEnd": {
+          "own": 14,
+          "opponent": 11
+        },
+        "goalDifference": 3
+      },
+      {
+        "startSeconds": 1200,
+        "endSeconds": 1500,
+        "label": "20-25",
+        "goals": {
+          "own": 2,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 16,
+          "opponent": 14
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 1500,
+        "endSeconds": 1800,
+        "label": "25-30",
+        "goals": {
+          "own": 2,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 18,
+          "opponent": 17
+        },
+        "goalDifference": -1
+      },
+      {
+        "startSeconds": 1800,
+        "endSeconds": 2100,
+        "label": "30-35",
+        "goals": {
+          "own": 4,
+          "opponent": 3
+        },
+        "scoreEnd": {
+          "own": 22,
+          "opponent": 20
+        },
+        "goalDifference": 1
+      },
+      {
+        "startSeconds": 2100,
+        "endSeconds": 2400,
+        "label": "35-40",
+        "goals": {
+          "own": 2,
+          "opponent": 5
+        },
+        "scoreEnd": {
+          "own": 24,
+          "opponent": 25
+        },
+        "goalDifference": -3
+      },
+      {
+        "startSeconds": 2400,
+        "endSeconds": 2700,
+        "label": "40-45",
+        "goals": {
+          "own": 3,
+          "opponent": 2
+        },
+        "scoreEnd": {
+          "own": 27,
+          "opponent": 27
+        },
+        "goalDifference": 1
+      },
+      {
+        "startSeconds": 2700,
+        "endSeconds": 3000,
+        "label": "45-50",
+        "goals": {
+          "own": 2,
+          "opponent": 2
+        },
+        "scoreEnd": {
+          "own": 29,
+          "opponent": 29
+        },
+        "goalDifference": 0
+      }
+    ],
+    "gamePhases": null,
+    "sevenMeters": {
+      "own": {
+        "goals": 1,
+        "misses": 0,
+        "attempts": 1,
+        "percentage": 100
+      },
+      "opponent": {
+        "goals": 2,
+        "misses": 0,
+        "attempts": 2,
+        "percentage": 100
+      }
+    },
+    "sanctions": {
+      "own": {
+        "warnings": 1,
+        "twoMinutes": 0,
+        "disqualifications": 0,
+        "redCards": 0,
+        "blueCards": 0
+      },
+      "opponent": {
+        "warnings": 1,
+        "twoMinutes": 1,
+        "disqualifications": 0,
+        "redCards": 0,
+        "blueCards": 0
+      }
+    },
+    "longestRuns": {
+      "own": {
+        "side": "away",
+        "goals": 4,
+        "startSeconds": 906,
+        "endSeconds": 1147,
+        "startScore": {
+          "home": 10,
+          "away": 10
+        },
+        "endScore": {
+          "home": 10,
+          "away": 14
+        },
+        "start": "15:06",
+        "end": "19:07"
+      },
+      "opponent": {
+        "side": "home",
+        "goals": 4,
+        "startSeconds": 1423,
+        "endSeconds": 1691,
+        "startScore": {
+          "home": 13,
+          "away": 16
+        },
+        "endScore": {
+          "home": 17,
+          "away": 16
+        },
+        "start": "23:43",
+        "end": "28:11"
+      }
+    },
+    "scoringDroughts": {
+      "own": {
+        "seconds": 460,
+        "startSeconds": 1286,
+        "endSeconds": 1746,
+        "duration": "07:40",
+        "start": "21:26",
+        "end": "29:06"
+      },
+      "opponent": {
+        "seconds": 277,
+        "startSeconds": 881,
+        "endSeconds": 1158,
+        "duration": "04:37",
+        "start": "14:41",
+        "end": "19:18"
+      }
+    },
+    "timeouts": [
+      {
+        "side": "own",
+        "seconds": 859,
+        "clock": "14:19",
+        "score": {
+          "own": 9,
+          "opponent": 9
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 7,
+          "opponent": 8
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 1
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 11,
+          "opponent": 10
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 1
+        }
+      },
+      {
+        "side": "opponent",
+        "seconds": 1125,
+        "clock": "18:45",
+        "score": {
+          "own": 13,
+          "opponent": 10
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 11,
+          "opponent": 10
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 0
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 15,
+          "opponent": 12
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 2
+        }
+      },
+      {
+        "side": "own",
+        "seconds": 2291,
+        "clock": "38:11",
+        "score": {
+          "own": 24,
+          "opponent": 24
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 22,
+          "opponent": 20
+        },
+        "goalsBefore": {
+          "own": 2,
+          "opponent": 4
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 24,
+          "opponent": 25
+        },
+        "goalsAfter": {
+          "own": 0,
+          "opponent": 1
+        }
+      },
+      {
+        "side": "opponent",
+        "seconds": 2599,
+        "clock": "43:19",
+        "score": {
+          "own": 25,
+          "opponent": 26
+        },
+        "windowBeforeSeconds": 180,
+        "scoreBeforeWindow": {
+          "own": 24,
+          "opponent": 25
+        },
+        "goalsBefore": {
+          "own": 1,
+          "opponent": 1
+        },
+        "windowSeconds": 180,
+        "scoreAfterWindow": {
+          "own": 27,
+          "opponent": 27
+        },
+        "goalsAfter": {
+          "own": 2,
+          "opponent": 1
+        }
+      }
+    ],
+    "numericSituations": {
+      "suspensionsAffectPlayerCount": true,
+      "suspensions": [
+        {
+          "eventId": 131654402,
+          "side": "opponent",
+          "playerId": "0fk3smr",
+          "playerName": "Liv Mumm",
+          "startSeconds": 1272,
+          "endSeconds": 1392,
+          "start": "21:12",
+          "end": "23:12"
+        }
+      ],
+      "even": {
+        "seconds": 2880,
+        "goals": {
+          "own": 27,
+          "opponent": 28
+        }
+      },
+      "powerPlay": {
+        "seconds": 120,
+        "goals": {
+          "own": 2,
+          "opponent": 1
+        }
+      },
+      "shortHanded": {
+        "seconds": 0,
+        "goals": {
+          "own": 0,
+          "opponent": 0
+        }
+      }
+    },
+    "players": {
+      "own": [
+        {
+          "playerId": "1npxv0f",
+          "name": "Sophia Charlotte Frida Schade",
+          "number": 11,
+          "inLineup": true,
+          "goals": 6,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "05vzgcz",
+          "name": "Paulina Sofia Sieglinde Tullius",
+          "number": 9,
+          "inLineup": true,
+          "goals": 5,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1rfgfwu",
+          "name": "Tuana Saritürk",
+          "number": 12,
+          "inLineup": true,
+          "goals": 5,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1rcttyd",
+          "name": "Maya Karczewska",
+          "number": 8,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0t9jtet",
+          "name": "Lilien Kalusok",
+          "number": 13,
+          "inLineup": true,
+          "goals": 3,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1n16wdz",
+          "name": "Anna-Laura Duske",
+          "number": 5,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "01f7c1u",
+          "name": "Felina Gebel",
+          "number": 7,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "02qnkth",
+          "name": "Lara Gerritzen",
+          "number": 23,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 1,
+            "misses": 0,
+            "attempts": 1,
+            "percentage": 100
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0hfs5mt",
+          "name": "Madleen Juliana Geist",
+          "number": 18,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "03vel0h",
+          "name": "Julia Stahl",
+          "number": 1,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1nc9arv",
+          "name": "Lena Davina Krawutschke",
+          "number": 4,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "051cr6n",
+          "name": "Maryam Murad Zeyad",
+          "number": 10,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 1,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0el3feu",
+          "name": "Emma Gau",
+          "number": 14,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1g8w6vz",
+          "name": "Nele Böhmfeldt",
+          "number": 21,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        }
+      ],
+      "opponent": [
+        {
+          "playerId": "0w2o5g2",
+          "name": "Jonna Kruse",
+          "number": 7,
+          "inLineup": true,
+          "goals": 7,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1bgflwc",
+          "name": "Amelie Sophie Klemmer",
+          "number": 11,
+          "inLineup": true,
+          "goals": 7,
+          "sevenMeters": {
+            "goals": 2,
+            "misses": 0,
+            "attempts": 2,
+            "percentage": 100
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0ddnwl1",
+          "name": "Merle Fritz",
+          "number": 15,
+          "inLineup": true,
+          "goals": 6,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0bciad1",
+          "name": "Mila Keana Hörstrup",
+          "number": 13,
+          "inLineup": true,
+          "goals": 4,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1ot8139",
+          "name": "Jule Geiselhart",
+          "number": 8,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 1,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0fk3smr",
+          "name": "Liv Mumm",
+          "number": 9,
+          "inLineup": true,
+          "goals": 2,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 1,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0adq93e",
+          "name": "Malin Emmelie Lensch",
+          "number": 14,
+          "inLineup": true,
+          "goals": 1,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "0sf9z3c",
+          "name": "Leevke Stoldt",
+          "number": 1,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        },
+        {
+          "playerId": "1vb6w2x",
+          "name": "Maja Stichel",
+          "number": 5,
+          "inLineup": true,
+          "goals": 0,
+          "sevenMeters": {
+            "goals": 0,
+            "misses": 0,
+            "attempts": 0,
+            "percentage": null
+          },
+          "warnings": 0,
+          "twoMinutes": 0,
+          "disqualifications": 0,
+          "redCards": 0,
+          "blueCards": 0
+        }
+      ]
+    }
+  }
+}
