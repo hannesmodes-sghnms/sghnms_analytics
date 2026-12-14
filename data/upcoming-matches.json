@@ -1,6 +1,203 @@
 {
-  "generatedAt": "2026-12-14T10:26:19.856Z",
+  "generatedAt": "2026-12-14T22:42:04.143Z",
   "matches": [
+    {
+      "id": 553534,
+      "date": "2026-12-17",
+      "time": "19:00",
+      "home": {
+        "id": 82140,
+        "name": "HSG 91 NORTORF",
+        "clubId": "08ocj2r"
+      },
+      "away": {
+        "id": 87277,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7196,
+      "competition": "Regionsliga WEIBLICH",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14626,
+        "name": "WJC-RL-4"
+      },
+      "venue": {
+        "name": "SPORTHALLE",
+        "address": "GALGENBERGSWEG, 24589 NORTORF"
+      },
+      "ownTeamId": "87277",
+      "ownTeam": {
+        "label": "WJC 2",
+        "name": "wJC 2",
+        "ageGroup": "youth",
+        "gender": "female",
+        "matchMinutes": 50
+      },
+      "opponentProfile": {
+        "teamId": "82140",
+        "name": "HSG 91 NORTORF",
+        "phaseId": "14626",
+        "phaseName": "WJC-RL-4",
+        "competition": "Regionsliga WEIBLICH",
+        "season": {
+          "games": 7,
+          "wins": 4,
+          "draws": 1,
+          "losses": 2,
+          "goalsFor": 176,
+          "goalsAgainst": 143,
+          "goalDifference": 33,
+          "winRate": 57.1,
+          "goalsForAvg": 25.14,
+          "goalsAgainstAvg": 20.43,
+          "goalDifferenceAvg": 4.71
+        },
+        "recent": [
+          {
+            "id": 553544,
+            "date": "2026-12-12",
+            "time": "13:00",
+            "isHome": true,
+            "opponent": {
+              "id": 95274,
+              "name": "WELLINGDORFER TV WEIBLICHE C 2",
+              "clubId": "1j3isa8"
+            },
+            "goalsFor": 21,
+            "goalsAgainst": 21,
+            "result": "D"
+          },
+          {
+            "id": 553519,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "isHome": false,
+            "opponent": {
+              "id": 82151,
+              "name": "TSV WACKEN",
+              "clubId": "0ebl2s0"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
+          {
+            "id": 553529,
+            "date": "2026-11-15",
+            "time": "11:30",
+            "isHome": false,
+            "opponent": {
+              "id": 82155,
+              "name": "SV Henstedt-Ulzburg IV",
+              "clubId": "1j3w2i1"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 14,
+            "result": "W"
+          },
+          {
+            "id": 553524,
+            "date": "2026-11-08",
+            "time": "13:00",
+            "isHome": true,
+            "opponent": {
+              "id": 82154,
+              "name": "TSV Ellerau",
+              "clubId": "1u01tx2"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
+          {
+            "id": 553504,
+            "date": "2026-11-01",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 82148,
+              "name": "SG HÖRNERKIRCHEN/HOHENFELDE",
+              "clubId": "0c4lr57"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 31,
+            "result": "L"
+          }
+        ],
+        "topScorers": [
+          {
+            "playerId": "0uhs7fs",
+            "name": "Hanne Mariechen Sülzle",
+            "number": 24,
+            "games": 6,
+            "goals": 46,
+            "sevenMeterGoals": 6,
+            "sevenMeterAttempts": 7,
+            "goalsPerGame": 7.67,
+            "sevenMeterPercentage": 85.7
+          },
+          {
+            "playerId": "04650q4",
+            "name": "Emelie Josephine Friedrich",
+            "number": 23,
+            "games": 4,
+            "goals": 32,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 4,
+            "goalsPerGame": 8,
+            "sevenMeterPercentage": 75
+          },
+          {
+            "playerId": "0mp25l2",
+            "name": "Charlotte Gellenthin",
+            "number": 27,
+            "games": 6,
+            "goals": 25,
+            "sevenMeterGoals": 2,
+            "sevenMeterAttempts": 2,
+            "goalsPerGame": 4.17,
+            "sevenMeterPercentage": 100
+          },
+          {
+            "playerId": "06s2kkb",
+            "name": "Sara Melinay Erbulut",
+            "number": 22,
+            "games": 4,
+            "goals": 14,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 3.5,
+            "sevenMeterPercentage": null
+          },
+          {
+            "playerId": "1ldr1w4",
+            "name": "Felina Brüggen",
+            "number": 30,
+            "games": 6,
+            "goals": 13,
+            "sevenMeterGoals": 0,
+            "sevenMeterAttempts": 0,
+            "goalsPerGame": 2.17,
+            "sevenMeterPercentage": null
+          }
+        ],
+        "scoringCoverage": {
+          "finishedMatches": 7,
+          "lineupMatches": 7,
+          "percentage": 100
+        }
+      }
+    },
     {
       "id": 677889,
       "date": "2026-12-18",
@@ -1177,203 +1374,6 @@
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
             "goalsPerGame": 0.67,
-            "sevenMeterPercentage": null
-          }
-        ],
-        "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
-          "percentage": 100
-        }
-      }
-    },
-    {
-      "id": 553534,
-      "date": "2026-12-31",
-      "time": "14:00",
-      "home": {
-        "id": 82140,
-        "name": "HSG 91 NORTORF",
-        "clubId": "08ocj2r"
-      },
-      "away": {
-        "id": 87277,
-        "name": "SG Handball Neumünster II",
-        "clubId": "1yrb3n9"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionId": 7196,
-      "competition": "Regionsliga WEIBLICH",
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14626,
-        "name": "WJC-RL-4"
-      },
-      "venue": {
-        "name": "SPORTHALLE",
-        "address": "GALGENBERGSWEG, 24589 NORTORF"
-      },
-      "ownTeamId": "87277",
-      "ownTeam": {
-        "label": "WJC 2",
-        "name": "wJC 2",
-        "ageGroup": "youth",
-        "gender": "female",
-        "matchMinutes": 50
-      },
-      "opponentProfile": {
-        "teamId": "82140",
-        "name": "HSG 91 NORTORF",
-        "phaseId": "14626",
-        "phaseName": "WJC-RL-4",
-        "competition": "Regionsliga WEIBLICH",
-        "season": {
-          "games": 7,
-          "wins": 4,
-          "draws": 1,
-          "losses": 2,
-          "goalsFor": 176,
-          "goalsAgainst": 143,
-          "goalDifference": 33,
-          "winRate": 57.1,
-          "goalsForAvg": 25.14,
-          "goalsAgainstAvg": 20.43,
-          "goalDifferenceAvg": 4.71
-        },
-        "recent": [
-          {
-            "id": 553544,
-            "date": "2026-12-12",
-            "time": "13:00",
-            "isHome": true,
-            "opponent": {
-              "id": 95274,
-              "name": "WELLINGDORFER TV WEIBLICHE C 2",
-              "clubId": "1j3isa8"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 21,
-            "result": "D"
-          },
-          {
-            "id": 553519,
-            "date": "2026-12-03",
-            "time": "19:00",
-            "isHome": false,
-            "opponent": {
-              "id": 82151,
-              "name": "TSV WACKEN",
-              "clubId": "0ebl2s0"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 25,
-            "result": "W"
-          },
-          {
-            "id": 553529,
-            "date": "2026-11-15",
-            "time": "11:30",
-            "isHome": false,
-            "opponent": {
-              "id": 82155,
-              "name": "SV Henstedt-Ulzburg IV",
-              "clubId": "1j3w2i1"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 14,
-            "result": "W"
-          },
-          {
-            "id": 553524,
-            "date": "2026-11-08",
-            "time": "13:00",
-            "isHome": true,
-            "opponent": {
-              "id": 82154,
-              "name": "TSV Ellerau",
-              "clubId": "1u01tx2"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 22,
-            "result": "W"
-          },
-          {
-            "id": 553504,
-            "date": "2026-11-01",
-            "time": "15:00",
-            "isHome": true,
-            "opponent": {
-              "id": 82148,
-              "name": "SG HÖRNERKIRCHEN/HOHENFELDE",
-              "clubId": "0c4lr57"
-            },
-            "goalsFor": 30,
-            "goalsAgainst": 31,
-            "result": "L"
-          }
-        ],
-        "topScorers": [
-          {
-            "playerId": "0uhs7fs",
-            "name": "Hanne Mariechen Sülzle",
-            "number": 24,
-            "games": 6,
-            "goals": 46,
-            "sevenMeterGoals": 6,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 7.67,
-            "sevenMeterPercentage": 85.7
-          },
-          {
-            "playerId": "04650q4",
-            "name": "Emelie Josephine Friedrich",
-            "number": 23,
-            "games": 4,
-            "goals": 32,
-            "sevenMeterGoals": 3,
-            "sevenMeterAttempts": 4,
-            "goalsPerGame": 8,
-            "sevenMeterPercentage": 75
-          },
-          {
-            "playerId": "0mp25l2",
-            "name": "Charlotte Gellenthin",
-            "number": 27,
-            "games": 6,
-            "goals": 25,
-            "sevenMeterGoals": 2,
-            "sevenMeterAttempts": 2,
-            "goalsPerGame": 4.17,
-            "sevenMeterPercentage": 100
-          },
-          {
-            "playerId": "06s2kkb",
-            "name": "Sara Melinay Erbulut",
-            "number": 22,
-            "games": 4,
-            "goals": 14,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.5,
-            "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "1ldr1w4",
-            "name": "Felina Brüggen",
-            "number": 30,
-            "games": 6,
-            "goals": 13,
-            "sevenMeterGoals": 0,
-            "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.17,
             "sevenMeterPercentage": null
           }
         ],

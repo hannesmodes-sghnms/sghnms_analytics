@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:26:19.856Z",
+  "generatedAt": "2026-12-14T22:42:04.143Z",
   "matches": [
+    {
+      "matchId": "553534",
+      "localDate": "2026-12-17",
+      "localTime": "19:00",
+      "venue": {
+        "id": null,
+        "name": "SPORTHALLE",
+        "address": "GALGENBERGSWEG, 24589 NORTORF"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Regionsliga WEIBLICH",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "82140",
+        "clubId": "08ocj2r",
+        "name": "HSG 91 NORTORF"
+      },
+      "away": {
+        "teamId": "87277",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87277",
+      "ownSide": "away",
+      "sgTeamLabel": "WJC 2",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
     {
       "matchId": "677889",
       "localDate": "2026-12-18",
@@ -214,42 +250,6 @@
       "sgTeamLabel": "WJA 2",
       "rules": {
         "halfMinutes": 30,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": null
-      }
-    },
-    {
-      "matchId": "553534",
-      "localDate": "2026-12-31",
-      "localTime": "14:00",
-      "venue": {
-        "id": null,
-        "name": "SPORTHALLE",
-        "address": "GALGENBERGSWEG, 24589 NORTORF"
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "Regionsliga WEIBLICH",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "82140",
-        "clubId": "08ocj2r",
-        "name": "HSG 91 NORTORF"
-      },
-      "away": {
-        "teamId": "87277",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87277",
-      "ownSide": "away",
-      "sgTeamLabel": "WJC 2",
-      "rules": {
-        "halfMinutes": 25,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
       }

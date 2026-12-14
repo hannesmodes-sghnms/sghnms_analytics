@@ -1,6 +1,113 @@
 {
-  "generatedAt": "2026-12-14T10:26:19.856Z",
+  "generatedAt": "2026-12-14T22:42:04.143Z",
   "matches": [
+    {
+      "id": 553534,
+      "date": "2026-12-17",
+      "time": "19:00",
+      "home": {
+        "id": 82140,
+        "name": "HSG 91 NORTORF"
+      },
+      "away": {
+        "id": 87277,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87277",
+      "ownTeam": {
+        "label": "WJC 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 14626,
+        "name": "WJC-RL-4"
+      },
+      "competition": "Regionsliga WEIBLICH",
+      "opponentProfile": {
+        "teamId": "82140",
+        "phaseId": "14626",
+        "season": {
+          "games": 7,
+          "wins": 4,
+          "draws": 1,
+          "losses": 2,
+          "goalsFor": 176,
+          "goalsAgainst": 143,
+          "goalDifference": 33
+        },
+        "recent": [
+          {
+            "id": 553544,
+            "date": "2026-12-12",
+            "time": "13:00",
+            "opponent": {
+              "id": 95274,
+              "name": "WELLINGDORFER TV WEIBLICHE C 2"
+            },
+            "goalsFor": 21,
+            "goalsAgainst": 21,
+            "result": "D"
+          },
+          {
+            "id": 553519,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "opponent": {
+              "id": 82151,
+              "name": "TSV WACKEN"
+            },
+            "goalsFor": 32,
+            "goalsAgainst": 25,
+            "result": "W"
+          },
+          {
+            "id": 553529,
+            "date": "2026-11-15",
+            "time": "11:30",
+            "opponent": {
+              "id": 82155,
+              "name": "SV Henstedt-Ulzburg IV"
+            },
+            "goalsFor": 23,
+            "goalsAgainst": 14,
+            "result": "W"
+          },
+          {
+            "id": 553524,
+            "date": "2026-11-08",
+            "time": "13:00",
+            "opponent": {
+              "id": 82154,
+              "name": "TSV Ellerau"
+            },
+            "goalsFor": 24,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
+          {
+            "id": 553504,
+            "date": "2026-11-01",
+            "time": "15:00",
+            "opponent": {
+              "id": 82148,
+              "name": "SG HÖRNERKIRCHEN/HOHENFELDE"
+            },
+            "goalsFor": 30,
+            "goalsAgainst": 31,
+            "result": "L"
+          }
+        ]
+      }
+    },
     {
       "id": 677889,
       "date": "2026-12-18",
@@ -638,113 +745,6 @@
             },
             "goalsFor": 14,
             "goalsAgainst": 63,
-            "result": "L"
-          }
-        ]
-      }
-    },
-    {
-      "id": 553534,
-      "date": "2026-12-31",
-      "time": "14:00",
-      "home": {
-        "id": 82140,
-        "name": "HSG 91 NORTORF"
-      },
-      "away": {
-        "id": 87277,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87277",
-      "ownTeam": {
-        "label": "WJC 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14626,
-        "name": "WJC-RL-4"
-      },
-      "competition": "Regionsliga WEIBLICH",
-      "opponentProfile": {
-        "teamId": "82140",
-        "phaseId": "14626",
-        "season": {
-          "games": 7,
-          "wins": 4,
-          "draws": 1,
-          "losses": 2,
-          "goalsFor": 176,
-          "goalsAgainst": 143,
-          "goalDifference": 33
-        },
-        "recent": [
-          {
-            "id": 553544,
-            "date": "2026-12-12",
-            "time": "13:00",
-            "opponent": {
-              "id": 95274,
-              "name": "WELLINGDORFER TV WEIBLICHE C 2"
-            },
-            "goalsFor": 21,
-            "goalsAgainst": 21,
-            "result": "D"
-          },
-          {
-            "id": 553519,
-            "date": "2026-12-03",
-            "time": "19:00",
-            "opponent": {
-              "id": 82151,
-              "name": "TSV WACKEN"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 25,
-            "result": "W"
-          },
-          {
-            "id": 553529,
-            "date": "2026-11-15",
-            "time": "11:30",
-            "opponent": {
-              "id": 82155,
-              "name": "SV Henstedt-Ulzburg IV"
-            },
-            "goalsFor": 23,
-            "goalsAgainst": 14,
-            "result": "W"
-          },
-          {
-            "id": 553524,
-            "date": "2026-11-08",
-            "time": "13:00",
-            "opponent": {
-              "id": 82154,
-              "name": "TSV Ellerau"
-            },
-            "goalsFor": 24,
-            "goalsAgainst": 22,
-            "result": "W"
-          },
-          {
-            "id": 553504,
-            "date": "2026-11-01",
-            "time": "15:00",
-            "opponent": {
-              "id": 82148,
-              "name": "SG HÖRNERKIRCHEN/HOHENFELDE"
-            },
-            "goalsFor": 30,
-            "goalsAgainst": 31,
             "result": "L"
           }
         ]
