@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:26:26.448Z",
+  "generatedAt": "2026-12-16T01:15:04.052Z",
   "matches": [
     {
       "id": 553534,
@@ -464,15 +464,27 @@
         "teamId": "82494",
         "phaseId": "15509",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 0,
           "draws": 0,
-          "losses": 7,
-          "goalsFor": 21,
-          "goalsAgainst": 209,
-          "goalDifference": -188
+          "losses": 8,
+          "goalsFor": 29,
+          "goalsAgainst": 236,
+          "goalDifference": -207
         },
         "recent": [
+          {
+            "id": 510010,
+            "date": "2026-12-15",
+            "time": "17:00",
+            "opponent": {
+              "id": 87098,
+              "name": "SG BORDESHOLM/BRÜGGE"
+            },
+            "goalsFor": 8,
+            "goalsAgainst": 27,
+            "result": "L"
+          },
           {
             "id": 510005,
             "date": "2026-12-02",
@@ -519,18 +531,6 @@
             },
             "goalsFor": 2,
             "goalsAgainst": 22,
-            "result": "L"
-          },
-          {
-            "id": 509985,
-            "date": "2026-10-04",
-            "time": "12:00",
-            "opponent": {
-              "id": 87120,
-              "name": "HSG 91 NORTORF"
-            },
-            "goalsFor": 5,
-            "goalsAgainst": 28,
             "result": "L"
           }
         ]
@@ -3385,15 +3385,27 @@
         "teamId": "81547",
         "phaseId": "14062",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 6,
           "draws": 0,
-          "losses": 3,
-          "goalsFor": 270,
-          "goalsAgainst": 245,
-          "goalDifference": 25
+          "losses": 4,
+          "goalsFor": 299,
+          "goalsAgainst": 285,
+          "goalDifference": 14
         },
         "recent": [
+          {
+            "id": 448705,
+            "date": "2026-12-15",
+            "time": "19:30",
+            "opponent": {
+              "id": 81540,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 40,
+            "result": "L"
+          },
           {
             "id": 448733,
             "date": "2026-12-13",
@@ -3440,18 +3452,6 @@
             },
             "goalsFor": 32,
             "goalsAgainst": 29,
-            "result": "W"
-          },
-          {
-            "id": 448698,
-            "date": "2026-11-19",
-            "time": "20:30",
-            "opponent": {
-              "id": 81549,
-              "name": "VfL Bad Schwartau"
-            },
-            "goalsFor": 40,
-            "goalsAgainst": 30,
             "result": "W"
           }
         ]

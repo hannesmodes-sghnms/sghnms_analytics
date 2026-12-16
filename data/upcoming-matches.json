@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:26:26.448Z",
+  "generatedAt": "2026-12-16T01:15:04.052Z",
   "matches": [
     {
       "id": 553534,
@@ -842,19 +842,33 @@
         "phaseName": "wE-KL-West",
         "competition": "Kreisoberliga wE Neumünster",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 0,
           "draws": 0,
-          "losses": 7,
-          "goalsFor": 21,
-          "goalsAgainst": 209,
-          "goalDifference": -188,
+          "losses": 8,
+          "goalsFor": 29,
+          "goalsAgainst": 236,
+          "goalDifference": -207,
           "winRate": 0,
-          "goalsForAvg": 3,
-          "goalsAgainstAvg": 29.86,
-          "goalDifferenceAvg": -26.86
+          "goalsForAvg": 3.63,
+          "goalsAgainstAvg": 29.5,
+          "goalDifferenceAvg": -25.88
         },
         "recent": [
+          {
+            "id": 510010,
+            "date": "2026-12-15",
+            "time": "17:00",
+            "isHome": true,
+            "opponent": {
+              "id": 87098,
+              "name": "SG BORDESHOLM/BRÜGGE",
+              "clubId": "0mjcjfn"
+            },
+            "goalsFor": 8,
+            "goalsAgainst": 27,
+            "result": "L"
+          },
           {
             "id": 510005,
             "date": "2026-12-02",
@@ -910,20 +924,6 @@
             "goalsFor": 2,
             "goalsAgainst": 22,
             "result": "L"
-          },
-          {
-            "id": 509985,
-            "date": "2026-10-04",
-            "time": "12:00",
-            "isHome": true,
-            "opponent": {
-              "id": 87120,
-              "name": "HSG 91 NORTORF",
-              "clubId": "08ocj2r"
-            },
-            "goalsFor": 5,
-            "goalsAgainst": 28,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -931,61 +931,61 @@
             "playerId": "0xwuwmp",
             "name": "Emilia Hohl",
             "number": 4,
-            "games": 7,
-            "goals": 7,
+            "games": 8,
+            "goals": 12,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 1,
+            "goalsPerGame": 1.5,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0ujwcz5",
             "name": "Klara Hanna Petersen",
             "number": 9,
-            "games": 7,
-            "goals": 7,
+            "games": 8,
+            "goals": 9,
             "sevenMeterGoals": 1,
             "sevenMeterAttempts": 2,
-            "goalsPerGame": 1,
+            "goalsPerGame": 1.13,
             "sevenMeterPercentage": 50
           },
           {
             "playerId": "10ndetz",
             "name": "Luisa Mara Lüth",
-            "number": 2,
-            "games": 7,
-            "goals": 3,
+            "number": 10,
+            "games": 8,
+            "goals": 4,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0.43,
+            "goalsPerGame": 0.5,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0oiucrg",
             "name": "Greta Marie Kempa",
             "number": 3,
-            "games": 5,
+            "games": 6,
             "goals": 2,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 0.4,
+            "goalsPerGame": 0.33,
             "sevenMeterPercentage": 0
           },
           {
             "playerId": "1tuy9he",
             "name": "Lia-Marie Dobbert",
             "number": 7,
-            "games": 7,
+            "games": 8,
             "goals": 2,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 0.29,
+            "goalsPerGame": 0.25,
             "sevenMeterPercentage": null
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
+          "finishedMatches": 8,
+          "lineupMatches": 8,
           "percentage": 100
         }
       }
@@ -6361,19 +6361,33 @@
         "phaseName": "Meisterrunde",
         "competition": "Oberliga Schleswig-Holstein Frauen",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 6,
           "draws": 0,
-          "losses": 3,
-          "goalsFor": 270,
-          "goalsAgainst": 245,
-          "goalDifference": 25,
-          "winRate": 66.7,
-          "goalsForAvg": 30,
-          "goalsAgainstAvg": 27.22,
-          "goalDifferenceAvg": 2.78
+          "losses": 4,
+          "goalsFor": 299,
+          "goalsAgainst": 285,
+          "goalDifference": 14,
+          "winRate": 60,
+          "goalsForAvg": 29.9,
+          "goalsAgainstAvg": 28.5,
+          "goalDifferenceAvg": 1.4
         },
         "recent": [
+          {
+            "id": 448705,
+            "date": "2026-12-15",
+            "time": "19:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81540,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF",
+              "clubId": "16gum8r"
+            },
+            "goalsFor": 29,
+            "goalsAgainst": 40,
+            "result": "L"
+          },
           {
             "id": 448733,
             "date": "2026-12-13",
@@ -6429,20 +6443,6 @@
             "goalsFor": 32,
             "goalsAgainst": 29,
             "result": "W"
-          },
-          {
-            "id": 448698,
-            "date": "2026-11-19",
-            "time": "20:30",
-            "isHome": false,
-            "opponent": {
-              "id": 81549,
-              "name": "VfL Bad Schwartau",
-              "clubId": "0gll3ig"
-            },
-            "goalsFor": 40,
-            "goalsAgainst": 30,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -6450,61 +6450,61 @@
             "playerId": "0u06xma",
             "name": "Ronja Naujokat",
             "number": 19,
-            "games": 9,
-            "goals": 64,
-            "sevenMeterGoals": 3,
-            "sevenMeterAttempts": 3,
-            "goalsPerGame": 7.11,
-            "sevenMeterPercentage": 100
+            "games": 10,
+            "goals": 72,
+            "sevenMeterGoals": 4,
+            "sevenMeterAttempts": 6,
+            "goalsPerGame": 7.2,
+            "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "129p32e",
             "name": "Carina Köber-Lipp",
             "number": 7,
-            "games": 9,
-            "goals": 52,
+            "games": 10,
+            "goals": 58,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.78,
+            "goalsPerGame": 5.8,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1l1lwgw",
             "name": "Jasmin Luh",
             "number": 15,
-            "games": 9,
-            "goals": 30,
+            "games": 10,
+            "goals": 33,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.33,
+            "goalsPerGame": 3.3,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1rgtlex",
             "name": "Kim Leonie Harries",
             "number": 33,
-            "games": 9,
-            "goals": 28,
+            "games": 10,
+            "goals": 29,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.11,
+            "goalsPerGame": 2.9,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "01j2zwm",
             "name": "Janine Nolde",
             "number": 4,
-            "games": 9,
-            "goals": 24,
-            "sevenMeterGoals": 22,
-            "sevenMeterAttempts": 27,
-            "goalsPerGame": 2.67,
-            "sevenMeterPercentage": 81.5
+            "games": 10,
+            "goals": 28,
+            "sevenMeterGoals": 23,
+            "sevenMeterAttempts": 29,
+            "goalsPerGame": 2.8,
+            "sevenMeterPercentage": 79.3
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 9,
-          "lineupMatches": 9,
+          "finishedMatches": 10,
+          "lineupMatches": 10,
           "percentage": 100
         }
       }
