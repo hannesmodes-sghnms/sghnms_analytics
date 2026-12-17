@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:03:29.037Z",
+  "generatedAt": "2026-12-17T20:50:58.774Z",
   "matches": [
     {
       "id": 504541,
@@ -9747,6 +9747,52 @@
         "halftimeSource": "event",
         "expectedDurationSeconds": 3600,
         "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      }
+    },
+    {
+      "id": 553534,
+      "date": "2026-12-17",
+      "ownTeamId": "87277",
+      "ownTeam": {
+        "label": "WJC 2",
+        "name": "wJC 2",
+        "ageGroup": "youth",
+        "gender": "female",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 28,
+          "away": 13
+        },
+        "eventFinalScore": {
+          "home": 28,
+          "away": 13
+        },
+        "lineupGoalTotals": {
+          "home": 28,
+          "away": 13
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 41,
+          "goalEventsWithPlayer": 41,
+          "matchedGoalEvents": 41,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
         "durationDeltaSeconds": 0,
         "durationMatchesExpected": true,
         "analyticsEligible": true,
