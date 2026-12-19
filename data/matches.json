@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:00.096Z",
+  "generatedAt": "2026-12-19T22:07:45.502Z",
   "matches": [
     {
       "id": 504541,
@@ -16709,6 +16709,85 @@
       },
       "analyticsAvailable": true,
       "analyticsPath": "match-analytics/677889.json"
+    },
+    {
+      "id": 514379,
+      "date": "2026-12-19",
+      "time": "15:00",
+      "home": {
+        "id": 81853,
+        "name": "HSG Herzhorn/Kollmar/Neuendorf II",
+        "clubId": "0crfeig"
+      },
+      "away": {
+        "id": 94480,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": 28,
+        "away": 26
+      },
+      "status": {
+        "finished": true,
+        "live": false
+      },
+      "competitionId": 7948,
+      "competition": "Kreisoberliga Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12967,
+        "name": "Kreisoberliga Frauen West"
+      },
+      "venue": {
+        "name": "SPORTHALLE KOLLMAR",
+        "address": "SCHULSTRAßE 97, 25377 KOLLMAR"
+      },
+      "ownTeamId": "94480",
+      "ownTeam": {
+        "label": "FRAUEN 2",
+        "name": "2. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 28,
+          "away": 26
+        },
+        "eventFinalScore": {
+          "home": 28,
+          "away": 26
+        },
+        "lineupGoalTotals": {
+          "home": 28,
+          "away": 26
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 54,
+          "goalEventsWithPlayer": 54,
+          "matchedGoalEvents": 54,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3600,
+        "eventDurationSeconds": 3600,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      },
+      "analyticsAvailable": true,
+      "analyticsPath": "match-analytics/514379.json"
     },
     {
       "id": 509824,
