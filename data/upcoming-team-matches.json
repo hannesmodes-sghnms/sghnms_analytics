@@ -1,113 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:24:18.802Z",
+  "generatedAt": "2026-12-19T01:52:24.378Z",
   "matches": [
-    {
-      "id": 677889,
-      "date": "2026-12-18",
-      "time": "17:00",
-      "home": {
-        "id": 82214,
-        "name": "SV Weede"
-      },
-      "away": {
-        "id": 87276,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87276",
-      "ownTeam": {
-        "label": "MJC 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 14617,
-        "name": "MJC-RL-2"
-      },
-      "competition": "Regionsliga MÄNNLICH",
-      "opponentProfile": {
-        "teamId": "82214",
-        "phaseId": "14617",
-        "season": {
-          "games": 8,
-          "wins": 2,
-          "draws": 0,
-          "losses": 6,
-          "goalsFor": 109,
-          "goalsAgainst": 234,
-          "goalDifference": -125
-        },
-        "recent": [
-          {
-            "id": 677888,
-            "date": "2026-12-12",
-            "time": "15:00",
-            "opponent": {
-              "id": 82192,
-              "name": "SG DITHMARSCHEN SÜD"
-            },
-            "goalsFor": 20,
-            "goalsAgainst": 41,
-            "result": "L"
-          },
-          {
-            "id": 677903,
-            "date": "2026-12-05",
-            "time": "14:00",
-            "opponent": {
-              "id": 82205,
-              "name": "HSG HOHE GEEST"
-            },
-            "goalsFor": 1,
-            "goalsAgainst": 0,
-            "result": "W"
-          },
-          {
-            "id": 677898,
-            "date": "2026-11-29",
-            "time": "15:30",
-            "opponent": {
-              "id": 82193,
-              "name": "SG PAHLHUDE/TELLINGSTEDT"
-            },
-            "goalsFor": 19,
-            "goalsAgainst": 36,
-            "result": "L"
-          },
-          {
-            "id": 677938,
-            "date": "2026-11-20",
-            "time": "18:00",
-            "opponent": {
-              "id": 82102,
-              "name": "HSG KREMPERHEIDE/MÜNSTERDORF"
-            },
-            "goalsFor": 12,
-            "goalsAgainst": 47,
-            "result": "L"
-          },
-          {
-            "id": 677921,
-            "date": "2026-11-15",
-            "time": "14:00",
-            "opponent": {
-              "id": 82194,
-              "name": "TSV BÜSUM"
-            },
-            "goalsFor": 1,
-            "goalsAgainst": 0,
-            "result": "W"
-          }
-        ]
-      }
-    },
     {
       "id": 514379,
       "date": "2026-12-19",
@@ -1427,15 +1320,27 @@
         "teamId": "81546",
         "phaseId": "14062",
         "season": {
-          "games": 10,
+          "games": 11,
           "wins": 3,
           "draws": 1,
-          "losses": 6,
-          "goalsFor": 224,
-          "goalsAgainst": 242,
-          "goalDifference": -18
+          "losses": 7,
+          "goalsFor": 251,
+          "goalsAgainst": 270,
+          "goalDifference": -19
         },
         "recent": [
+          {
+            "id": 448699,
+            "date": "2026-12-18",
+            "time": "19:30",
+            "opponent": {
+              "id": 81540,
+              "name": "HSG KREMPERHEIDE/MÜNSTERDORF"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 28,
+            "result": "L"
+          },
           {
             "id": 448734,
             "date": "2026-12-11",
@@ -1482,18 +1387,6 @@
             },
             "goalsFor": 25,
             "goalsAgainst": 28,
-            "result": "L"
-          },
-          {
-            "id": 448680,
-            "date": "2026-11-15",
-            "time": "18:00",
-            "opponent": {
-              "id": 81547,
-              "name": "DIE HAIE I HSG Horst/Kiebitzreihe"
-            },
-            "goalsFor": 19,
-            "goalsAgainst": 20,
             "result": "L"
           }
         ]

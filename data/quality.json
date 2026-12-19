@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:24:18.436Z",
+  "generatedAt": "2026-12-19T01:52:24.058Z",
   "matches": [
     {
       "id": 504541,
@@ -9787,6 +9787,52 @@
           "goalEvents": 41,
           "goalEventsWithPlayer": 41,
           "matchedGoalEvents": 41,
+          "percentage": 100
+        },
+        "halftimeAvailable": true,
+        "halftimeSource": "event",
+        "expectedDurationSeconds": 3000,
+        "eventDurationSeconds": 3000,
+        "durationDeltaSeconds": 0,
+        "durationMatchesExpected": true,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": []
+      }
+    },
+    {
+      "id": 677889,
+      "date": "2026-12-18",
+      "ownTeamId": "87276",
+      "ownTeam": {
+        "label": "MJC 2",
+        "name": "mJC 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "matchMinutes": 50
+      },
+      "quality": {
+        "status": "verified",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 15,
+          "away": 38
+        },
+        "eventFinalScore": {
+          "home": 15,
+          "away": 38
+        },
+        "lineupGoalTotals": {
+          "home": 15,
+          "away": 38
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 53,
+          "goalEventsWithPlayer": 53,
+          "matchedGoalEvents": 53,
           "percentage": 100
         },
         "halftimeAvailable": true,
