@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:07:45.753Z",
+  "generatedAt": "2026-12-20T01:38:49.326Z",
   "matches": [
     {
       "id": 510003,
@@ -2617,19 +2617,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 7,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "goalsFor": 298,
-          "goalsAgainst": 248,
+          "goalsFor": 331,
+          "goalsAgainst": 281,
           "goalDifference": 50,
-          "winRate": 77.8,
-          "goalsForAvg": 33.11,
-          "goalsAgainstAvg": 27.56,
-          "goalDifferenceAvg": 5.56
+          "winRate": 70,
+          "goalsForAvg": 33.1,
+          "goalsAgainstAvg": 28.1,
+          "goalDifferenceAvg": 5
         },
         "recent": [
+          {
+            "id": 506404,
+            "date": "2026-12-19",
+            "time": "17:00",
+            "isHome": false,
+            "opponent": {
+              "id": 81838,
+              "name": "SG BORDESHOLM/BRÜGGE II",
+              "clubId": "0mjcjfn"
+            },
+            "goalsFor": 33,
+            "goalsAgainst": 33,
+            "result": "D"
+          },
           {
             "id": 506449,
             "date": "2026-12-12",
@@ -2685,20 +2699,6 @@
             "goalsFor": 34,
             "goalsAgainst": 28,
             "result": "W"
-          },
-          {
-            "id": 506435,
-            "date": "2026-11-14",
-            "time": "16:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81930,
-              "name": "HSG GETTORF/OSDORF II",
-              "clubId": "1wy6z5h"
-            },
-            "goalsFor": 39,
-            "goalsAgainst": 28,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -2706,22 +2706,22 @@
             "playerId": "1oz0x9a",
             "name": "Selina Schröder",
             "number": 4,
-            "games": 9,
-            "goals": 82,
+            "games": 10,
+            "goals": 84,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 9.11,
+            "goalsPerGame": 8.4,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0oa9m11",
             "name": "Hannah Julia Kuhberg",
             "number": 7,
-            "games": 8,
-            "goals": 45,
+            "games": 9,
+            "goals": 51,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 1,
-            "goalsPerGame": 5.63,
+            "goalsPerGame": 5.67,
             "sevenMeterPercentage": 0
           },
           {
@@ -2736,31 +2736,31 @@
             "sevenMeterPercentage": 64.7
           },
           {
-            "playerId": "0yga81j",
-            "name": "Alina Storck",
-            "number": 72,
-            "games": 8,
-            "goals": 28,
-            "sevenMeterGoals": 3,
-            "sevenMeterAttempts": 6,
-            "goalsPerGame": 3.5,
-            "sevenMeterPercentage": 50
-          },
-          {
             "playerId": "0uyzq3z",
             "name": "Lucy Falkenhahn",
             "number": 11,
-            "games": 8,
-            "goals": 24,
-            "sevenMeterGoals": 10,
-            "sevenMeterAttempts": 18,
-            "goalsPerGame": 3,
-            "sevenMeterPercentage": 55.6
+            "games": 9,
+            "goals": 35,
+            "sevenMeterGoals": 17,
+            "sevenMeterAttempts": 25,
+            "goalsPerGame": 3.89,
+            "sevenMeterPercentage": 68
+          },
+          {
+            "playerId": "0yga81j",
+            "name": "Alina Storck",
+            "number": 72,
+            "games": 9,
+            "goals": 33,
+            "sevenMeterGoals": 3,
+            "sevenMeterAttempts": 6,
+            "goalsPerGame": 3.67,
+            "sevenMeterPercentage": 50
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 9,
-          "lineupMatches": 9,
+          "finishedMatches": 10,
+          "lineupMatches": 10,
           "percentage": 100
         }
       }
@@ -3405,19 +3405,33 @@
         "phaseName": "Kreisoberliga Männer West",
         "competition": "Kreisoberliga Männer",
         "season": {
-          "games": 10,
+          "games": 11,
           "wins": 4,
           "draws": 1,
-          "losses": 5,
-          "goalsFor": 305,
-          "goalsAgainst": 318,
-          "goalDifference": -13,
-          "winRate": 40,
-          "goalsForAvg": 30.5,
-          "goalsAgainstAvg": 31.8,
-          "goalDifferenceAvg": -1.3
+          "losses": 6,
+          "goalsFor": 332,
+          "goalsAgainst": 354,
+          "goalDifference": -22,
+          "winRate": 36.4,
+          "goalsForAvg": 30.18,
+          "goalsAgainstAvg": 32.18,
+          "goalDifferenceAvg": -2
         },
         "recent": [
+          {
+            "id": 504547,
+            "date": "2026-12-19",
+            "time": "17:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81683,
+              "name": "MTV HERZHORN II",
+              "clubId": "0k0b7v4"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 36,
+            "result": "L"
+          },
           {
             "id": 504600,
             "date": "2026-12-12",
@@ -3473,20 +3487,6 @@
             "goalsFor": 27,
             "goalsAgainst": 35,
             "result": "L"
-          },
-          {
-            "id": 504586,
-            "date": "2026-11-14",
-            "time": "19:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81684,
-              "name": "HSG KREMPERHEIDE/MÜNSTERDORF II",
-              "clubId": "16gum8r"
-            },
-            "goalsFor": 35,
-            "goalsAgainst": 35,
-            "result": "D"
           }
         ],
         "topScorers": [
@@ -3494,45 +3494,45 @@
             "playerId": "1l9ori7",
             "name": "Steffen Boe",
             "number": 5,
-            "games": 9,
-            "goals": 70,
+            "games": 10,
+            "goals": 77,
             "sevenMeterGoals": 22,
             "sevenMeterAttempts": 26,
-            "goalsPerGame": 7.78,
+            "goalsPerGame": 7.7,
             "sevenMeterPercentage": 84.6
           },
           {
             "playerId": "15rk9n8",
             "name": "Jonas Döhren",
-            "number": 51,
-            "games": 9,
-            "goals": 48,
+            "number": 15,
+            "games": 10,
+            "goals": 52,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.33,
+            "goalsPerGame": 5.2,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1ulfb95",
             "name": "Lasse Petersen",
             "number": 4,
-            "games": 9,
-            "goals": 48,
+            "games": 10,
+            "goals": 51,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.33,
+            "goalsPerGame": 5.1,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0ylsnlk",
             "name": "Finn Appelt",
             "number": 17,
-            "games": 10,
-            "goals": 29,
-            "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 13,
-            "goalsPerGame": 2.9,
-            "sevenMeterPercentage": 53.8
+            "games": 11,
+            "goals": 36,
+            "sevenMeterGoals": 11,
+            "sevenMeterAttempts": 17,
+            "goalsPerGame": 3.27,
+            "sevenMeterPercentage": 64.7
           },
           {
             "playerId": "1ppi9be",
@@ -3547,9 +3547,81 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 10,
-          "lineupMatches": 10,
+          "finishedMatches": 11,
+          "lineupMatches": 11,
           "percentage": 100
+        }
+      }
+    },
+    {
+      "id": 703715,
+      "date": "2027-01-23",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 87094,
+        "name": "SG BORDESHOLM/BRÜGGE II",
+        "clubId": "0mjcjfn"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "opponentProfile": {
+        "teamId": "87094",
+        "name": "SG BORDESHOLM/BRÜGGE II",
+        "phaseId": "18108",
+        "phaseName": "MD Kreisklasse Rück B Nord RD /NMS",
+        "competition": "Männliche D Kreisliga Rendsburg",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "winRate": null,
+          "goalsForAvg": null,
+          "goalsAgainstAvg": null,
+          "goalDifferenceAvg": null
+        },
+        "recent": [],
+        "topScorers": [],
+        "scoringCoverage": {
+          "finishedMatches": 0,
+          "lineupMatches": 0,
+          "percentage": 0
         }
       }
     },
@@ -5770,19 +5842,33 @@
         "phaseName": "Meisterrunde",
         "competition": "Oberliga Schleswig-Holstein Frauen",
         "season": {
-          "games": 10,
-          "wins": 6,
+          "games": 11,
+          "wins": 7,
           "draws": 0,
           "losses": 4,
-          "goalsFor": 299,
-          "goalsAgainst": 285,
-          "goalDifference": 14,
-          "winRate": 60,
-          "goalsForAvg": 29.9,
-          "goalsAgainstAvg": 28.5,
-          "goalDifferenceAvg": 1.4
+          "goalsFor": 334,
+          "goalsAgainst": 307,
+          "goalDifference": 27,
+          "winRate": 63.6,
+          "goalsForAvg": 30.36,
+          "goalsAgainstAvg": 27.91,
+          "goalDifferenceAvg": 2.45
         },
         "recent": [
+          {
+            "id": 448692,
+            "date": "2026-12-19",
+            "time": "15:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81548,
+              "name": "HSG Holsteinische Schweiz",
+              "clubId": "1qiybue"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
           {
             "id": 448705,
             "date": "2026-12-15",
@@ -5838,20 +5924,6 @@
             "goalsFor": 21,
             "goalsAgainst": 27,
             "result": "L"
-          },
-          {
-            "id": 448712,
-            "date": "2026-11-22",
-            "time": "16:00",
-            "isHome": true,
-            "opponent": {
-              "id": 81541,
-              "name": "ATSV STOCKELSDORF II",
-              "clubId": "0xo2eha"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 29,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -5859,62 +5931,134 @@
             "playerId": "0u06xma",
             "name": "Ronja Naujokat",
             "number": 19,
-            "games": 10,
-            "goals": 72,
+            "games": 11,
+            "goals": 82,
             "sevenMeterGoals": 4,
             "sevenMeterAttempts": 6,
-            "goalsPerGame": 7.2,
+            "goalsPerGame": 7.45,
             "sevenMeterPercentage": 66.7
           },
           {
             "playerId": "129p32e",
             "name": "Carina Köber-Lipp",
             "number": 7,
-            "games": 10,
-            "goals": 58,
+            "games": 11,
+            "goals": 65,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 5.8,
+            "goalsPerGame": 5.91,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1l1lwgw",
             "name": "Jasmin Luh",
             "number": 15,
-            "games": 10,
+            "games": 11,
             "goals": 33,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.3,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1rgtlex",
             "name": "Kim Leonie Harries",
             "number": 33,
-            "games": 10,
-            "goals": 29,
+            "games": 11,
+            "goals": 33,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.9,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "01j2zwm",
             "name": "Janine Nolde",
             "number": 4,
-            "games": 10,
-            "goals": 28,
-            "sevenMeterGoals": 23,
-            "sevenMeterAttempts": 29,
-            "goalsPerGame": 2.8,
-            "sevenMeterPercentage": 79.3
+            "games": 11,
+            "goals": 31,
+            "sevenMeterGoals": 24,
+            "sevenMeterAttempts": 31,
+            "goalsPerGame": 2.82,
+            "sevenMeterPercentage": 77.4
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 10,
-          "lineupMatches": 10,
+          "finishedMatches": 11,
+          "lineupMatches": 11,
           "percentage": 100
+        }
+      }
+    },
+    {
+      "id": 703718,
+      "date": "2027-01-30",
+      "time": "00:00",
+      "home": {
+        "id": 82277,
+        "name": "ECKERNFÖRDER MTV",
+        "clubId": "1firuis"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "opponentProfile": {
+        "teamId": "82277",
+        "name": "ECKERNFÖRDER MTV",
+        "phaseId": "18108",
+        "phaseName": "MD Kreisklasse Rück B Nord RD /NMS",
+        "competition": "Männliche D Kreisliga Rendsburg",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "winRate": null,
+          "goalsForAvg": null,
+          "goalsAgainstAvg": null,
+          "goalDifferenceAvg": null
+        },
+        "recent": [],
+        "topScorers": [],
+        "scoringCoverage": {
+          "finishedMatches": 0,
+          "lineupMatches": 0,
+          "percentage": 0
         }
       }
     },
@@ -6987,6 +7131,78 @@
         "ageGroup": "senior",
         "gender": "female",
         "matchMinutes": 60
+      }
+    },
+    {
+      "id": 703723,
+      "date": "2027-02-06",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 82278,
+        "name": "TSV Vineta Audorf",
+        "clubId": "081fdxb"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "opponentProfile": {
+        "teamId": "82278",
+        "name": "TSV Vineta Audorf",
+        "phaseId": "18108",
+        "phaseName": "MD Kreisklasse Rück B Nord RD /NMS",
+        "competition": "Männliche D Kreisliga Rendsburg",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "winRate": null,
+          "goalsForAvg": null,
+          "goalsAgainstAvg": null,
+          "goalDifferenceAvg": null
+        },
+        "recent": [],
+        "topScorers": [],
+        "scoringCoverage": {
+          "finishedMatches": 0,
+          "lineupMatches": 0,
+          "percentage": 0
+        }
       }
     },
     {
@@ -9669,6 +9885,51 @@
       }
     },
     {
+      "id": 703725,
+      "date": "2027-02-20",
+      "time": "00:00",
+      "home": {
+        "id": 82279,
+        "name": "TSV VINETA AUDORF II AK",
+        "clubId": "081fdxb"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      }
+    },
+    {
       "id": 419804,
       "date": "2027-02-21",
       "time": "13:00",
@@ -11118,6 +11379,51 @@
           "lineupMatches": 4,
           "percentage": 100
         }
+      }
+    },
+    {
+      "id": 703729,
+      "date": "2027-02-27",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 87117,
+        "name": "HSG 91 NORTORF",
+        "clubId": "08ocj2r"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
       }
     },
     {
@@ -14119,6 +14425,51 @@
       }
     },
     {
+      "id": 703734,
+      "date": "2027-03-13",
+      "time": "00:00",
+      "home": {
+        "id": 82275,
+        "name": "BÜDELSDORFER TSV",
+        "clubId": "06zdtmr"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      }
+    },
+    {
       "id": 514345,
       "date": "2027-03-13",
       "time": "14:00",
@@ -16016,6 +16367,51 @@
           "lineupMatches": 6,
           "percentage": 100
         }
+      }
+    },
+    {
+      "id": 703739,
+      "date": "2027-03-20",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "away": {
+        "id": 82282,
+        "name": "HSG Fockbek/Nübbel/Alt Duvenstedt II",
+        "clubId": "1sz55yy"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
       }
     },
     {

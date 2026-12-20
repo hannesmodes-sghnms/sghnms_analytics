@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:07:45.753Z",
+  "generatedAt": "2026-12-20T01:38:49.326Z",
   "matches": [
     {
       "id": 509970,
@@ -1320,15 +1320,27 @@
         "teamId": "81845",
         "phaseId": "12978",
         "season": {
-          "games": 9,
+          "games": 10,
           "wins": 7,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "goalsFor": 298,
-          "goalsAgainst": 248,
+          "goalsFor": 331,
+          "goalsAgainst": 281,
           "goalDifference": 50
         },
         "recent": [
+          {
+            "id": 506404,
+            "date": "2026-12-19",
+            "time": "17:00",
+            "opponent": {
+              "id": 81838,
+              "name": "SG BORDESHOLM/BRÜGGE II"
+            },
+            "goalsFor": 33,
+            "goalsAgainst": 33,
+            "result": "D"
+          },
           {
             "id": 506449,
             "date": "2026-12-12",
@@ -1374,18 +1386,6 @@
               "name": "SG Handball Neumünster III"
             },
             "goalsFor": 34,
-            "goalsAgainst": 28,
-            "result": "W"
-          },
-          {
-            "id": 506435,
-            "date": "2026-11-14",
-            "time": "16:00",
-            "opponent": {
-              "id": 81930,
-              "name": "HSG GETTORF/OSDORF II"
-            },
-            "goalsFor": 39,
             "goalsAgainst": 28,
             "result": "W"
           }
@@ -1748,15 +1748,27 @@
         "teamId": "81694",
         "phaseId": "12963",
         "season": {
-          "games": 10,
+          "games": 11,
           "wins": 4,
           "draws": 1,
-          "losses": 5,
-          "goalsFor": 305,
-          "goalsAgainst": 318,
-          "goalDifference": -13
+          "losses": 6,
+          "goalsFor": 332,
+          "goalsAgainst": 354,
+          "goalDifference": -22
         },
         "recent": [
+          {
+            "id": 504547,
+            "date": "2026-12-19",
+            "time": "17:30",
+            "opponent": {
+              "id": 81683,
+              "name": "MTV HERZHORN II"
+            },
+            "goalsFor": 27,
+            "goalsAgainst": 36,
+            "result": "L"
+          },
           {
             "id": 504600,
             "date": "2026-12-12",
@@ -1804,20 +1816,54 @@
             "goalsFor": 27,
             "goalsAgainst": 35,
             "result": "L"
-          },
-          {
-            "id": 504586,
-            "date": "2026-11-14",
-            "time": "19:00",
-            "opponent": {
-              "id": 81684,
-              "name": "HSG KREMPERHEIDE/MÜNSTERDORF II"
-            },
-            "goalsFor": 35,
-            "goalsAgainst": 35,
-            "result": "D"
           }
         ]
+      }
+    },
+    {
+      "id": 703715,
+      "date": "2027-01-23",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "away": {
+        "id": 87094,
+        "name": "SG BORDESHOLM/BRÜGGE II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "opponentProfile": {
+        "teamId": "87094",
+        "phaseId": "18108",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        "recent": []
       }
     },
     {
@@ -2957,15 +3003,27 @@
         "teamId": "81547",
         "phaseId": "14062",
         "season": {
-          "games": 10,
-          "wins": 6,
+          "games": 11,
+          "wins": 7,
           "draws": 0,
           "losses": 4,
-          "goalsFor": 299,
-          "goalsAgainst": 285,
-          "goalDifference": 14
+          "goalsFor": 334,
+          "goalsAgainst": 307,
+          "goalDifference": 27
         },
         "recent": [
+          {
+            "id": 448692,
+            "date": "2026-12-19",
+            "time": "15:00",
+            "opponent": {
+              "id": 81548,
+              "name": "HSG Holsteinische Schweiz"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
           {
             "id": 448705,
             "date": "2026-12-15",
@@ -3013,20 +3071,54 @@
             "goalsFor": 21,
             "goalsAgainst": 27,
             "result": "L"
-          },
-          {
-            "id": 448712,
-            "date": "2026-11-22",
-            "time": "16:00",
-            "opponent": {
-              "id": 81541,
-              "name": "ATSV STOCKELSDORF II"
-            },
-            "goalsFor": 32,
-            "goalsAgainst": 29,
-            "result": "W"
           }
         ]
+      }
+    },
+    {
+      "id": 703718,
+      "date": "2027-01-30",
+      "time": "00:00",
+      "home": {
+        "id": 82277,
+        "name": "ECKERNFÖRDER MTV"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "opponentProfile": {
+        "teamId": "82277",
+        "phaseId": "18108",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        "recent": []
       }
     },
     {
@@ -3627,6 +3719,52 @@
         "name": "Meisterrunde"
       },
       "competition": "Oberliga Schleswig-Holstein Frauen"
+    },
+    {
+      "id": 703723,
+      "date": "2027-02-06",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "away": {
+        "id": 82278,
+        "name": "TSV Vineta Audorf"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "opponentProfile": {
+        "teamId": "82278",
+        "phaseId": "18108",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        "recent": []
+      }
     },
     {
       "id": 411631,
@@ -5092,6 +5230,38 @@
       "competition": "Oberliga Schleswig-Holstein Frauen"
     },
     {
+      "id": 703725,
+      "date": "2027-02-20",
+      "time": "00:00",
+      "home": {
+        "id": 82279,
+        "name": "TSV VINETA AUDORF II AK"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg"
+    },
+    {
       "id": 419804,
       "date": "2027-02-21",
       "time": "13:00",
@@ -5887,6 +6057,38 @@
           }
         ]
       }
+    },
+    {
+      "id": 703729,
+      "date": "2027-02-27",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "away": {
+        "id": 87117,
+        "name": "HSG 91 NORTORF"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg"
     },
     {
       "id": 411645,
@@ -7469,6 +7671,38 @@
       }
     },
     {
+      "id": 703734,
+      "date": "2027-03-13",
+      "time": "00:00",
+      "home": {
+        "id": 82275,
+        "name": "BÜDELSDORFER TSV"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg"
+    },
+    {
       "id": 514345,
       "date": "2027-03-13",
       "time": "14:00",
@@ -8477,6 +8711,38 @@
           }
         ]
       }
+    },
+    {
+      "id": 703739,
+      "date": "2027-03-20",
+      "time": "00:00",
+      "home": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "away": {
+        "id": 82282,
+        "name": "HSG Fockbek/Nübbel/Alt Duvenstedt II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg"
     },
     {
       "id": 411658,
