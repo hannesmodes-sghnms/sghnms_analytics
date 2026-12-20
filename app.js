@@ -249,7 +249,9 @@ function perspective(match) {
     own,
     opp,
     opponent: isHome ? match.away?.name : match.home?.name,
-    result: own > opp ? "W" : own < opp ? "L" : "D"
+    result: ["W", "D", "L"].includes(match.outcome?.[isHome ? "home" : "away"])
+      ? match.outcome[isHome ? "home" : "away"]
+      : own > opp ? "W" : own < opp ? "L" : "D"
   };
 }
 
