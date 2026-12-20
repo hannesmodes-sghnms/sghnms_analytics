@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:28:58.864Z",
+  "generatedAt": "2026-12-20T18:04:52.924Z",
   "matches": [
     {
       "id": 509970,
@@ -1037,19 +1037,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 8,
-          "wins": 5,
+          "games": 9,
+          "wins": 6,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 223,
-          "goalsAgainst": 191,
-          "goalDifference": 32,
-          "winRate": 62.5,
-          "goalsForAvg": 27.88,
-          "goalsAgainstAvg": 23.88,
-          "goalDifferenceAvg": 4
+          "goalsFor": 251,
+          "goalsAgainst": 213,
+          "goalDifference": 38,
+          "winRate": 66.7,
+          "goalsForAvg": 27.89,
+          "goalsAgainstAvg": 23.67,
+          "goalDifferenceAvg": 4.22
         },
         "recent": [
+          {
+            "id": 506413,
+            "date": "2026-12-20",
+            "time": "17:30",
+            "isHome": true,
+            "opponent": {
+              "id": 81930,
+              "name": "HSG GETTORF/OSDORF II",
+              "clubId": "1wy6z5h"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
           {
             "id": 506436,
             "date": "2026-12-02",
@@ -1105,20 +1119,6 @@
             "goalsFor": 25,
             "goalsAgainst": 22,
             "result": "W"
-          },
-          {
-            "id": 506424,
-            "date": "2026-11-01",
-            "time": "17:45",
-            "isHome": false,
-            "opponent": {
-              "id": 81838,
-              "name": "SG BORDESHOLM/BRÜGGE II",
-              "clubId": "0mjcjfn"
-            },
-            "goalsFor": 30,
-            "goalsAgainst": 36,
-            "result": "L"
           }
         ],
         "topScorers": [
@@ -1126,44 +1126,44 @@
             "playerId": "1t7f2j9",
             "name": "Kathrin Horst",
             "number": 13,
-            "games": 8,
-            "goals": 79,
-            "sevenMeterGoals": 29,
-            "sevenMeterAttempts": 32,
-            "goalsPerGame": 9.88,
-            "sevenMeterPercentage": 90.6
+            "games": 9,
+            "goals": 93,
+            "sevenMeterGoals": 36,
+            "sevenMeterAttempts": 39,
+            "goalsPerGame": 10.33,
+            "sevenMeterPercentage": 92.3
           },
           {
             "playerId": "10hr4j6",
             "name": "Alexandra Raddatz",
             "number": 3,
-            "games": 8,
-            "goals": 39,
-            "sevenMeterGoals": 8,
-            "sevenMeterAttempts": 8,
-            "goalsPerGame": 4.88,
+            "games": 9,
+            "goals": 42,
+            "sevenMeterGoals": 11,
+            "sevenMeterAttempts": 11,
+            "goalsPerGame": 4.67,
             "sevenMeterPercentage": 100
           },
           {
             "playerId": "07ei4xe",
             "name": "Kristin Goele",
             "number": 25,
-            "games": 8,
-            "goals": 21,
+            "games": 9,
+            "goals": 23,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.63,
+            "goalsPerGame": 2.56,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0eru6rr",
             "name": "Nina Reinecke",
             "number": 17,
-            "games": 6,
+            "games": 7,
             "goals": 17,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.83,
+            "goalsPerGame": 2.43,
             "sevenMeterPercentage": null
           },
           {
@@ -1179,8 +1179,8 @@
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 8,
-          "lineupMatches": 8,
+          "finishedMatches": 9,
+          "lineupMatches": 9,
           "percentage": 100
         }
       }
@@ -4066,19 +4066,33 @@
         "phaseName": "Kreisliga Frauen - Staffel C",
         "competition": "Kreisliga Frauen",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goalsFor": 177,
-          "goalsAgainst": 188,
-          "goalDifference": -11,
-          "winRate": 42.9,
-          "goalsForAvg": 25.29,
-          "goalsAgainstAvg": 26.86,
-          "goalDifferenceAvg": -1.57
+          "losses": 5,
+          "goalsFor": 199,
+          "goalsAgainst": 216,
+          "goalDifference": -17,
+          "winRate": 37.5,
+          "goalsForAvg": 24.88,
+          "goalsAgainstAvg": 27,
+          "goalDifferenceAvg": -2.13
         },
         "recent": [
+          {
+            "id": 506413,
+            "date": "2026-12-20",
+            "time": "17:30",
+            "isHome": false,
+            "opponent": {
+              "id": 81929,
+              "name": "SUCHSDORFER SV III",
+              "clubId": "0zmeofz"
+            },
+            "goalsFor": 22,
+            "goalsAgainst": 28,
+            "result": "L"
+          },
           {
             "id": 506453,
             "date": "2026-12-13",
@@ -4134,20 +4148,6 @@
             "goalsFor": 20,
             "goalsAgainst": 22,
             "result": "L"
-          },
-          {
-            "id": 506428,
-            "date": "2026-11-01",
-            "time": "14:00",
-            "isHome": false,
-            "opponent": {
-              "id": 81932,
-              "name": "SC KIELER FÖRDE II",
-              "clubId": "00xfnlm"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 24,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -4155,61 +4155,61 @@
             "playerId": "1wf4q2h",
             "name": "Sophie Köster",
             "number": 24,
-            "games": 6,
-            "goals": 48,
-            "sevenMeterGoals": 18,
-            "sevenMeterAttempts": 22,
-            "goalsPerGame": 8,
-            "sevenMeterPercentage": 81.8
+            "games": 7,
+            "goals": 54,
+            "sevenMeterGoals": 19,
+            "sevenMeterAttempts": 24,
+            "goalsPerGame": 7.71,
+            "sevenMeterPercentage": 79.2
           },
           {
             "playerId": "0shm8kq",
             "name": "Kerstin Gölfert",
             "number": 8,
-            "games": 7,
-            "goals": 29,
-            "sevenMeterGoals": 4,
-            "sevenMeterAttempts": 4,
-            "goalsPerGame": 4.14,
-            "sevenMeterPercentage": 100
+            "games": 8,
+            "goals": 33,
+            "sevenMeterGoals": 6,
+            "sevenMeterAttempts": 7,
+            "goalsPerGame": 4.13,
+            "sevenMeterPercentage": 85.7
           },
           {
             "playerId": "1c7d2nd",
             "name": "Katja Franziska Sommerschuh",
             "number": 11,
-            "games": 6,
-            "goals": 23,
+            "games": 7,
+            "goals": 24,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.83,
+            "goalsPerGame": 3.43,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1xicqah",
             "name": "Catharina Schössler",
             "number": 7,
-            "games": 6,
-            "goals": 17,
+            "games": 7,
+            "goals": 21,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 2.83,
+            "goalsPerGame": 3,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "0ezpsu1",
             "name": "Meike Schramm",
             "number": 77,
-            "games": 4,
-            "goals": 15,
-            "sevenMeterGoals": 7,
-            "sevenMeterAttempts": 7,
-            "goalsPerGame": 3.75,
-            "sevenMeterPercentage": 100
+            "games": 5,
+            "goals": 17,
+            "sevenMeterGoals": 8,
+            "sevenMeterAttempts": 9,
+            "goalsPerGame": 3.4,
+            "sevenMeterPercentage": 88.9
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 7,
-          "lineupMatches": 7,
+          "finishedMatches": 8,
+          "lineupMatches": 8,
           "percentage": 100
         }
       }
@@ -5066,6 +5066,10 @@
       "status": {
         "finished": true,
         "live": false
+      },
+      "outcome": {
+        "home": "D",
+        "away": "D"
       },
       "competitionId": 7948,
       "competition": "Kreisoberliga Frauen",
@@ -8915,19 +8919,33 @@
         "phaseName": "Kreisliga Männer - Staffel D",
         "competition": "Kreisliga Männer",
         "season": {
-          "games": 6,
-          "wins": 6,
+          "games": 7,
+          "wins": 7,
           "draws": 0,
           "losses": 0,
-          "goalsFor": 201,
-          "goalsAgainst": 158,
-          "goalDifference": 43,
+          "goalsFor": 236,
+          "goalsAgainst": 178,
+          "goalDifference": 58,
           "winRate": 100,
-          "goalsForAvg": 33.5,
-          "goalsAgainstAvg": 26.33,
-          "goalDifferenceAvg": 7.17
+          "goalsForAvg": 33.71,
+          "goalsAgainstAvg": 25.43,
+          "goalDifferenceAvg": 8.29
         },
         "recent": [
+          {
+            "id": 505427,
+            "date": "2026-12-20",
+            "time": "16:00",
+            "isHome": true,
+            "opponent": {
+              "id": 81778,
+              "name": "Raisdorfer TSV",
+              "clubId": "08jowf3"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 20,
+            "result": "W"
+          },
           {
             "id": 505436,
             "date": "2026-12-13",
@@ -8983,20 +9001,6 @@
             "goalsFor": 40,
             "goalsAgainst": 30,
             "result": "W"
-          },
-          {
-            "id": 505413,
-            "date": "2026-10-30",
-            "time": "20:00",
-            "isHome": true,
-            "opponent": {
-              "id": 94483,
-              "name": "SG Handball Neumünster II",
-              "clubId": "1yrb3n9"
-            },
-            "goalsFor": 34,
-            "goalsAgainst": 23,
-            "result": "W"
           }
         ],
         "topScorers": [
@@ -9004,61 +9008,61 @@
             "playerId": "19kk074",
             "name": "Niklas Schetsche",
             "number": 55,
-            "games": 6,
-            "goals": 50,
+            "games": 7,
+            "goals": 59,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 8.33,
+            "goalsPerGame": 8.43,
             "sevenMeterPercentage": null
-          },
-          {
-            "playerId": "0704e7z",
-            "name": "Kristoffer Peschel",
-            "number": 7,
-            "games": 6,
-            "goals": 30,
-            "sevenMeterGoals": 1,
-            "sevenMeterAttempts": 1,
-            "goalsPerGame": 5,
-            "sevenMeterPercentage": 100
           },
           {
             "playerId": "18uiefx",
             "name": "Christoph Bauschke",
             "number": 5,
-            "games": 4,
-            "goals": 26,
-            "sevenMeterGoals": 9,
-            "sevenMeterAttempts": 12,
-            "goalsPerGame": 6.5,
-            "sevenMeterPercentage": 75
+            "games": 5,
+            "goals": 35,
+            "sevenMeterGoals": 12,
+            "sevenMeterAttempts": 15,
+            "goalsPerGame": 7,
+            "sevenMeterPercentage": 80
+          },
+          {
+            "playerId": "0704e7z",
+            "name": "Kristoffer Peschel",
+            "number": 57,
+            "games": 7,
+            "goals": 30,
+            "sevenMeterGoals": 1,
+            "sevenMeterAttempts": 1,
+            "goalsPerGame": 4.29,
+            "sevenMeterPercentage": 100
           },
           {
             "playerId": "1qvkmqf",
             "name": "Henry Krause",
             "number": 3,
-            "games": 6,
-            "goals": 20,
+            "games": 7,
+            "goals": 25,
             "sevenMeterGoals": 0,
             "sevenMeterAttempts": 0,
-            "goalsPerGame": 3.33,
+            "goalsPerGame": 3.57,
             "sevenMeterPercentage": null
           },
           {
             "playerId": "1ponnah",
             "name": "Nis Wellendorf",
-            "number": 15,
-            "games": 3,
-            "goals": 14,
+            "number": 22,
+            "games": 4,
+            "goals": 16,
             "sevenMeterGoals": 2,
             "sevenMeterAttempts": 3,
-            "goalsPerGame": 4.67,
+            "goalsPerGame": 4,
             "sevenMeterPercentage": 66.7
           }
         ],
         "scoringCoverage": {
-          "finishedMatches": 6,
-          "lineupMatches": 6,
+          "finishedMatches": 7,
+          "lineupMatches": 7,
           "percentage": 100
         }
       }

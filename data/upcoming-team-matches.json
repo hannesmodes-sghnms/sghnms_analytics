@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:28:58.864Z",
+  "generatedAt": "2026-12-20T18:04:52.924Z",
   "matches": [
     {
       "id": 509970,
@@ -571,15 +571,27 @@
         "teamId": "81929",
         "phaseId": "12978",
         "season": {
-          "games": 8,
-          "wins": 5,
+          "games": 9,
+          "wins": 6,
           "draws": 1,
           "losses": 2,
-          "goalsFor": 223,
-          "goalsAgainst": 191,
-          "goalDifference": 32
+          "goalsFor": 251,
+          "goalsAgainst": 213,
+          "goalDifference": 38
         },
         "recent": [
+          {
+            "id": 506413,
+            "date": "2026-12-20",
+            "time": "17:30",
+            "opponent": {
+              "id": 81930,
+              "name": "HSG GETTORF/OSDORF II"
+            },
+            "goalsFor": 28,
+            "goalsAgainst": 22,
+            "result": "W"
+          },
           {
             "id": 506436,
             "date": "2026-12-02",
@@ -627,18 +639,6 @@
             "goalsFor": 25,
             "goalsAgainst": 22,
             "result": "W"
-          },
-          {
-            "id": 506424,
-            "date": "2026-11-01",
-            "time": "17:45",
-            "opponent": {
-              "id": 81838,
-              "name": "SG BORDESHOLM/BRÜGGE II"
-            },
-            "goalsFor": 30,
-            "goalsAgainst": 36,
-            "result": "L"
           }
         ]
       }
@@ -2222,15 +2222,27 @@
         "teamId": "81930",
         "phaseId": "12978",
         "season": {
-          "games": 7,
+          "games": 8,
           "wins": 3,
           "draws": 0,
-          "losses": 4,
-          "goalsFor": 177,
-          "goalsAgainst": 188,
-          "goalDifference": -11
+          "losses": 5,
+          "goalsFor": 199,
+          "goalsAgainst": 216,
+          "goalDifference": -17
         },
         "recent": [
+          {
+            "id": 506413,
+            "date": "2026-12-20",
+            "time": "17:30",
+            "opponent": {
+              "id": 81929,
+              "name": "SUCHSDORFER SV III"
+            },
+            "goalsFor": 22,
+            "goalsAgainst": 28,
+            "result": "L"
+          },
           {
             "id": 506453,
             "date": "2026-12-13",
@@ -2278,18 +2290,6 @@
             "goalsFor": 20,
             "goalsAgainst": 22,
             "result": "L"
-          },
-          {
-            "id": 506428,
-            "date": "2026-11-01",
-            "time": "14:00",
-            "opponent": {
-              "id": 81932,
-              "name": "SC KIELER FÖRDE II"
-            },
-            "goalsFor": 28,
-            "goalsAgainst": 24,
-            "result": "W"
           }
         ]
       }
@@ -4824,15 +4824,27 @@
         "teamId": "81771",
         "phaseId": "12972",
         "season": {
-          "games": 6,
-          "wins": 6,
+          "games": 7,
+          "wins": 7,
           "draws": 0,
           "losses": 0,
-          "goalsFor": 201,
-          "goalsAgainst": 158,
-          "goalDifference": 43
+          "goalsFor": 236,
+          "goalsAgainst": 178,
+          "goalDifference": 58
         },
         "recent": [
+          {
+            "id": 505427,
+            "date": "2026-12-20",
+            "time": "16:00",
+            "opponent": {
+              "id": 81778,
+              "name": "Raisdorfer TSV"
+            },
+            "goalsFor": 35,
+            "goalsAgainst": 20,
+            "result": "W"
+          },
           {
             "id": 505436,
             "date": "2026-12-13",
@@ -4879,18 +4891,6 @@
             },
             "goalsFor": 40,
             "goalsAgainst": 30,
-            "result": "W"
-          },
-          {
-            "id": 505413,
-            "date": "2026-10-30",
-            "time": "20:00",
-            "opponent": {
-              "id": 94483,
-              "name": "SG Handball Neumünster II"
-            },
-            "goalsFor": 34,
-            "goalsAgainst": 23,
             "result": "W"
           }
         ]
