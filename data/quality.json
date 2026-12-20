@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:38:48.909Z",
+  "generatedAt": "2026-12-20T14:28:58.477Z",
   "matches": [
     {
       "id": 504541,
@@ -9890,6 +9890,65 @@
         "analyticsEligible": true,
         "lineupEligible": true,
         "warnings": []
+      }
+    },
+    {
+      "id": 510003,
+      "date": "2026-12-20",
+      "ownTeamId": "87109",
+      "ownTeam": {
+        "label": "WJE 1",
+        "name": "wJE 1",
+        "ageGroup": "youth",
+        "gender": "female",
+        "youthClass": "E",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
+      },
+      "quality": {
+        "status": "warning",
+        "eventsAvailable": true,
+        "lineupsAvailable": true,
+        "officialScore": {
+          "home": 0,
+          "away": 0
+        },
+        "eventFinalScore": {
+          "home": 0,
+          "away": 0
+        },
+        "lineupGoalTotals": {
+          "home": 0,
+          "away": 0
+        },
+        "eventScoreMatchesOfficial": true,
+        "lineupScoreMatchesOfficial": true,
+        "scorerLineupCoverage": {
+          "goalEvents": 0,
+          "goalEventsWithPlayer": 0,
+          "matchedGoalEvents": 0,
+          "percentage": 100
+        },
+        "halftimeAvailable": false,
+        "halftimeSource": null,
+        "expectedDurationSeconds": 2400,
+        "eventDurationSeconds": 0,
+        "durationDeltaSeconds": -2400,
+        "durationMatchesExpected": false,
+        "analyticsEligible": true,
+        "lineupEligible": true,
+        "warnings": [
+          {
+            "code": "HALFTIME_MISSING",
+            "severity": "warning",
+            "message": "No halftime score could be determined from the event stream."
+          },
+          {
+            "code": "DURATION_MISMATCH",
+            "severity": "warning",
+            "message": "Event duration 0s differs from expected duration 2400s by -2400s."
+          }
+        ]
       }
     },
     {

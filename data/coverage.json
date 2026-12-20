@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-20T01:38:48.907Z",
-  "finishedMatches": 210,
-  "analysesAvailable": 210,
+  "generatedAt": "2026-12-20T14:28:58.475Z",
+  "finishedMatches": 211,
+  "analysesAvailable": 211,
   "endpointCoverage": {
-    "eventsAvailable": 210,
+    "eventsAvailable": 211,
     "eventsPercent": 100,
-    "lineupsAvailable": 210,
+    "lineupsAvailable": 211,
     "lineupsPercent": 100,
-    "bothAvailable": 210,
+    "bothAvailable": 211,
     "bothPercent": 100
   },
   "verifiedAnalytics": {
-    "eligibleMatches": 203,
+    "eligibleMatches": 204,
     "excludedMatches": 7,
     "percent": 96.7
   },
   "verification": {
-    "eventScoreMatchesOfficial": 203,
-    "lineupScoreMatchesOfficial": 202,
+    "eventScoreMatchesOfficial": 204,
+    "lineupScoreMatchesOfficial": 203,
     "halftimeAvailable": 205,
     "halftimeEvent": 176,
     "halftimeDerived": 29,
     "durationMatchesExpected": 198,
-    "scorerLineupCoverage100": 209,
+    "scorerLineupCoverage100": 210,
     "eventScorePercent": 96.7,
     "lineupScorePercent": 96.2,
-    "halftimePercent": 97.6,
-    "durationPercent": 94.3,
+    "halftimePercent": 97.2,
+    "durationPercent": 93.8,
     "scorerLineupCoverage100Percent": 99.5
   },
   "warningSummary": [
     {
       "code": "DURATION_MISMATCH",
       "severity": "warning",
-      "count": 12
+      "count": 13
     },
     {
       "code": "LINEUP_SCORE_MISMATCH",
@@ -48,7 +48,7 @@
     {
       "code": "HALFTIME_MISSING",
       "severity": "warning",
-      "count": 5
+      "count": 6
     },
     {
       "code": "SCORER_LINEUP_MISMATCH",
@@ -188,14 +188,14 @@
       "youthClass": "E",
       "matchMinutes": 40,
       "twoMinutePlayerReduction": false,
-      "finishedMatches": 7,
-      "eventsAvailable": 7,
-      "lineupsAvailable": 7,
-      "bothAvailable": 7,
-      "analyticsEligible": 7,
+      "finishedMatches": 8,
+      "eventsAvailable": 8,
+      "lineupsAvailable": 8,
+      "bothAvailable": 8,
+      "analyticsEligible": 8,
       "analyticsExcluded": 0,
       "analyticsPercent": 100,
-      "warnings": 0
+      "warnings": 2
     },
     {
       "id": "87110",
