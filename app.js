@@ -436,12 +436,15 @@ function renderTrainerUpcoming() {
   root.innerHTML = games.map(match => {
     const opponent = opponentForUpcoming(match);
     const isHome = upcomingIsHome(match);
-    const prior = teamFormBefore(state.trainerTeamId, match.date, 5);
+    const miniEm = String(match.competitionId) === "10667";
     const seasonBefore = teamMatches(state.trainerTeamId)
-      .filter(matchPassesCompetitionMode)
+      .filter(item => miniEm ? !isTournamentMatch(item) : matchPassesCompetitionMode(item))
       .filter(item => item.date < match.date);
+    const prior = seasonBefore.slice().sort((a,b) => `${a.date}T${a.time || ""}`.localeCompare(`${b.date}T${b.time || ""}`)).slice(-5);
     const summary = summarize(seasonBefore);
-    const h2h = headToHeadBefore(state.trainerTeamId, opponent, match.date);
+    const h2h = miniEm ? seasonBefore.filter(item => sameOpponent(item, opponent)).slice().sort((a,b) => String(b.date).localeCompare(String(a.date))) : headToHeadBefore(state.trainerTeamId, opponent, match.date);
+    const miniEmClubs = {"94422":"TSV Vineta Audorf","82880":"HSG SZOWW","82682":"SG Handball Eidertal"};
+    const clubLabel = miniEm ? miniEmClubs[String(opponent?.id)] : null;
     const profile = match.opponentProfile || null;
     const opponentSummary = profile?.season || null;
     const opponentRecent = Array.isArray(profile?.recent) ? profile.recent : [];
@@ -472,7 +475,7 @@ function renderTrainerUpcoming() {
     return `<article class="trainer-upcoming-card">
       <div class="trainer-upcoming-date">${dateLong(match.date)} · ${match.time || "–"} Uhr</div>
       <div class="trainer-upcoming-match"><span class="preview-venue-badge ${isHome ? "is-home" : "is-away"}">${isHome ? "HEIM" : "AUSWÄRTS"}</span>${opponent?.name || "Gegner"}</div>
-      <div class="trainer-upcoming-meta">${venue}${competition ? ` · ${competition}` : ""}</div>
+      <div class="trainer-upcoming-meta">${venue}${competition ? ` · ${competition}` : ""}${clubLabel ? ` · ${clubLabel} · Vergleich: Liga` : ""}</div>
       <div class="trainer-upcoming-form"><span>SG</span>${ownForm}</div>
       <div class="trainer-upcoming-form"><span>Gegner</span>${opponentForm}</div>
       <details class="trainer-preview-details">
