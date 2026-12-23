@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:47:28.557Z",
+  "generatedAt": "2026-12-23T03:07:16.290Z",
   "matches": [
     {
       "matchId": "509970",
@@ -320,6 +320,42 @@
       "ownTeamId": "87274",
       "ownSide": "home",
       "sgTeamLabel": "MJB",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699439",
+      "localDate": "2027-01-09",
+      "localTime": "16:00",
+      "venue": {
+        "id": null,
+        "name": "STADTWERKE-ARENA",
+        "address": "AUF DEM SCHULBERG, 23879 MöLLN"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87191",
+        "clubId": "0okba70",
+        "name": "HSG TILLS LÖWEN 08"
+      },
+      "away": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "away",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -927,6 +963,42 @@
       }
     },
     {
+      "matchId": "700612",
+      "localDate": "2027-01-23",
+      "localTime": "15:00",
+      "venue": {
+        "id": null,
+        "name": "ERICH STEIN HALLE",
+        "address": "HOJERWEG / AM FREIBAD, 25479 ELLERAU"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87177",
+        "clubId": "1u01tx2",
+        "name": "TSV Ellerau"
+      },
+      "away": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "away",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "506461",
       "localDate": "2027-01-23",
       "localTime": "16:00",
@@ -1064,6 +1136,42 @@
       "ownTeamId": "87265",
       "ownSide": "home",
       "sgTeamLabel": "WJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699440",
+      "localDate": "2027-01-24",
+      "localTime": "13:30",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "away": {
+        "teamId": "87182",
+        "clubId": "0shzg42",
+        "name": "TSV Glücksburg 09"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "home",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -1352,6 +1460,78 @@
       "ownTeamId": "87277",
       "ownSide": "away",
       "sgTeamLabel": "WJC 2",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "700614",
+      "localDate": "2027-01-30",
+      "localTime": "12:00",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "away": {
+        "teamId": "87172",
+        "clubId": "0zmeofz",
+        "name": "Suchsdorfer SV"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "home",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699444",
+      "localDate": "2027-01-30",
+      "localTime": "15:00",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "away": {
+        "teamId": "87185",
+        "clubId": "1ftrwtg",
+        "name": "SG HANDBALL EIDERTAL"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "home",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -1827,6 +2007,42 @@
       }
     },
     {
+      "matchId": "699448",
+      "localDate": "2027-02-07",
+      "localTime": "11:00",
+      "venue": {
+        "id": null,
+        "name": "PESTALOZZI-SCHULE",
+        "address": "AM KAMP 5, 24536 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "away": {
+        "teamId": "87189",
+        "clubId": "1j9nrl7",
+        "name": "MTV Lübeck II"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "home",
+      "sgTeamLabel": "MJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "508120",
       "localDate": "2027-02-07",
       "localTime": "13:00",
@@ -2002,6 +2218,42 @@
       "sgTeamLabel": "HERREN 3",
       "rules": {
         "halfMinutes": 30,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "700610",
+      "localDate": "2027-02-09",
+      "localTime": "18:15",
+      "venue": {
+        "id": null,
+        "name": "PESTALOZZI-SCHULE",
+        "address": "AM KAMP 5, 24536 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "away": {
+        "teamId": "87174",
+        "clubId": "0mjcjfn",
+        "name": "SG BORDESHOLM/BRÜGGE"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "home",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
       }
@@ -2331,6 +2583,42 @@
       }
     },
     {
+      "matchId": "700618",
+      "localDate": "2027-02-14",
+      "localTime": "16:00",
+      "venue": {
+        "id": null,
+        "name": "HEIDESANDHALLE",
+        "address": "AM SPORTPLATZ, 24784 WESTERRöNFELD"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87171",
+        "clubId": "1myb91w",
+        "name": "HSG Schülp/Westerrönfeld/Rendsburg"
+      },
+      "away": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "away",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "448762",
       "localDate": "2027-02-14",
       "localTime": "16:30",
@@ -2432,6 +2720,42 @@
       "ownTeamId": "87277",
       "ownSide": "home",
       "sgTeamLabel": "WJC 2",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699451",
+      "localDate": "2027-02-21",
+      "localTime": "11:00",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "away": {
+        "teamId": "87183",
+        "clubId": "1umocr2",
+        "name": "HSG EIDER HARDE"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "home",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -2871,6 +3195,78 @@
       }
     },
     {
+      "matchId": "700620",
+      "localDate": "2027-02-27",
+      "localTime": "12:00",
+      "venue": {
+        "id": null,
+        "name": "HANS BRüGGEMANN REALSCHULE",
+        "address": "LANGENHEISCH 27 - 29, 24582 BORDESHOLM"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87174",
+        "clubId": "0mjcjfn",
+        "name": "SG BORDESHOLM/BRÜGGE"
+      },
+      "away": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "away",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699454",
+      "localDate": "2027-02-28",
+      "localTime": "11:00",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "away": {
+        "teamId": "87191",
+        "clubId": "0okba70",
+        "name": "HSG TILLS LÖWEN 08"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "home",
+      "sgTeamLabel": "MJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "703729",
       "localDate": "2027-02-28",
       "localTime": "12:30",
@@ -3267,6 +3663,42 @@
       }
     },
     {
+      "matchId": "699455",
+      "localDate": "2027-03-07",
+      "localTime": "11:30",
+      "venue": {
+        "id": null,
+        "name": "RUDEHALLE GLüCKSBURG",
+        "address": "FLENSBURGER STRAßE 2C, 24960 GLüCKSBURG"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87182",
+        "clubId": "0shzg42",
+        "name": "TSV Glücksburg 09"
+      },
+      "away": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "away",
+      "sgTeamLabel": "MJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "508130",
       "localDate": "2027-03-07",
       "localTime": "13:00",
@@ -3334,6 +3766,42 @@
       "sgTeamLabel": "HERREN 3",
       "rules": {
         "halfMinutes": 30,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "700622",
+      "localDate": "2027-03-07",
+      "localTime": "14:30",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "away": {
+        "teamId": "87177",
+        "clubId": "1u01tx2",
+        "name": "TSV Ellerau"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "home",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
       }
@@ -3519,6 +3987,42 @@
       }
     },
     {
+      "matchId": "700628",
+      "localDate": "2027-03-13",
+      "localTime": "11:00",
+      "venue": {
+        "id": null,
+        "name": "KSV-HALLE NMS",
+        "address": "HANSARING 130, 24534 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "away": {
+        "teamId": "87171",
+        "clubId": "1myb91w",
+        "name": "HSG Schülp/Westerrönfeld/Rendsburg"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "home",
+      "sgTeamLabel": "WJB 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "514345",
       "localDate": "2027-03-13",
       "localTime": "14:00",
@@ -3591,9 +4095,45 @@
       }
     },
     {
+      "matchId": "699459",
+      "localDate": "2027-03-13",
+      "localTime": "17:00",
+      "venue": {
+        "id": null,
+        "name": "SPORTHALLE MOLFSEE",
+        "address": "HAMBURGER CHAUSSEE 2, 24113 MOLFSEE"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87185",
+        "clubId": "1ftrwtg",
+        "name": "SG HANDBALL EIDERTAL"
+      },
+      "away": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "away",
+      "sgTeamLabel": "MJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
       "matchId": "505461",
       "localDate": "2027-03-13",
-      "localTime": "17:30",
+      "localTime": "18:00",
       "venue": {
         "id": null,
         "name": "PESTALOZZI-SCHULE",
@@ -3692,6 +4232,42 @@
       "ownTeamId": "87275",
       "ownSide": "home",
       "sgTeamLabel": "WJB 2",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "700624",
+      "localDate": "2027-03-14",
+      "localTime": "12:30",
+      "venue": {
+        "id": null,
+        "name": "SUCHSDORF",
+        "address": "NIENBRüGGER WEG 48, 24107 KIEL"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87172",
+        "clubId": "0zmeofz",
+        "name": "Suchsdorfer SV"
+      },
+      "away": {
+        "teamId": "87175",
+        "clubId": "1yrb3n9",
+        "name": "SG HANDBALL NEUMÜNSTER"
+      },
+      "ownTeamId": "87175",
+      "ownSide": "away",
+      "sgTeamLabel": "WJB 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -3908,6 +4484,42 @@
       "ownTeamId": "87265",
       "ownSide": "away",
       "sgTeamLabel": "WJC 1",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699463",
+      "localDate": "2027-03-20",
+      "localTime": "14:00",
+      "venue": {
+        "id": null,
+        "name": "STRUCKBACHHALLE",
+        "address": "GEORG-KERSCHENSTEINER-STRAßE 29, 23554 LüBECK"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87189",
+        "clubId": "1j9nrl7",
+        "name": "MTV Lübeck II"
+      },
+      "away": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "away",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
@@ -4412,6 +5024,42 @@
       "ownTeamId": "87274",
       "ownSide": "home",
       "sgTeamLabel": "MJB",
+      "rules": {
+        "halfMinutes": 25,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "699466",
+      "localDate": "2027-04-18",
+      "localTime": "15:00",
+      "venue": {
+        "id": null,
+        "name": "WERNER KUHRT HALLE",
+        "address": "KNACKENBURG 1, 24806 HOHN"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Oberliga Schleswig-Holstein männliche C-Jugend",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "87183",
+        "clubId": "1umocr2",
+        "name": "HSG EIDER HARDE"
+      },
+      "away": {
+        "teamId": "87187",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster"
+      },
+      "ownTeamId": "87187",
+      "ownSide": "away",
+      "sgTeamLabel": "MJC 1",
       "rules": {
         "halfMinutes": 25,
         "periodCount": 2,
