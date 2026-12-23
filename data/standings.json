@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:07:16.323Z",
+  "generatedAt": "2026-12-23T12:23:51.152Z",
   "teams": [
     {
       "teamId": "86801",
@@ -1198,7 +1198,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 5,
               "played": 11,
               "points": 13,
@@ -2413,7 +2413,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 11,
               "points": 18,
@@ -3280,7 +3280,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 2,
               "played": 8,
               "points": 13,
@@ -4239,7 +4239,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 10,
               "points": 4,
@@ -4254,12 +4254,12 @@
           "competitionScope": "league",
           "statsRelevant": true,
           "firstDate": "2027-01-23",
-          "lastDate": "2027-03-21",
+          "lastDate": "2027-03-20",
           "currentRound": 1,
           "teamCount": 8,
           "current": {
             "round": 1,
-            "position": null,
+            "position": 6,
             "played": 0,
             "won": 0,
             "drawn": 0,
@@ -4273,7 +4273,7 @@
           "history": [
             {
               "round": 1,
-              "position": null,
+              "position": 6,
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -4287,7 +4287,7 @@
           ],
           "table": [
             {
-              "position": null,
+              "position": 1,
               "team": {
                 "id": 82275,
                 "name": "BÜDELSDORFER TSV",
@@ -4313,7 +4313,7 @@
               "form": []
             },
             {
-              "position": null,
+              "position": 2,
               "team": {
                 "id": 82277,
                 "name": "ECKERNFÖRDER MTV",
@@ -4339,7 +4339,7 @@
               "form": []
             },
             {
-              "position": null,
+              "position": 3,
               "team": {
                 "id": 82278,
                 "name": "TSV Vineta Audorf",
@@ -4365,33 +4365,7 @@
               "form": []
             },
             {
-              "position": null,
-              "team": {
-                "id": 82279,
-                "name": "TSV VINETA AUDORF II AK",
-                "club": {
-                  "id": "081fdxb",
-                  "name": "TSV Vineta Audorf von 1920 e.V.",
-                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5852/square_3410b2ee0a04c07d.jpeg"
-                },
-                "gender": {
-                  "id": "M",
-                  "name": "Male"
-                }
-              },
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "goalsFor": 0,
-              "goalsAgainst": 0,
-              "goalDifference": 0,
-              "points": 0,
-              "qualifies": false,
-              "form": []
-            },
-            {
-              "position": null,
+              "position": 4,
               "team": {
                 "id": 82282,
                 "name": "HSG Fockbek/Nübbel/Alt Duvenstedt II",
@@ -4417,7 +4391,7 @@
               "form": []
             },
             {
-              "position": null,
+              "position": 5,
               "team": {
                 "id": 87094,
                 "name": "SG BORDESHOLM/BRÜGGE II",
@@ -4443,7 +4417,7 @@
               "form": []
             },
             {
-              "position": null,
+              "position": 6,
               "team": {
                 "id": 87104,
                 "name": "SG Handball Neumünster II",
@@ -4469,7 +4443,7 @@
               "form": []
             },
             {
-              "position": null,
+              "position": 7,
               "team": {
                 "id": 87117,
                 "name": "HSG 91 NORTORF",
@@ -4493,9 +4467,44 @@
               "points": 0,
               "qualifies": true,
               "form": []
+            },
+            {
+              "position": 8,
+              "team": {
+                "id": 82279,
+                "name": "TSV VINETA AUDORF II AK",
+                "club": {
+                  "id": "081fdxb",
+                  "name": "TSV Vineta Audorf von 1920 e.V.",
+                  "logo": "https://handball360.isquad.de/images/afiliacion_clubs/5852/square_3410b2ee0a04c07d.jpeg"
+                },
+                "gender": {
+                  "id": "M",
+                  "name": "Male"
+                }
+              },
+              "played": 0,
+              "won": 0,
+              "drawn": 0,
+              "lost": 0,
+              "goalsFor": 0,
+              "goalsAgainst": 0,
+              "goalDifference": 0,
+              "points": 0,
+              "qualifies": false,
+              "form": []
             }
           ],
-          "dateHistory": []
+          "dateHistory": [
+            {
+              "date": "2026-12-23",
+              "observedAt": "2026-12-23T12:23:51.152Z",
+              "position": 6,
+              "played": 0,
+              "points": 0,
+              "teamCount": 8
+            }
+          ]
         }
       ]
     },
@@ -5270,7 +5279,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 8,
               "points": 16,
@@ -5944,7 +5953,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 8,
               "points": 16,
@@ -6545,7 +6554,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 3,
               "played": 7,
               "points": 10,
@@ -7266,7 +7275,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 8,
               "points": 16,
@@ -8085,7 +8094,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 8,
               "points": 0,
@@ -8629,7 +8638,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 6,
               "played": 10,
               "points": 2,
@@ -9345,7 +9354,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 5,
               "played": 10,
               "points": 8,
@@ -10361,7 +10370,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 10,
               "points": 19,
@@ -10965,7 +10974,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 2,
               "played": 9,
               "points": 14,
@@ -11590,7 +11599,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 6,
               "played": 6,
               "points": 3,
@@ -12442,7 +12451,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 4,
               "played": 12,
               "points": 13,
@@ -13114,7 +13123,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 1,
               "played": 7,
               "points": 11,
@@ -13859,7 +13868,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 2,
               "played": 9,
               "points": 7,
@@ -14578,7 +14587,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 9,
               "points": 2,
@@ -15405,7 +15414,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 9,
               "points": 6,
@@ -16137,7 +16146,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 3,
               "played": 9,
               "points": 14,
@@ -17245,7 +17254,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 9,
               "points": 6,
@@ -18332,7 +18341,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 3,
               "played": 9,
               "points": 11,
@@ -19064,7 +19073,7 @@
             },
             {
               "date": "2026-12-23",
-              "observedAt": "2026-12-23T03:07:16.323Z",
+              "observedAt": "2026-12-23T12:23:51.152Z",
               "position": 8,
               "played": 10,
               "points": 7,
