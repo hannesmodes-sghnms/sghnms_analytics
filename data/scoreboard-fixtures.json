@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T12:23:51.116Z",
+  "generatedAt": "2026-12-24T03:04:00.825Z",
   "matches": [
     {
       "matchId": "509970",
@@ -2367,42 +2367,6 @@
       }
     },
     {
-      "matchId": "505449",
-      "localDate": "2027-02-13",
-      "localTime": "17:45",
-      "venue": {
-        "id": null,
-        "name": "PESTALOZZI-SCHULE",
-        "address": "AM KAMP 5, 24536 NEUMüNSTER"
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "Kreisliga Männer",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "94483",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "away": {
-        "teamId": "81771",
-        "clubId": "1j3isa8",
-        "name": "WELLINGDORFER TV"
-      },
-      "ownTeamId": "94483",
-      "ownSide": "home",
-      "sgTeamLabel": "HERREN 2",
-      "rules": {
-        "halfMinutes": 30,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": null
-      }
-    },
-    {
       "matchId": "514439",
       "localDate": "2027-02-13",
       "localTime": "18:00",
@@ -2432,6 +2396,42 @@
       "ownTeamId": "94480",
       "ownSide": "away",
       "sgTeamLabel": "FRAUEN 2",
+      "rules": {
+        "halfMinutes": 30,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "505449",
+      "localDate": "2027-02-13",
+      "localTime": "18:30",
+      "venue": {
+        "id": null,
+        "name": "PESTALOZZI-SCHULE",
+        "address": "AM KAMP 5, 24536 NEUMüNSTER"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Kreisliga Männer",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "94483",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "away": {
+        "teamId": "81771",
+        "clubId": "1j3isa8",
+        "name": "WELLINGDORFER TV"
+      },
+      "ownTeamId": "94483",
+      "ownSide": "home",
+      "sgTeamLabel": "HERREN 2",
       "rules": {
         "halfMinutes": 30,
         "periodCount": 2,
@@ -3881,7 +3881,7 @@
     {
       "matchId": "504643",
       "localDate": "2027-03-07",
-      "localTime": "18:00",
+      "localTime": "18:30",
       "venue": {
         "id": null,
         "name": "KSV-HALLE NMS",
@@ -3912,42 +3912,6 @@
         "halfMinutes": 30,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
-      }
-    },
-    {
-      "matchId": "703734",
-      "localDate": "2027-03-13",
-      "localTime": "00:00",
-      "venue": {
-        "id": null,
-        "name": null,
-        "address": null
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "Männliche D Kreisliga Rendsburg",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "82275",
-        "clubId": "06zdtmr",
-        "name": "BÜDELSDORFER TSV"
-      },
-      "away": {
-        "teamId": "87104",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87104",
-      "ownSide": "away",
-      "sgTeamLabel": "MJD 2",
-      "rules": {
-        "halfMinutes": 20,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": false
       }
     },
     {
@@ -4020,6 +3984,42 @@
         "halfMinutes": 25,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "703734",
+      "localDate": "2027-03-13",
+      "localTime": "13:00",
+      "venue": {
+        "id": null,
+        "name": null,
+        "address": null
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "82275",
+        "clubId": "06zdtmr",
+        "name": "BÜDELSDORFER TSV"
+      },
+      "away": {
+        "teamId": "87104",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownSide": "away",
+      "sgTeamLabel": "MJD 2",
+      "rules": {
+        "halfMinutes": 20,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": false
       }
     },
     {

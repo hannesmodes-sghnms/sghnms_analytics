@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:23:51.116Z",
+  "generatedAt": "2026-12-24T03:04:00.825Z",
   "matches": [
     {
       "id": 509970,
@@ -10184,9 +10184,52 @@
       }
     },
     {
+      "id": 514439,
+      "date": "2027-02-13",
+      "time": "18:00",
+      "home": {
+        "id": 81889,
+        "name": "SV Henstedt-Ulzburg III",
+        "clubId": "1j3w2i1"
+      },
+      "away": {
+        "id": 94480,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7948,
+      "competition": "Kreisoberliga Frauen",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12967,
+        "name": "Kreisoberliga Frauen West"
+      },
+      "venue": {
+        "name": "ALSTERGYMNASIUM 1",
+        "address": "MAUREPASS STRAßE 67, 24558 HENSTEDT-ULZBURG"
+      },
+      "ownTeamId": "94480",
+      "ownTeam": {
+        "label": "FRAUEN 2",
+        "name": "2. Frauen",
+        "ageGroup": "senior",
+        "gender": "female",
+        "matchMinutes": 60
+      }
+    },
+    {
       "id": 505449,
       "date": "2027-02-13",
-      "time": "17:45",
+      "time": "18:30",
       "home": {
         "id": 94483,
         "name": "SG Handball Neumünster II",
@@ -10378,49 +10421,6 @@
           "lineupMatches": 7,
           "percentage": 100
         }
-      }
-    },
-    {
-      "id": 514439,
-      "date": "2027-02-13",
-      "time": "18:00",
-      "home": {
-        "id": 81889,
-        "name": "SV Henstedt-Ulzburg III",
-        "clubId": "1j3w2i1"
-      },
-      "away": {
-        "id": 94480,
-        "name": "SG Handball Neumünster II",
-        "clubId": "1yrb3n9"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionId": 7948,
-      "competition": "Kreisoberliga Frauen",
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 12967,
-        "name": "Kreisoberliga Frauen West"
-      },
-      "venue": {
-        "name": "ALSTERGYMNASIUM 1",
-        "address": "MAUREPASS STRAßE 67, 24558 HENSTEDT-ULZBURG"
-      },
-      "ownTeamId": "94480",
-      "ownTeam": {
-        "label": "FRAUEN 2",
-        "name": "2. Frauen",
-        "ageGroup": "senior",
-        "gender": "female",
-        "matchMinutes": 60
       }
     },
     {
@@ -15800,7 +15800,7 @@
     {
       "id": 504643,
       "date": "2027-03-07",
-      "time": "18:00",
+      "time": "18:30",
       "home": {
         "id": 86805,
         "name": "SG Handball Neumünster",
@@ -15995,51 +15995,6 @@
       }
     },
     {
-      "id": 703734,
-      "date": "2027-03-13",
-      "time": "00:00",
-      "home": {
-        "id": 82275,
-        "name": "BÜDELSDORFER TSV",
-        "clubId": "06zdtmr"
-      },
-      "away": {
-        "id": 87104,
-        "name": "SG Handball Neumünster II",
-        "clubId": "1yrb3n9"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionId": 7263,
-      "competition": "Männliche D Kreisliga Rendsburg",
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 18108,
-        "name": "MD Kreisklasse Rück B Nord RD /NMS"
-      },
-      "venue": {
-        "name": "",
-        "address": ""
-      },
-      "ownTeamId": "87104",
-      "ownTeam": {
-        "label": "MJD 2",
-        "name": "mJD 2",
-        "ageGroup": "youth",
-        "gender": "male",
-        "youthClass": "D",
-        "matchMinutes": 40,
-        "twoMinutePlayerReduction": false
-      }
-    },
-    {
       "id": 704035,
       "date": "2027-03-13",
       "time": "00:00",
@@ -16123,6 +16078,51 @@
         "ageGroup": "youth",
         "gender": "female",
         "matchMinutes": 50
+      }
+    },
+    {
+      "id": 703734,
+      "date": "2027-03-13",
+      "time": "13:00",
+      "home": {
+        "id": 82275,
+        "name": "BÜDELSDORFER TSV",
+        "clubId": "06zdtmr"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7263,
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2",
+        "name": "mJD 2",
+        "ageGroup": "youth",
+        "gender": "male",
+        "youthClass": "D",
+        "matchMinutes": 40,
+        "twoMinutePlayerReduction": false
       }
     },
     {

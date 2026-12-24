@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:23:51.116Z",
+  "generatedAt": "2026-12-24T03:04:00.825Z",
   "matches": [
     {
       "id": 509970,
@@ -5268,9 +5268,41 @@
       }
     },
     {
+      "id": 514439,
+      "date": "2027-02-13",
+      "time": "18:00",
+      "home": {
+        "id": 81889,
+        "name": "SV Henstedt-Ulzburg III"
+      },
+      "away": {
+        "id": 94480,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "94480",
+      "ownTeam": {
+        "label": "FRAUEN 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 12967,
+        "name": "Kreisoberliga Frauen West"
+      },
+      "competition": "Kreisoberliga Frauen"
+    },
+    {
       "id": 505449,
       "date": "2027-02-13",
-      "time": "17:45",
+      "time": "18:30",
       "home": {
         "id": 94483,
         "name": "SG Handball Neumünster II"
@@ -5373,38 +5405,6 @@
           }
         ]
       }
-    },
-    {
-      "id": 514439,
-      "date": "2027-02-13",
-      "time": "18:00",
-      "home": {
-        "id": 81889,
-        "name": "SV Henstedt-Ulzburg III"
-      },
-      "away": {
-        "id": 94480,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "94480",
-      "ownTeam": {
-        "label": "FRAUEN 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 12967,
-        "name": "Kreisoberliga Frauen West"
-      },
-      "competition": "Kreisoberliga Frauen"
     },
     {
       "id": 506472,
@@ -8356,7 +8356,7 @@
     {
       "id": 504643,
       "date": "2027-03-07",
-      "time": "18:00",
+      "time": "18:30",
       "home": {
         "id": 86805,
         "name": "SG Handball Neumünster"
@@ -8461,38 +8461,6 @@
       }
     },
     {
-      "id": 703734,
-      "date": "2027-03-13",
-      "time": "00:00",
-      "home": {
-        "id": 82275,
-        "name": "BÜDELSDORFER TSV"
-      },
-      "away": {
-        "id": 87104,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87104",
-      "ownTeam": {
-        "label": "MJD 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 18108,
-        "name": "MD Kreisklasse Rück B Nord RD /NMS"
-      },
-      "competition": "Männliche D Kreisliga Rendsburg"
-    },
-    {
       "id": 704035,
       "date": "2027-03-13",
       "time": "00:00",
@@ -8555,6 +8523,38 @@
         "name": "Pokalrunde"
       },
       "competition": "Oberliga Schleswig-Holstein weibliche B-Jugend"
+    },
+    {
+      "id": 703734,
+      "date": "2027-03-13",
+      "time": "13:00",
+      "home": {
+        "id": 82275,
+        "name": "BÜDELSDORFER TSV"
+      },
+      "away": {
+        "id": 87104,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownTeam": {
+        "label": "MJD 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18108,
+        "name": "MD Kreisklasse Rück B Nord RD /NMS"
+      },
+      "competition": "Männliche D Kreisliga Rendsburg"
     },
     {
       "id": 514345,
