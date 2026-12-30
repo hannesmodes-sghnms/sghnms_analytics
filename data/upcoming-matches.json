@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:16:11.712Z",
+  "generatedAt": "2026-12-30T12:57:10.907Z",
   "matches": [
     {
       "id": 509970,
@@ -7405,9 +7405,79 @@
       }
     },
     {
-      "id": 703718,
+      "id": 704020,
       "date": "2027-01-30",
       "time": "00:00",
+      "home": {
+        "id": 82153,
+        "name": "Preetzer TSV",
+        "clubId": "076fu3u"
+      },
+      "away": {
+        "id": 87277,
+        "name": "SG Handball Neumünster II",
+        "clubId": "1yrb3n9"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionId": 7196,
+      "competition": "Regionsliga WEIBLICH",
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18087,
+        "name": "WJC-RL-4 RR"
+      },
+      "venue": {
+        "name": "",
+        "address": ""
+      },
+      "ownTeamId": "87277",
+      "ownTeam": {
+        "label": "WJC 2",
+        "name": "wJC 2",
+        "ageGroup": "youth",
+        "gender": "female",
+        "matchMinutes": 50
+      },
+      "opponentProfile": {
+        "teamId": "82153",
+        "name": "Preetzer TSV",
+        "phaseId": "18087",
+        "phaseName": "WJC-RL-4 RR",
+        "competition": "Regionsliga WEIBLICH",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0,
+          "winRate": null,
+          "goalsForAvg": null,
+          "goalsAgainstAvg": null,
+          "goalDifferenceAvg": null
+        },
+        "recent": [],
+        "topScorers": [],
+        "scoringCoverage": {
+          "finishedMatches": 0,
+          "lineupMatches": 0,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "id": 703718,
+      "date": "2027-01-30",
+      "time": "10:00",
       "home": {
         "id": 82277,
         "name": "ECKERNFÖRDER MTV",
@@ -7600,76 +7670,6 @@
           "finishedMatches": 7,
           "lineupMatches": 7,
           "percentage": 100
-        }
-      }
-    },
-    {
-      "id": 704020,
-      "date": "2027-01-30",
-      "time": "00:00",
-      "home": {
-        "id": 82153,
-        "name": "Preetzer TSV",
-        "clubId": "076fu3u"
-      },
-      "away": {
-        "id": 87277,
-        "name": "SG Handball Neumünster II",
-        "clubId": "1yrb3n9"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionId": 7196,
-      "competition": "Regionsliga WEIBLICH",
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 18087,
-        "name": "WJC-RL-4 RR"
-      },
-      "venue": {
-        "name": "",
-        "address": ""
-      },
-      "ownTeamId": "87277",
-      "ownTeam": {
-        "label": "WJC 2",
-        "name": "wJC 2",
-        "ageGroup": "youth",
-        "gender": "female",
-        "matchMinutes": 50
-      },
-      "opponentProfile": {
-        "teamId": "82153",
-        "name": "Preetzer TSV",
-        "phaseId": "18087",
-        "phaseName": "WJC-RL-4 RR",
-        "competition": "Regionsliga WEIBLICH",
-        "season": {
-          "games": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "goalDifference": 0,
-          "winRate": null,
-          "goalsForAvg": null,
-          "goalsAgainstAvg": null,
-          "goalDifferenceAvg": null
-        },
-        "recent": [],
-        "topScorers": [],
-        "scoringCoverage": {
-          "finishedMatches": 0,
-          "lineupMatches": 0,
-          "percentage": 0
         }
       }
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:16:11.712Z",
+  "generatedAt": "2026-12-30T12:57:10.907Z",
   "matches": [
     {
       "id": 509970,
@@ -3625,9 +3625,55 @@
       }
     },
     {
-      "id": 703718,
+      "id": 704020,
       "date": "2027-01-30",
       "time": "00:00",
+      "home": {
+        "id": 82153,
+        "name": "Preetzer TSV"
+      },
+      "away": {
+        "id": 87277,
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87277",
+      "ownTeam": {
+        "label": "WJC 2"
+      },
+      "result": {
+        "home": null,
+        "away": null
+      },
+      "status": {
+        "finished": false,
+        "live": false
+      },
+      "competitionScope": "league",
+      "statsRelevant": true,
+      "phase": {
+        "id": 18087,
+        "name": "WJC-RL-4 RR"
+      },
+      "competition": "Regionsliga WEIBLICH",
+      "opponentProfile": {
+        "teamId": "82153",
+        "phaseId": "18087",
+        "season": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "goalDifference": 0
+        },
+        "recent": []
+      }
+    },
+    {
+      "id": 703718,
+      "date": "2027-01-30",
+      "time": "10:00",
       "home": {
         "id": 82277,
         "name": "ECKERNFÖRDER MTV"
@@ -3729,52 +3775,6 @@
             "result": "L"
           }
         ]
-      }
-    },
-    {
-      "id": 704020,
-      "date": "2027-01-30",
-      "time": "00:00",
-      "home": {
-        "id": 82153,
-        "name": "Preetzer TSV"
-      },
-      "away": {
-        "id": 87277,
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87277",
-      "ownTeam": {
-        "label": "WJC 2"
-      },
-      "result": {
-        "home": null,
-        "away": null
-      },
-      "status": {
-        "finished": false,
-        "live": false
-      },
-      "competitionScope": "league",
-      "statsRelevant": true,
-      "phase": {
-        "id": 18087,
-        "name": "WJC-RL-4 RR"
-      },
-      "competition": "Regionsliga WEIBLICH",
-      "opponentProfile": {
-        "teamId": "82153",
-        "phaseId": "18087",
-        "season": {
-          "games": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "goalsFor": 0,
-          "goalsAgainst": 0,
-          "goalDifference": 0
-        },
-        "recent": []
       }
     },
     {

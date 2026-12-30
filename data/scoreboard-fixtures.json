@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:16:11.712Z",
+  "generatedAt": "2026-12-30T12:57:10.907Z",
   "matches": [
     {
       "matchId": "509970",
@@ -1395,42 +1395,6 @@
       }
     },
     {
-      "matchId": "703718",
-      "localDate": "2027-01-30",
-      "localTime": "00:00",
-      "venue": {
-        "id": null,
-        "name": "WULFSTEERTHALLE",
-        "address": "WULFSTEERT 6, 24340 ECKERNFöRDE"
-      },
-      "status": {
-        "finished": false,
-        "live": false,
-        "cancelled": null,
-        "postponed": null
-      },
-      "competition": "Männliche D Kreisliga Rendsburg",
-      "competitionScope": "league",
-      "home": {
-        "teamId": "82277",
-        "clubId": "1firuis",
-        "name": "ECKERNFÖRDER MTV"
-      },
-      "away": {
-        "teamId": "87104",
-        "clubId": "1yrb3n9",
-        "name": "SG Handball Neumünster II"
-      },
-      "ownTeamId": "87104",
-      "ownSide": "away",
-      "sgTeamLabel": "MJD 2",
-      "rules": {
-        "halfMinutes": 20,
-        "periodCount": 2,
-        "twoMinutePlayerReduction": false
-      }
-    },
-    {
       "matchId": "704020",
       "localDate": "2027-01-30",
       "localTime": "00:00",
@@ -1464,6 +1428,42 @@
         "halfMinutes": 25,
         "periodCount": 2,
         "twoMinutePlayerReduction": null
+      }
+    },
+    {
+      "matchId": "703718",
+      "localDate": "2027-01-30",
+      "localTime": "10:00",
+      "venue": {
+        "id": null,
+        "name": "WULFSTEERTHALLE",
+        "address": "WULFSTEERT 6, 24340 ECKERNFöRDE"
+      },
+      "status": {
+        "finished": false,
+        "live": false,
+        "cancelled": null,
+        "postponed": null
+      },
+      "competition": "Männliche D Kreisliga Rendsburg",
+      "competitionScope": "league",
+      "home": {
+        "teamId": "82277",
+        "clubId": "1firuis",
+        "name": "ECKERNFÖRDER MTV"
+      },
+      "away": {
+        "teamId": "87104",
+        "clubId": "1yrb3n9",
+        "name": "SG Handball Neumünster II"
+      },
+      "ownTeamId": "87104",
+      "ownSide": "away",
+      "sgTeamLabel": "MJD 2",
+      "rules": {
+        "halfMinutes": 20,
+        "periodCount": 2,
+        "twoMinutePlayerReduction": false
       }
     },
     {
